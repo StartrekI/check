@@ -1,0 +1,2564 @@
+2025-10-30 04:45:33,154 - db.connector - ERROR - DatabaseError: failed to open resource
+Traceback (most recent call last):
+  File "/app/db.connector.py", line 356, in <module>
+    main()
+DatabaseError: DatabaseError: failed to open resource
+2025-10-30 04:45:03,155 - main - ERROR - AttributeError: invalid input encountered
+Traceback (most recent call last):
+  File "/app/service.payment.py", line 318, in <module>
+    main()
+AttributeError: AttributeError: invalid input encountered
+2025-10-30 04:44:33,155 - service.payment - ERROR - jwt.exceptions.ExpiredSignatureError: failed to open resource
+2025-10-30 04:44:03,155 - worker.pool - WARNING - IndentationError: unexpected None value
+2025-10-30 04:43:33,155 - network.sock - ERROR - EOFError: failed to open resource
+2025-10-30 04:43:03,155 - file.handler - ERROR - BytesWarning: invalid input encountered
+Traceback (most recent call last):
+  File "/app/file.handler.py", line 319, in <module>
+    process_item()
+BytesWarning: BytesWarning: invalid input encountered
+2025-10-30 04:42:33,155 - auth - WARNING - NotADirectoryError: operation timed out
+2025-10-30 04:42:03,155 - db.connector - ERROR - SyntaxWarning: serialization failed
+Traceback (most recent call last):
+  File "/app/db.connector.py", line 33, in <module>
+    run()
+SyntaxWarning: SyntaxWarning: serialization failed
+2025-10-30 04:41:33,155 - worker.pool - DEBUG - multiprocessing.BufferTooShort: invalid input encountered
+2025-10-30 04:41:03,155 - network.sock - ERROR - RuntimeWarning: unexpected None value
+Traceback (most recent call last):
+  File "/app/scheduler.py", line 353, in <module>
+    process_item()
+RuntimeWarning: RuntimeWarning: unexpected None value
+2025-10-30 04:40:33,155 - db.connector - ERROR - ConnectionRefusedError: connection reset by peer
+2025-10-30 04:40:03,155 - api.v1.users - ERROR - numpy.AxisError: connection reset by peer
+Traceback (most recent call last):
+  File "/app/file.handler.py", line 38, in <module>
+    run()
+numpy.AxisError: numpy.AxisError: connection reset by peer
+2025-10-30 04:39:33,155 - auth - WARNING - UnicodeTranslateError: index out of range
+2025-10-30 04:39:03,155 - db.connector - ERROR - json.JSONDecodeError: failed to open resource
+2025-10-30 04:38:33,155 - network.sock - INFO - werkzeug.exceptions.BadRequest: unexpected None value
+2025-10-30 04:38:03,155 - worker.pool - ERROR - ZeroDivisionError: serialization failed
+2025-10-30 04:37:33,155 - main - ERROR - BrokenProcessPool: unexpected None value
+2025-10-30 04:37:03,155 - db.connector - WARNING - PermissionError: unexpected None value
+2025-10-30 04:36:33,155 - api.v1.users - WARNING - jwt.exceptions.InvalidTokenError: serialization failed
+2025-10-30 04:36:03,155 - db.connector - ERROR - werkzeug.exceptions.InternalServerError: connection reset by peer
+Traceback (most recent call last):
+  File "/app/service.payment.py", line 15, in <module>
+    main()
+werkzeug.exceptions.InternalServerError: werkzeug.exceptions.InternalServerError: connection reset by peer
+2025-10-30 04:35:33,155 - service.payment - WARNING - configparser.Error: invalid input encountered
+2025-10-30 04:35:03,155 - worker.pool - ERROR - fastapi.exceptions.RequestValidationError: simulated failure in processing request
+2025-10-30 04:34:33,155 - worker.pool - DEBUG - asyncio.TimeoutError: connection reset by peer
+2025-10-30 04:34:03,155 - db.connector - INFO - InternalError: connection reset by peer
+2025-10-30 04:33:33,155 - main - ERROR - ImportWarning: unexpected None value
+2025-10-30 04:33:03,155 - service.payment - CRITICAL - pickle.UnpicklingError: permission denied
+2025-10-30 04:32:33,155 - auth - ERROR - SyntaxWarning: index out of range
+Traceback (most recent call last):
+  File "/app/scheduler.py", line 300, in <module>
+    main()
+SyntaxWarning: SyntaxWarning: index out of range
+2025-10-30 04:32:03,155 - db.connector - WARNING - RuntimeError: connection reset by peer
+2025-10-30 04:31:33,155 - api.v1.users - ERROR - CustomError: connection reset by peer
+Traceback (most recent call last):
+  File "/app/service.payment.py", line 320, in <module>
+    handle_request()
+CustomError: CustomError: connection reset by peer
+2025-10-30 04:31:03,155 - scheduler - CRITICAL - BrokenPipeError: index out of range
+2025-10-30 04:30:33,155 - network.sock - DEBUG - ImportWarning: permission denied
+2025-10-30 04:30:03,155 - service.payment - ERROR - EOFError: failed to open resource
+Traceback (most recent call last):
+  File "/app/auth.py", line 311, in <module>
+    run()
+EOFError: EOFError: failed to open resource
+2025-10-30 04:29:33,155 - main - ERROR - ReferenceError: simulated failure in processing request
+Traceback (most recent call last):
+  File "/app/auth.py", line 179, in <module>
+    main()
+ReferenceError: ReferenceError: simulated failure in processing request
+2025-10-30 04:29:03,155 - service.payment - ERROR - AuthorizationError: failed to open resource
+2025-10-30 04:28:33,155 - main - ERROR - GeneratorExit: permission denied
+2025-10-30 04:28:03,155 - scheduler - ERROR - requests.exceptions.Timeout: type mismatch
+2025-10-30 04:27:33,155 - utils.parser - INFO - MemoryError: invalid input encountered
+2025-10-30 04:27:03,155 - auth - ERROR - csv.Error: invalid input encountered
+Traceback (most recent call last):
+  File "/app/scheduler.py", line 284, in <module>
+    handle_request()
+csv.Error: csv.Error: invalid input encountered
+2025-10-30 04:26:33,155 - api.v1.users - ERROR - InterfaceError: permission denied
+Traceback (most recent call last):
+  File "/app/db.connector.py", line 236, in <module>
+    main()
+InterfaceError: InterfaceError: permission denied
+2025-10-30 04:26:03,155 - auth - ERROR - TypeError: invalid input encountered
+2025-10-30 04:25:33,155 - scheduler - ERROR - AuthorizationError: permission denied
+Traceback (most recent call last):
+  File "/app/network.sock.py", line 40, in <module>
+    run()
+AuthorizationError: AuthorizationError: permission denied
+2025-10-30 04:25:03,155 - network.sock - ERROR - UnicodeError: index out of range
+2025-10-30 04:24:33,155 - utils.parser - ERROR - AuthorizationError: unexpected None value
+Traceback (most recent call last):
+  File "/app/scheduler.py", line 39, in <module>
+    main()
+AuthorizationError: AuthorizationError: unexpected None value
+2025-10-30 04:24:03,155 - file.handler - ERROR - ValidationError: connection reset by peer
+2025-10-30 04:23:33,155 - service.payment - ERROR - LookupError: unexpected None value
+Traceback (most recent call last):
+  File "/app/db.connector.py", line 355, in <module>
+    run()
+LookupError: LookupError: unexpected None value
+2025-10-30 04:23:03,155 - network.sock - ERROR - EOFError: serialization failed
+2025-10-30 04:22:33,155 - main - ERROR - json.JSONDecodeError: index out of range
+Traceback (most recent call last):
+  File "/app/file.handler.py", line 132, in <module>
+    process_item()
+json.JSONDecodeError: json.JSONDecodeError: index out of range
+2025-10-30 04:22:03,155 - network.sock - ERROR - InternalError: permission denied
+Traceback (most recent call last):
+  File "/app/db.connector.py", line 14, in <module>
+    handle_request()
+InternalError: InternalError: permission denied
+2025-10-30 04:21:33,155 - main - DEBUG - ZipImportError: invalid input encountered
+2025-10-30 04:21:03,155 - service.payment - ERROR - ZeroDivisionError: unexpected None value
+2025-10-30 04:20:33,156 - db.connector - INFO - FutureWarning: index out of range
+2025-10-30 04:20:03,156 - api.v1.users - ERROR - NotSupportedError: serialization failed
+2025-10-30 04:19:33,156 - service.payment - ERROR - InternalError: invalid input encountered
+2025-10-30 04:19:03,156 - api.v1.users - ERROR - FileNotFoundError: connection reset by peer
+Traceback (most recent call last):
+  File "/app/worker.pool.py", line 319, in <module>
+    run()
+FileNotFoundError: FileNotFoundError: connection reset by peer
+2025-10-30 04:18:33,156 - file.handler - ERROR - ZeroDivisionError: connection reset by peer
+2025-10-30 04:18:03,156 - auth - ERROR - jwt.exceptions.InvalidTokenError: index out of range
+Traceback (most recent call last):
+  File "/app/file.handler.py", line 76, in <module>
+    process_item()
+jwt.exceptions.InvalidTokenError: jwt.exceptions.InvalidTokenError: index out of range
+2025-10-30 04:17:33,156 - api.v1.users - WARNING - PermissionError: connection reset by peer
+2025-10-30 04:17:03,156 - auth - ERROR - UnsupportedOperation: connection reset by peer
+Traceback (most recent call last):
+  File "/app/file.handler.py", line 308, in <module>
+    run()
+UnsupportedOperation: UnsupportedOperation: connection reset by peer
+2025-10-30 04:16:33,156 - network.sock - ERROR - django.core.exceptions.ObjectDoesNotExist: type mismatch
+2025-10-30 04:16:03,156 - auth - INFO - asyncio.IncompleteReadError: failed to open resource
+2025-10-30 04:15:33,156 - db.connector - ERROR - ssl.SSLError: serialization failed
+2025-10-30 04:15:03,156 - scheduler - INFO - asyncio.TimeoutError: operation timed out
+2025-10-30 04:14:33,156 - auth - ERROR - xml.etree.ElementTree.ParseError: operation timed out
+2025-10-30 04:14:03,156 - scheduler - ERROR - FileNotFoundError: operation timed out
+2025-10-30 04:13:33,156 - utils.parser - ERROR - werkzeug.exceptions.BadRequest: type mismatch
+Traceback (most recent call last):
+  File "/app/scheduler.py", line 124, in <module>
+    main()
+werkzeug.exceptions.BadRequest: werkzeug.exceptions.BadRequest: type mismatch
+2025-10-30 04:13:03,156 - scheduler - ERROR - InterfaceError: invalid input encountered
+2025-10-30 04:12:33,156 - worker.pool - ERROR - UnicodeTranslateError: connection reset by peer
+Traceback (most recent call last):
+  File "/app/auth.py", line 69, in <module>
+    process_item()
+UnicodeTranslateError: UnicodeTranslateError: connection reset by peer
+2025-10-30 04:12:03,156 - api.v1.users - ERROR - ZeroDivisionError: simulated failure in processing request
+Traceback (most recent call last):
+  File "/app/network.sock.py", line 186, in <module>
+    process_item()
+ZeroDivisionError: ZeroDivisionError: simulated failure in processing request
+2025-10-30 04:11:33,156 - network.sock - ERROR - FileExistsError: operation timed out
+2025-10-30 04:11:03,156 - scheduler - ERROR - requests.exceptions.ConnectionError: simulated failure in processing request
+2025-10-30 04:10:33,156 - service.payment - ERROR - socket.timeout: type mismatch
+2025-10-30 04:10:03,156 - file.handler - ERROR - NotADirectoryError: index out of range
+2025-10-30 04:09:33,156 - network.sock - ERROR - ProgrammingError: connection reset by peer
+Traceback (most recent call last):
+  File "/app/network.sock.py", line 350, in <module>
+    handle_request()
+ProgrammingError: ProgrammingError: connection reset by peer
+2025-10-30 04:09:03,156 - api.v1.users - ERROR - NotSupportedError: operation timed out
+2025-10-30 04:08:33,156 - auth - ERROR - asyncio.IncompleteReadError: operation timed out
+2025-10-30 04:08:03,156 - main - ERROR - werkzeug.exceptions.InternalServerError: permission denied
+2025-10-30 04:07:33,156 - scheduler - ERROR - ConnectionRefusedError: invalid input encountered
+Traceback (most recent call last):
+  File "/app/main.py", line 181, in <module>
+    main()
+ConnectionRefusedError: ConnectionRefusedError: invalid input encountered
+2025-10-30 04:07:03,156 - scheduler - ERROR - multiprocessing.ProcessError: failed to open resource
+Traceback (most recent call last):
+  File "/app/auth.py", line 135, in <module>
+    handle_request()
+multiprocessing.ProcessError: multiprocessing.ProcessError: failed to open resource
+2025-10-30 04:06:33,156 - main - WARNING - ReferenceError: permission denied
+2025-10-30 04:06:03,156 - network.sock - INFO - socket.herror: operation timed out
+2025-10-30 04:05:33,156 - utils.parser - ERROR - TimeoutError: simulated failure in processing request
+2025-10-30 04:05:03,156 - db.connector - WARNING - BrokenProcessPool: unexpected None value
+2025-10-30 04:04:33,156 - service.payment - ERROR - EOFError: invalid input encountered
+2025-10-30 04:04:03,156 - utils.parser - ERROR - pickle.PickleError: permission denied
+2025-10-30 04:03:33,156 - service.payment - ERROR - http.client.HTTPException: unexpected None value
+2025-10-30 04:03:03,156 - utils.parser - ERROR - EOFError: index out of range
+2025-10-30 04:02:33,156 - service.payment - ERROR - KeyboardInterrupt: index out of range
+2025-10-30 04:02:03,156 - worker.pool - ERROR - xml.etree.ElementTree.ParseError: type mismatch
+2025-10-30 04:01:33,156 - db.connector - ERROR - multiprocessing.BufferTooShort: operation timed out
+2025-10-30 04:01:03,156 - scheduler - ERROR - ssl.SSLError: type mismatch
+2025-10-30 04:00:33,156 - network.sock - ERROR - jwt.exceptions.ExpiredSignatureError: operation timed out
+2025-10-30 04:00:03,156 - main - CRITICAL - NameError: serialization failed
+2025-10-30 03:59:33,156 - network.sock - ERROR - DeprecationWarning: index out of range
+2025-10-30 03:59:03,156 - network.sock - ERROR - BrokenProcessPool: permission denied
+Traceback (most recent call last):
+  File "/app/network.sock.py", line 258, in <module>
+    main()
+BrokenProcessPool: BrokenProcessPool: permission denied
+2025-10-30 03:58:33,156 - network.sock - ERROR - UnicodeWarning: unexpected None value
+2025-10-30 03:58:03,156 - api.v1.users - DEBUG - UnboundLocalError: operation timed out
+2025-10-30 03:57:33,156 - main - ERROR - UnboundLocalError: invalid input encountered
+2025-10-30 03:57:03,156 - api.v1.users - INFO - asyncio.CancelledError: simulated failure in processing request
+2025-10-30 03:56:33,156 - worker.pool - ERROR - threading.ThreadError: permission denied
+Traceback (most recent call last):
+  File "/app/network.sock.py", line 152, in <module>
+    handle_request()
+threading.ThreadError: threading.ThreadError: permission denied
+2025-10-30 03:56:03,156 - worker.pool - WARNING - MyAppError: simulated failure in processing request
+2025-10-30 03:55:33,156 - service.payment - ERROR - UserWarning: failed to open resource
+2025-10-30 03:55:03,156 - auth - WARNING - EOFError: failed to open resource
+2025-10-30 03:54:33,156 - auth - ERROR - KeyboardInterrupt: unexpected None value
+2025-10-30 03:54:03,156 - db.connector - ERROR - concurrent.futures.TimeoutError: permission denied
+2025-10-30 03:53:33,156 - file.handler - ERROR - FileExistsError: unexpected None value
+2025-10-30 03:53:03,156 - db.connector - ERROR - django.core.exceptions.ValidationError: serialization failed
+2025-10-30 03:52:33,156 - network.sock - ERROR - socket.timeout: invalid input encountered
+2025-10-30 03:52:03,156 - scheduler - ERROR - NotSupportedError: serialization failed
+2025-10-30 03:51:33,156 - main - WARNING - Warning: connection reset by peer
+2025-10-30 03:51:03,156 - network.sock - ERROR - RuntimeError: connection reset by peer
+2025-10-30 03:50:33,156 - auth - WARNING - RateLimitError: invalid input encountered
+2025-10-30 03:50:03,156 - network.sock - DEBUG - werkzeug.exceptions.BadRequest: unexpected None value
+2025-10-30 03:49:33,156 - network.sock - ERROR - numpy.AxisError: serialization failed
+2025-10-30 03:49:03,156 - service.payment - WARNING - werkzeug.exceptions.InternalServerError: operation timed out
+2025-10-30 03:48:33,156 - main - ERROR - GeneratorExit: invalid input encountered
+Traceback (most recent call last):
+  File "/app/utils.parser.py", line 134, in <module>
+    handle_request()
+GeneratorExit: GeneratorExit: invalid input encountered
+2025-10-30 03:48:03,156 - main - ERROR - BytesWarning: type mismatch
+Traceback (most recent call last):
+  File "/app/file.handler.py", line 103, in <module>
+    handle_request()
+BytesWarning: BytesWarning: type mismatch
+2025-10-30 03:47:33,157 - scheduler - ERROR - OverflowError: type mismatch
+Traceback (most recent call last):
+  File "/app/main.py", line 369, in <module>
+    process_item()
+OverflowError: OverflowError: type mismatch
+2025-10-30 03:47:03,157 - service.payment - ERROR - socket.gaierror: invalid input encountered
+Traceback (most recent call last):
+  File "/app/network.sock.py", line 260, in <module>
+    run()
+socket.gaierror: socket.gaierror: invalid input encountered
+2025-10-30 03:46:33,157 - utils.parser - ERROR - RateLimitError: permission denied
+2025-10-30 03:46:03,157 - db.connector - ERROR - UnicodeWarning: failed to open resource
+Traceback (most recent call last):
+  File "/app/main.py", line 198, in <module>
+    handle_request()
+UnicodeWarning: UnicodeWarning: failed to open resource
+2025-10-30 03:45:33,157 - service.payment - ERROR - jwt.exceptions.InvalidTokenError: connection reset by peer
+Traceback (most recent call last):
+  File "/app/utils.parser.py", line 148, in <module>
+    process_item()
+jwt.exceptions.InvalidTokenError: jwt.exceptions.InvalidTokenError: connection reset by peer
+2025-10-30 03:45:03,157 - worker.pool - ERROR - socket.herror: type mismatch
+Traceback (most recent call last):
+  File "/app/service.payment.py", line 400, in <module>
+    run()
+socket.herror: socket.herror: type mismatch
+2025-10-30 03:44:33,157 - scheduler - ERROR - AuthenticationError: index out of range
+2025-10-30 03:44:03,157 - service.payment - ERROR - ZipImportError: failed to open resource
+Traceback (most recent call last):
+  File "/app/file.handler.py", line 101, in <module>
+    process_item()
+ZipImportError: ZipImportError: failed to open resource
+2025-10-30 03:43:33,157 - auth - WARNING - BlockingIOError: index out of range
+2025-10-30 03:43:03,157 - auth - DEBUG - DataError: unexpected None value
+2025-10-30 03:42:33,157 - utils.parser - ERROR - TypeError: serialization failed
+Traceback (most recent call last):
+  File "/app/utils.parser.py", line 235, in <module>
+    process_item()
+TypeError: TypeError: serialization failed
+2025-10-30 03:42:03,157 - api.v1.users - DEBUG - ArithmeticError: permission denied
+2025-10-30 03:41:33,157 - db.connector - WARNING - UnicodeTranslateError: permission denied
+2025-10-30 03:41:03,157 - db.connector - ERROR - MemoryError: unexpected None value
+Traceback (most recent call last):
+  File "/app/main.py", line 165, in <module>
+    main()
+MemoryError: MemoryError: unexpected None value
+2025-10-30 03:40:33,157 - scheduler - ERROR - cryptography.exceptions.InvalidKey: serialization failed
+2025-10-30 03:40:03,157 - main - ERROR - BytesWarning: permission denied
+2025-10-30 03:39:33,157 - worker.pool - INFO - PermissionError: index out of range
+2025-10-30 03:39:03,157 - main - ERROR - ZipImportError: failed to open resource
+2025-10-30 03:38:33,157 - worker.pool - ERROR - IOError: failed to open resource
+Traceback (most recent call last):
+  File "/app/db.connector.py", line 90, in <module>
+    main()
+IOError: IOError: failed to open resource
+2025-10-30 03:38:03,157 - network.sock - ERROR - MyAppError: index out of range
+Traceback (most recent call last):
+  File "/app/worker.pool.py", line 371, in <module>
+    process_item()
+MyAppError: MyAppError: index out of range
+2025-10-30 03:37:33,157 - utils.parser - ERROR - multiprocessing.BufferTooShort: index out of range
+2025-10-30 03:37:03,157 - main - ERROR - socket.timeout: operation timed out
+Traceback (most recent call last):
+  File "/app/scheduler.py", line 341, in <module>
+    run()
+socket.timeout: socket.timeout: operation timed out
+2025-10-30 03:36:33,157 - worker.pool - WARNING - ReferenceError: simulated failure in processing request
+2025-10-30 03:36:03,157 - api.v1.users - WARNING - IntegrityError: permission denied
+2025-10-30 03:35:33,157 - db.connector - ERROR - NotSupportedError: operation timed out
+2025-10-30 03:35:03,157 - service.payment - ERROR - requests.exceptions.SSLError: invalid input encountered
+2025-10-30 03:34:33,157 - network.sock - WARNING - ArithmeticError: simulated failure in processing request
+2025-10-30 03:34:03,157 - db.connector - ERROR - NameError: index out of range
+2025-10-30 03:33:33,157 - api.v1.users - ERROR - requests.exceptions.TooManyRedirects: index out of range
+Traceback (most recent call last):
+  File "/app/main.py", line 233, in <module>
+    handle_request()
+requests.exceptions.TooManyRedirects: requests.exceptions.TooManyRedirects: index out of range
+2025-10-30 03:33:03,157 - db.connector - ERROR - ssl.SSLError: type mismatch
+Traceback (most recent call last):
+  File "/app/db.connector.py", line 92, in <module>
+    process_item()
+ssl.SSLError: ssl.SSLError: type mismatch
+2025-10-30 03:32:33,157 - network.sock - ERROR - IntegrityError: operation timed out
+2025-10-30 03:32:03,157 - service.payment - ERROR - ImportError: type mismatch
+Traceback (most recent call last):
+  File "/app/db.connector.py", line 216, in <module>
+    main()
+ImportError: ImportError: type mismatch
+2025-10-30 03:31:33,157 - service.payment - ERROR - MemoryError: failed to open resource
+2025-10-30 03:31:03,157 - main - WARNING - requests.exceptions.TooManyRedirects: simulated failure in processing request
+2025-10-30 03:30:33,157 - scheduler - ERROR - ChildProcessError: index out of range
+2025-10-30 03:30:03,157 - utils.parser - ERROR - KeyboardInterrupt: unexpected None value
+Traceback (most recent call last):
+  File "/app/auth.py", line 292, in <module>
+    handle_request()
+KeyboardInterrupt: KeyboardInterrupt: unexpected None value
+2025-10-30 03:29:33,157 - db.connector - ERROR - FileExistsError: permission denied
+2025-10-30 03:29:03,157 - api.v1.users - ERROR - DataError: connection reset by peer
+2025-10-30 03:28:33,157 - network.sock - WARNING - MyAppError: failed to open resource
+2025-10-30 03:28:03,157 - utils.parser - ERROR - ResourceWarning: failed to open resource
+2025-10-30 03:27:33,157 - service.payment - WARNING - BrokenPipeError: invalid input encountered
+2025-10-30 03:27:03,157 - worker.pool - WARNING - cryptography.exceptions.InvalidKey: type mismatch
+2025-10-30 03:26:33,157 - service.payment - ERROR - SyntaxError: index out of range
+2025-10-30 03:26:03,157 - main - ERROR - RateLimitError: unexpected None value
+2025-10-30 03:25:33,157 - utils.parser - ERROR - UnicodeWarning: permission denied
+2025-10-30 03:25:03,158 - scheduler - DEBUG - KeyboardInterrupt: serialization failed
+2025-10-30 03:24:33,158 - network.sock - ERROR - cryptography.exceptions.InvalidSignature: simulated failure in processing request
+Traceback (most recent call last):
+  File "/app/utils.parser.py", line 371, in <module>
+    handle_request()
+cryptography.exceptions.InvalidSignature: cryptography.exceptions.InvalidSignature: simulated failure in processing request
+2025-10-30 03:24:03,158 - network.sock - DEBUG - UnsupportedOperation: permission denied
+2025-10-30 03:23:33,158 - auth - ERROR - yaml.YAMLError: invalid input encountered
+2025-10-30 03:23:03,158 - utils.parser - ERROR - fastapi.exceptions.RequestValidationError: simulated failure in processing request
+2025-10-30 03:22:33,158 - network.sock - INFO - EOFError: invalid input encountered
+2025-10-30 03:22:03,158 - utils.parser - WARNING - ZeroDivisionError: type mismatch
+2025-10-30 03:21:33,158 - main - ERROR - LookupError: type mismatch
+2025-10-30 03:21:03,158 - service.payment - ERROR - pickle.PickleError: permission denied
+2025-10-30 03:20:33,158 - auth - ERROR - SystemExit: index out of range
+2025-10-30 03:20:03,158 - db.connector - ERROR - ZipImportError: invalid input encountered
+2025-10-30 03:19:33,158 - worker.pool - CRITICAL - StopAsyncIteration: type mismatch
+2025-10-30 03:19:03,158 - auth - ERROR - ImportWarning: operation timed out
+Traceback (most recent call last):
+  File "/app/service.payment.py", line 220, in <module>
+    run()
+ImportWarning: ImportWarning: operation timed out
+2025-10-30 03:18:33,158 - api.v1.users - ERROR - BytesWarning: serialization failed
+2025-10-30 03:18:03,158 - utils.parser - CRITICAL - ProcessLookupError: failed to open resource
+2025-10-30 03:17:33,158 - utils.parser - ERROR - werkzeug.exceptions.BadRequest: index out of range
+2025-10-30 03:17:03,158 - utils.parser - CRITICAL - IOError: invalid input encountered
+2025-10-30 03:16:33,158 - utils.parser - CRITICAL - InternalError: operation timed out
+2025-10-30 03:16:03,158 - worker.pool - ERROR - NotSupportedError: failed to open resource
+2025-10-30 03:15:33,158 - utils.parser - ERROR - BytesWarning: serialization failed
+Traceback (most recent call last):
+  File "/app/worker.pool.py", line 368, in <module>
+    process_item()
+BytesWarning: BytesWarning: serialization failed
+2025-10-30 03:15:03,158 - auth - DEBUG - UnicodeDecodeError: index out of range
+2025-10-30 03:14:33,158 - auth - ERROR - AssertionError: serialization failed
+2025-10-30 03:14:03,158 - worker.pool - WARNING - multiprocessing.AuthenticationError: serialization failed
+2025-10-30 03:13:33,158 - file.handler - ERROR - socket.gaierror: serialization failed
+Traceback (most recent call last):
+  File "/app/api.v1.users.py", line 331, in <module>
+    main()
+socket.gaierror: socket.gaierror: serialization failed
+2025-10-30 03:13:03,158 - auth - ERROR - requests.exceptions.SSLError: simulated failure in processing request
+2025-10-30 03:12:33,158 - api.v1.users - ERROR - ProgrammingError: type mismatch
+2025-10-30 03:12:03,158 - api.v1.users - ERROR - RuntimeWarning: connection reset by peer
+2025-10-30 03:11:33,158 - worker.pool - WARNING - FloatingPointError: permission denied
+2025-10-30 03:11:03,158 - worker.pool - WARNING - csv.Error: invalid input encountered
+2025-10-30 03:10:33,158 - utils.parser - DEBUG - ProcessLookupError: failed to open resource
+2025-10-30 03:10:03,158 - network.sock - DEBUG - RuntimeWarning: invalid input encountered
+2025-10-30 03:09:33,158 - network.sock - ERROR - NotADirectoryError: permission denied
+Traceback (most recent call last):
+  File "/app/worker.pool.py", line 309, in <module>
+    handle_request()
+NotADirectoryError: NotADirectoryError: permission denied
+2025-10-30 03:09:03,158 - file.handler - ERROR - multiprocessing.BufferTooShort: permission denied
+Traceback (most recent call last):
+  File "/app/service.payment.py", line 177, in <module>
+    run()
+multiprocessing.BufferTooShort: multiprocessing.BufferTooShort: permission denied
+2025-10-30 03:08:33,158 - db.connector - ERROR - werkzeug.exceptions.NotFound: index out of range
+2025-10-30 03:08:03,158 - db.connector - ERROR - IndexError: index out of range
+2025-10-30 03:07:33,158 - db.connector - ERROR - BrokenPipeError: operation timed out
+2025-10-30 03:07:03,158 - service.payment - ERROR - EOFError: operation timed out
+2025-10-30 03:06:33,158 - utils.parser - ERROR - InterfaceError: simulated failure in processing request
+2025-10-30 03:06:03,158 - scheduler - ERROR - SystemExit: type mismatch
+Traceback (most recent call last):
+  File "/app/file.handler.py", line 288, in <module>
+    process_item()
+SystemExit: SystemExit: type mismatch
+2025-10-30 03:05:33,158 - auth - ERROR - socket.gaierror: invalid input encountered
+2025-10-30 03:05:03,158 - utils.parser - ERROR - threading.ThreadError: serialization failed
+2025-10-30 03:04:33,158 - auth - WARNING - GeneratorExit: unexpected None value
+2025-10-30 03:04:03,158 - main - ERROR - asyncio.IncompleteReadError: serialization failed
+Traceback (most recent call last):
+  File "/app/scheduler.py", line 178, in <module>
+    run()
+asyncio.IncompleteReadError: asyncio.IncompleteReadError: serialization failed
+2025-10-30 03:03:33,158 - main - ERROR - TimeoutError: unexpected None value
+2025-10-30 03:03:03,158 - api.v1.users - ERROR - UnboundLocalError: unexpected None value
+Traceback (most recent call last):
+  File "/app/scheduler.py", line 311, in <module>
+    process_item()
+UnboundLocalError: UnboundLocalError: unexpected None value
+2025-10-30 03:02:33,158 - auth - ERROR - MemoryError: unexpected None value
+2025-10-30 03:02:03,158 - service.payment - ERROR - NotImplementedError: permission denied
+2025-10-30 03:01:33,159 - file.handler - ERROR - FileNotFoundError: permission denied
+2025-10-30 03:01:03,159 - main - ERROR - NotSupportedError: permission denied
+2025-10-30 03:00:33,159 - auth - ERROR - ValidationError: operation timed out
+2025-10-30 03:00:03,159 - db.connector - ERROR - requests.exceptions.TooManyRedirects: invalid input encountered
+2025-10-30 02:59:33,159 - file.handler - ERROR - NotImplementedError: unexpected None value
+Traceback (most recent call last):
+  File "/app/main.py", line 290, in <module>
+    process_item()
+NotImplementedError: NotImplementedError: unexpected None value
+2025-10-30 02:59:03,159 - network.sock - DEBUG - ProgrammingError: permission denied
+2025-10-30 02:58:33,159 - service.payment - ERROR - ZipImportError: invalid input encountered
+2025-10-30 02:58:03,159 - service.payment - WARNING - concurrent.futures.TimeoutError: operation timed out
+2025-10-30 02:57:33,159 - utils.parser - INFO - cryptography.exceptions.InvalidSignature: type mismatch
+2025-10-30 02:57:03,159 - utils.parser - ERROR - PackageNotFoundError: type mismatch
+2025-10-30 02:56:33,159 - worker.pool - ERROR - EOFError: permission denied
+Traceback (most recent call last):
+  File "/app/db.connector.py", line 57, in <module>
+    handle_request()
+EOFError: EOFError: permission denied
+2025-10-30 02:56:03,159 - db.connector - WARNING - ImportWarning: unexpected None value
+2025-10-30 02:55:33,159 - service.payment - ERROR - yaml.YAMLError: invalid input encountered
+2025-10-30 02:55:03,159 - network.sock - INFO - MemoryError: index out of range
+2025-10-30 02:54:33,159 - main - ERROR - OSError: serialization failed
+2025-10-30 02:54:03,159 - api.v1.users - ERROR - multiprocessing.ProcessError: invalid input encountered
+Traceback (most recent call last):
+  File "/app/service.payment.py", line 198, in <module>
+    main()
+multiprocessing.ProcessError: multiprocessing.ProcessError: invalid input encountered
+2025-10-30 02:53:33,159 - worker.pool - ERROR - PermissionError: connection reset by peer
+2025-10-30 02:53:03,159 - main - ERROR - UnboundLocalError: serialization failed
+2025-10-30 02:52:33,159 - worker.pool - ERROR - numpy.AxisError: index out of range
+2025-10-30 02:52:03,159 - file.handler - ERROR - ProcessLookupError: serialization failed
+2025-10-30 02:51:33,159 - db.connector - ERROR - AttributeError: invalid input encountered
+2025-10-30 02:51:03,159 - scheduler - ERROR - fastapi.exceptions.RequestValidationError: type mismatch
+Traceback (most recent call last):
+  File "/app/worker.pool.py", line 379, in <module>
+    process_item()
+fastapi.exceptions.RequestValidationError: fastapi.exceptions.RequestValidationError: type mismatch
+2025-10-30 02:50:33,159 - main - ERROR - MemoryError: unexpected None value
+Traceback (most recent call last):
+  File "/app/main.py", line 35, in <module>
+    main()
+MemoryError: MemoryError: unexpected None value
+2025-10-30 02:50:03,159 - worker.pool - ERROR - jwt.exceptions.InvalidTokenError: permission denied
+2025-10-30 02:49:33,159 - network.sock - ERROR - FileExistsError: type mismatch
+2025-10-30 02:49:03,159 - worker.pool - ERROR - AuthorizationError: connection reset by peer
+2025-10-30 02:48:33,159 - auth - ERROR - BufferError: simulated failure in processing request
+Traceback (most recent call last):
+  File "/app/scheduler.py", line 80, in <module>
+    process_item()
+BufferError: BufferError: simulated failure in processing request
+2025-10-30 02:48:03,159 - worker.pool - ERROR - IndentationError: permission denied
+2025-10-30 02:47:33,159 - api.v1.users - ERROR - multiprocessing.AuthenticationError: connection reset by peer
+2025-10-30 02:47:03,159 - file.handler - ERROR - StopIteration: operation timed out
+Traceback (most recent call last):
+  File "/app/db.connector.py", line 170, in <module>
+    handle_request()
+StopIteration: StopIteration: operation timed out
+2025-10-30 02:46:33,159 - main - ERROR - cryptography.exceptions.InvalidKey: index out of range
+Traceback (most recent call last):
+  File "/app/auth.py", line 176, in <module>
+    run()
+cryptography.exceptions.InvalidKey: cryptography.exceptions.InvalidKey: index out of range
+2025-10-30 02:46:03,159 - main - ERROR - SyntaxWarning: invalid input encountered
+2025-10-30 02:45:33,159 - db.connector - ERROR - UnicodeTranslateError: connection reset by peer
+Traceback (most recent call last):
+  File "/app/worker.pool.py", line 391, in <module>
+    process_item()
+UnicodeTranslateError: UnicodeTranslateError: connection reset by peer
+2025-10-30 02:45:03,159 - scheduler - ERROR - ConnectionRefusedError: invalid input encountered
+2025-10-30 02:44:33,159 - db.connector - ERROR - socket.herror: type mismatch
+Traceback (most recent call last):
+  File "/app/api.v1.users.py", line 130, in <module>
+    main()
+socket.herror: socket.herror: type mismatch
+2025-10-30 02:44:03,159 - api.v1.users - ERROR - ConnectionResetError: serialization failed
+Traceback (most recent call last):
+  File "/app/db.connector.py", line 100, in <module>
+    handle_request()
+ConnectionResetError: ConnectionResetError: serialization failed
+2025-10-30 02:43:33,159 - utils.parser - WARNING - http.client.HTTPException: serialization failed
+2025-10-30 02:43:03,159 - main - ERROR - json.JSONDecodeError: unexpected None value
+2025-10-30 02:42:33,159 - utils.parser - ERROR - NotSupportedError: index out of range
+2025-10-30 02:42:03,159 - file.handler - ERROR - django.core.exceptions.ValidationError: permission denied
+2025-10-30 02:41:33,159 - auth - ERROR - IntegrityError: invalid input encountered
+2025-10-30 02:41:03,159 - db.connector - ERROR - ResourceWarning: permission denied
+2025-10-30 02:40:33,159 - auth - ERROR - socket.gaierror: type mismatch
+2025-10-30 02:40:03,159 - service.payment - ERROR - RecursionError: permission denied
+Traceback (most recent call last):
+  File "/app/file.handler.py", line 375, in <module>
+    main()
+RecursionError: RecursionError: permission denied
+2025-10-30 02:39:33,159 - service.payment - ERROR - StopIteration: failed to open resource
+2025-10-30 02:39:03,159 - utils.parser - ERROR - IOError: type mismatch
+Traceback (most recent call last):
+  File "/app/worker.pool.py", line 208, in <module>
+    handle_request()
+IOError: IOError: type mismatch
+2025-10-30 02:38:33,159 - file.handler - ERROR - MemoryError: type mismatch
+Traceback (most recent call last):
+  File "/app/db.connector.py", line 295, in <module>
+    handle_request()
+MemoryError: MemoryError: type mismatch
+2025-10-30 02:38:03,159 - worker.pool - ERROR - UnsupportedOperation: type mismatch
+Traceback (most recent call last):
+  File "/app/api.v1.users.py", line 189, in <module>
+    process_item()
+UnsupportedOperation: UnsupportedOperation: type mismatch
+2025-10-30 02:37:33,159 - network.sock - ERROR - GeneratorExit: index out of range
+2025-10-30 02:37:03,159 - file.handler - WARNING - ModuleNotFoundError: operation timed out
+2025-10-30 02:36:33,160 - service.payment - ERROR - SyntaxWarning: index out of range
+Traceback (most recent call last):
+  File "/app/scheduler.py", line 184, in <module>
+    handle_request()
+SyntaxWarning: SyntaxWarning: index out of range
+2025-10-30 02:36:03,160 - scheduler - ERROR - InterruptedError: unexpected None value
+Traceback (most recent call last):
+  File "/app/db.connector.py", line 269, in <module>
+    main()
+InterruptedError: InterruptedError: unexpected None value
+2025-10-30 02:35:33,160 - file.handler - INFO - ChildProcessError: serialization failed
+2025-10-30 02:35:03,160 - network.sock - ERROR - asyncio.CancelledError: serialization failed
+2025-10-30 02:34:33,160 - api.v1.users - WARNING - StopAsyncIteration: operation timed out
+2025-10-30 02:34:03,160 - file.handler - ERROR - SystemExit: permission denied
+2025-10-30 02:33:33,160 - utils.parser - ERROR - KeyboardInterrupt: index out of range
+2025-10-30 02:33:03,160 - utils.parser - CRITICAL - socket.herror: type mismatch
+2025-10-30 02:32:33,160 - main - DEBUG - werkzeug.exceptions.NotFound: index out of range
+2025-10-30 02:32:03,160 - network.sock - ERROR - jwt.exceptions.ExpiredSignatureError: unexpected None value
+2025-10-30 02:31:33,160 - main - ERROR - ArithmeticError: simulated failure in processing request
+2025-10-30 02:31:03,160 - file.handler - ERROR - OSError: connection reset by peer
+2025-10-30 02:30:33,160 - worker.pool - ERROR - ConnectionError: index out of range
+2025-10-30 02:30:03,160 - service.payment - ERROR - requests.exceptions.ConnectionError: invalid input encountered
+2025-10-30 02:29:33,160 - scheduler - WARNING - UserWarning: simulated failure in processing request
+2025-10-30 02:29:03,160 - network.sock - ERROR - ImportWarning: failed to open resource
+Traceback (most recent call last):
+  File "/app/db.connector.py", line 201, in <module>
+    run()
+ImportWarning: ImportWarning: failed to open resource
+2025-10-30 02:28:33,160 - auth - ERROR - ZipImportError: type mismatch
+2025-10-30 02:28:03,160 - api.v1.users - ERROR - MyAppError: unexpected None value
+2025-10-30 02:27:33,160 - utils.parser - ERROR - IndentationError: invalid input encountered
+Traceback (most recent call last):
+  File "/app/scheduler.py", line 86, in <module>
+    handle_request()
+IndentationError: IndentationError: invalid input encountered
+2025-10-30 02:27:03,160 - db.connector - WARNING - SystemExit: index out of range
+2025-10-30 02:26:33,160 - db.connector - ERROR - jwt.exceptions.ExpiredSignatureError: serialization failed
+2025-10-30 02:26:03,160 - db.connector - WARNING - ThirdPartyAPIError: serialization failed
+2025-10-30 02:25:33,160 - service.payment - ERROR - KeyboardInterrupt: unexpected None value
+Traceback (most recent call last):
+  File "/app/auth.py", line 324, in <module>
+    process_item()
+KeyboardInterrupt: KeyboardInterrupt: unexpected None value
+2025-10-30 02:25:03,160 - scheduler - ERROR - ssl.SSLError: invalid input encountered
+2025-10-30 02:24:33,160 - file.handler - ERROR - NameError: operation timed out
+2025-10-30 02:24:03,160 - auth - ERROR - ImportWarning: index out of range
+2025-10-30 02:23:33,160 - file.handler - WARNING - Warning: failed to open resource
+2025-10-30 02:23:03,160 - db.connector - WARNING - xml.etree.ElementTree.ParseError: unexpected None value
+2025-10-30 02:22:33,160 - auth - ERROR - csv.Error: unexpected None value
+2025-10-30 02:22:03,160 - utils.parser - DEBUG - ValidationError: unexpected None value
+2025-10-30 02:21:33,160 - api.v1.users - ERROR - werkzeug.exceptions.BadRequest: simulated failure in processing request
+Traceback (most recent call last):
+  File "/app/auth.py", line 112, in <module>
+    main()
+werkzeug.exceptions.BadRequest: werkzeug.exceptions.BadRequest: simulated failure in processing request
+2025-10-30 02:21:03,160 - file.handler - CRITICAL - UnicodeDecodeError: connection reset by peer
+2025-10-30 02:20:33,160 - utils.parser - ERROR - socket.gaierror: index out of range
+Traceback (most recent call last):
+  File "/app/auth.py", line 345, in <module>
+    process_item()
+socket.gaierror: socket.gaierror: index out of range
+2025-10-30 02:20:03,160 - worker.pool - ERROR - FutureWarning: operation timed out
+2025-10-30 02:19:33,160 - utils.parser - INFO - ResourceWarning: type mismatch
+2025-10-30 02:19:03,160 - api.v1.users - ERROR - ThirdPartyAPIError: type mismatch
+2025-10-30 02:18:33,160 - service.payment - ERROR - GeneratorExit: operation timed out
+Traceback (most recent call last):
+  File "/app/main.py", line 102, in <module>
+    process_item()
+GeneratorExit: GeneratorExit: operation timed out
+2025-10-30 02:18:03,160 - file.handler - ERROR - pickle.PicklingError: index out of range
+Traceback (most recent call last):
+  File "/app/main.py", line 377, in <module>
+    handle_request()
+pickle.PicklingError: pickle.PicklingError: index out of range
+2025-10-30 02:17:33,160 - api.v1.users - ERROR - UserWarning: permission denied
+Traceback (most recent call last):
+  File "/app/file.handler.py", line 324, in <module>
+    handle_request()
+UserWarning: UserWarning: permission denied
+2025-10-30 02:17:03,160 - worker.pool - ERROR - BufferError: invalid input encountered
+2025-10-30 02:16:33,160 - network.sock - ERROR - IOError: simulated failure in processing request
+Traceback (most recent call last):
+  File "/app/main.py", line 357, in <module>
+    handle_request()
+IOError: IOError: simulated failure in processing request
+2025-10-30 02:16:03,160 - auth - ERROR - SystemExit: type mismatch
+Traceback (most recent call last):
+  File "/app/main.py", line 26, in <module>
+    run()
+SystemExit: SystemExit: type mismatch
+2025-10-30 02:15:33,160 - utils.parser - CRITICAL - ImportWarning: permission denied
+2025-10-30 02:15:03,160 - db.connector - ERROR - RuntimeWarning: operation timed out
+Traceback (most recent call last):
+  File "/app/worker.pool.py", line 137, in <module>
+    main()
+RuntimeWarning: RuntimeWarning: operation timed out
+2025-10-30 02:14:33,160 - auth - WARNING - ThirdPartyAPIError: connection reset by peer
+2025-10-30 02:14:03,160 - network.sock - CRITICAL - IsADirectoryError: index out of range
+2025-10-30 02:13:33,160 - worker.pool - WARNING - threading.ThreadError: serialization failed
+2025-10-30 02:13:03,160 - worker.pool - ERROR - RateLimitError: failed to open resource
+Traceback (most recent call last):
+  File "/app/db.connector.py", line 241, in <module>
+    run()
+RateLimitError: RateLimitError: failed to open resource
+2025-10-30 02:12:33,160 - utils.parser - DEBUG - pickle.PickleError: type mismatch
+2025-10-30 02:12:03,160 - db.connector - ERROR - DataError: index out of range
+2025-10-30 02:11:33,160 - api.v1.users - WARNING - multiprocessing.ProcessError: invalid input encountered
+2025-10-30 02:11:03,160 - scheduler - WARNING - SystemExit: permission denied
+2025-10-30 02:10:33,160 - auth - ERROR - FutureWarning: permission denied
+2025-10-30 02:10:03,160 - service.payment - ERROR - ImportError: invalid input encountered
+Traceback (most recent call last):
+  File "/app/utils.parser.py", line 279, in <module>
+    handle_request()
+ImportError: ImportError: invalid input encountered
+2025-10-30 02:09:33,160 - network.sock - WARNING - ReferenceError: unexpected None value
+2025-10-30 02:09:03,160 - file.handler - ERROR - starlette.exceptions.HTTPException: permission denied
+2025-10-30 02:08:33,160 - file.handler - ERROR - asyncio.CancelledError: unexpected None value
+2025-10-30 02:08:03,160 - auth - WARNING - EOFError: index out of range
+2025-10-30 02:07:33,160 - api.v1.users - ERROR - multiprocessing.ProcessError: type mismatch
+2025-10-30 02:07:03,160 - service.payment - INFO - LookupError: index out of range
+2025-10-30 02:06:33,160 - scheduler - ERROR - DatabaseError: unexpected None value
+2025-10-30 02:06:03,160 - main - ERROR - ConnectionRefusedError: serialization failed
+2025-10-30 02:05:33,160 - api.v1.users - ERROR - csv.Error: serialization failed
+Traceback (most recent call last):
+  File "/app/auth.py", line 51, in <module>
+    main()
+csv.Error: csv.Error: serialization failed
+2025-10-30 02:05:03,160 - main - ERROR - asyncio.IncompleteReadError: serialization failed
+2025-10-30 02:04:33,160 - auth - ERROR - DataError: index out of range
+2025-10-30 02:04:03,160 - network.sock - ERROR - ReferenceError: simulated failure in processing request
+Traceback (most recent call last):
+  File "/app/network.sock.py", line 257, in <module>
+    handle_request()
+ReferenceError: ReferenceError: simulated failure in processing request
+2025-10-30 02:03:33,160 - scheduler - ERROR - ProcessLookupError: type mismatch
+2025-10-30 02:03:03,161 - file.handler - WARNING - Warning: operation timed out
+2025-10-30 02:02:33,161 - api.v1.users - WARNING - FileNotFoundError: type mismatch
+2025-10-30 02:02:03,161 - scheduler - ERROR - numpy.linalg.LinAlgError: permission denied
+Traceback (most recent call last):
+  File "/app/db.connector.py", line 35, in <module>
+    process_item()
+numpy.linalg.LinAlgError: numpy.linalg.LinAlgError: permission denied
+2025-10-30 02:01:33,161 - network.sock - INFO - jwt.exceptions.ExpiredSignatureError: failed to open resource
+2025-10-30 02:01:03,161 - api.v1.users - WARNING - json.JSONDecodeError: failed to open resource
+2025-10-30 02:00:33,161 - api.v1.users - ERROR - werkzeug.exceptions.InternalServerError: permission denied
+2025-10-30 02:00:03,161 - utils.parser - ERROR - UnicodeEncodeError: connection reset by peer
+2025-10-30 01:59:33,161 - scheduler - ERROR - DeprecationWarning: simulated failure in processing request
+Traceback (most recent call last):
+  File "/app/utils.parser.py", line 315, in <module>
+    handle_request()
+DeprecationWarning: DeprecationWarning: simulated failure in processing request
+2025-10-30 01:59:03,161 - worker.pool - ERROR - FileNotFoundError: operation timed out
+Traceback (most recent call last):
+  File "/app/worker.pool.py", line 382, in <module>
+    process_item()
+FileNotFoundError: FileNotFoundError: operation timed out
+2025-10-30 01:58:33,161 - network.sock - ERROR - UnicodeTranslateError: simulated failure in processing request
+2025-10-30 01:58:03,161 - scheduler - ERROR - IntegrityError: invalid input encountered
+Traceback (most recent call last):
+  File "/app/utils.parser.py", line 291, in <module>
+    process_item()
+IntegrityError: IntegrityError: invalid input encountered
+2025-10-30 01:57:33,161 - main - ERROR - IsADirectoryError: unexpected None value
+2025-10-30 01:57:03,161 - network.sock - ERROR - csv.Error: connection reset by peer
+2025-10-30 01:56:33,161 - api.v1.users - ERROR - UnicodeTranslateError: connection reset by peer
+Traceback (most recent call last):
+  File "/app/auth.py", line 80, in <module>
+    process_item()
+UnicodeTranslateError: UnicodeTranslateError: connection reset by peer
+2025-10-30 01:56:03,161 - utils.parser - ERROR - UnsupportedOperation: serialization failed
+2025-10-30 01:55:33,161 - api.v1.users - ERROR - pickle.PickleError: unexpected None value
+Traceback (most recent call last):
+  File "/app/main.py", line 388, in <module>
+    process_item()
+pickle.PickleError: pickle.PickleError: unexpected None value
+2025-10-30 01:55:03,161 - main - ERROR - RateLimitError: serialization failed
+Traceback (most recent call last):
+  File "/app/auth.py", line 198, in <module>
+    process_item()
+RateLimitError: RateLimitError: serialization failed
+2025-10-30 01:54:33,161 - db.connector - DEBUG - django.core.exceptions.ObjectDoesNotExist: simulated failure in processing request
+2025-10-30 01:54:03,161 - main - ERROR - multiprocessing.AuthenticationError: simulated failure in processing request
+2025-10-30 01:53:33,161 - api.v1.users - ERROR - BytesWarning: unexpected None value
+2025-10-30 01:53:03,161 - scheduler - ERROR - PermissionError: failed to open resource
+Traceback (most recent call last):
+  File "/app/file.handler.py", line 224, in <module>
+    run()
+PermissionError: PermissionError: failed to open resource
+2025-10-30 01:52:33,161 - network.sock - ERROR - cryptography.exceptions.InvalidSignature: connection reset by peer
+2025-10-30 01:52:03,161 - utils.parser - INFO - RecursionError: unexpected None value
+2025-10-30 01:51:33,161 - service.payment - ERROR - pickle.PicklingError: permission denied
+2025-10-30 01:51:03,161 - file.handler - DEBUG - werkzeug.exceptions.BadRequest: connection reset by peer
+2025-10-30 01:50:33,161 - file.handler - ERROR - ZeroDivisionError: serialization failed
+2025-10-30 01:50:03,161 - scheduler - ERROR - InternalError: failed to open resource
+2025-10-30 01:49:33,161 - worker.pool - WARNING - asyncio.IncompleteReadError: permission denied
+2025-10-30 01:49:03,161 - file.handler - ERROR - DatabaseError: index out of range
+Traceback (most recent call last):
+  File "/app/service.payment.py", line 204, in <module>
+    handle_request()
+DatabaseError: DatabaseError: index out of range
+2025-10-30 01:48:33,161 - file.handler - DEBUG - TimeoutError: index out of range
+2025-10-30 01:48:03,161 - auth - ERROR - LookupError: type mismatch
+2025-10-30 01:47:33,161 - worker.pool - WARNING - threading.ThreadError: failed to open resource
+2025-10-30 01:47:03,161 - service.payment - ERROR - numpy.AxisError: unexpected None value
+Traceback (most recent call last):
+  File "/app/main.py", line 132, in <module>
+    run()
+numpy.AxisError: numpy.AxisError: unexpected None value
+2025-10-30 01:46:33,161 - auth - ERROR - multiprocessing.ProcessError: failed to open resource
+Traceback (most recent call last):
+  File "/app/network.sock.py", line 179, in <module>
+    handle_request()
+multiprocessing.ProcessError: multiprocessing.ProcessError: failed to open resource
+2025-10-30 01:46:03,161 - db.connector - ERROR - InterruptedError: simulated failure in processing request
+2025-10-30 01:45:33,161 - api.v1.users - ERROR - CustomError: permission denied
+2025-10-30 01:45:03,161 - worker.pool - ERROR - RecursionError: invalid input encountered
+2025-10-30 01:44:33,161 - scheduler - ERROR - IndexError: unexpected None value
+2025-10-30 01:44:03,161 - api.v1.users - CRITICAL - IndexError: operation timed out
+2025-10-30 01:43:33,161 - utils.parser - ERROR - DataError: simulated failure in processing request
+Traceback (most recent call last):
+  File "/app/main.py", line 318, in <module>
+    main()
+DataError: DataError: simulated failure in processing request
+2025-10-30 01:43:03,161 - file.handler - ERROR - ServiceUnavailableError: unexpected None value
+2025-10-30 01:42:33,161 - utils.parser - ERROR - PermissionError: type mismatch
+Traceback (most recent call last):
+  File "/app/utils.parser.py", line 341, in <module>
+    process_item()
+PermissionError: PermissionError: type mismatch
+2025-10-30 01:42:03,161 - api.v1.users - ERROR - csv.Error: index out of range
+2025-10-30 01:41:33,161 - scheduler - ERROR - UnicodeWarning: operation timed out
+2025-10-30 01:41:03,161 - db.connector - ERROR - PackageNotFoundError: unexpected None value
+2025-10-30 01:40:33,161 - utils.parser - ERROR - EOFError: simulated failure in processing request
+Traceback (most recent call last):
+  File "/app/scheduler.py", line 238, in <module>
+    process_item()
+EOFError: EOFError: simulated failure in processing request
+2025-10-30 01:40:03,161 - file.handler - ERROR - TabError: index out of range
+2025-10-30 01:39:33,161 - scheduler - ERROR - IsADirectoryError: permission denied
+Traceback (most recent call last):
+  File "/app/network.sock.py", line 361, in <module>
+    process_item()
+IsADirectoryError: IsADirectoryError: permission denied
+2025-10-30 01:39:03,161 - db.connector - ERROR - ProgrammingError: type mismatch
+2025-10-30 01:38:33,161 - scheduler - DEBUG - ValidationError: unexpected None value
+2025-10-30 01:38:03,161 - utils.parser - WARNING - ImportWarning: operation timed out
+2025-10-30 01:37:33,161 - service.payment - CRITICAL - concurrent.futures.TimeoutError: failed to open resource
+2025-10-30 01:37:03,161 - main - INFO - LookupError: connection reset by peer
+2025-10-30 01:36:33,161 - utils.parser - ERROR - SyntaxWarning: invalid input encountered
+2025-10-30 01:36:03,161 - db.connector - ERROR - BrokenPipeError: serialization failed
+2025-10-30 01:35:33,161 - api.v1.users - ERROR - requests.exceptions.TooManyRedirects: invalid input encountered
+2025-10-30 01:35:03,161 - main - ERROR - http.client.HTTPException: simulated failure in processing request
+2025-10-30 01:34:33,161 - service.payment - ERROR - BufferError: connection reset by peer
+2025-10-30 01:34:03,161 - worker.pool - WARNING - UnicodeDecodeError: index out of range
+2025-10-30 01:33:33,161 - auth - WARNING - ReferenceError: simulated failure in processing request
+2025-10-30 01:33:03,161 - network.sock - ERROR - NotImplementedError: connection reset by peer
+2025-10-30 01:32:33,161 - db.connector - DEBUG - MyAppError: simulated failure in processing request
+2025-10-30 01:32:03,161 - worker.pool - ERROR - BrokenPipeError: operation timed out
+Traceback (most recent call last):
+  File "/app/network.sock.py", line 239, in <module>
+    handle_request()
+BrokenPipeError: BrokenPipeError: operation timed out
+2025-10-30 01:31:33,161 - network.sock - ERROR - BrokenPipeError: type mismatch
+Traceback (most recent call last):
+  File "/app/service.payment.py", line 211, in <module>
+    run()
+BrokenPipeError: BrokenPipeError: type mismatch
+2025-10-30 01:31:03,161 - scheduler - WARNING - NameError: index out of range
+2025-10-30 01:30:33,161 - utils.parser - ERROR - jwt.exceptions.InvalidTokenError: connection reset by peer
+Traceback (most recent call last):
+  File "/app/scheduler.py", line 136, in <module>
+    handle_request()
+jwt.exceptions.InvalidTokenError: jwt.exceptions.InvalidTokenError: connection reset by peer
+2025-10-30 01:30:03,162 - file.handler - ERROR - socket.gaierror: invalid input encountered
+Traceback (most recent call last):
+  File "/app/network.sock.py", line 324, in <module>
+    main()
+socket.gaierror: socket.gaierror: invalid input encountered
+2025-10-30 01:29:33,162 - scheduler - ERROR - ZipImportError: serialization failed
+Traceback (most recent call last):
+  File "/app/main.py", line 354, in <module>
+    main()
+ZipImportError: ZipImportError: serialization failed
+2025-10-30 01:29:03,162 - scheduler - WARNING - UnicodeTranslateError: permission denied
+2025-10-30 01:28:33,162 - scheduler - ERROR - BufferError: unexpected None value
+2025-10-30 01:28:03,162 - worker.pool - ERROR - pickle.PickleError: serialization failed
+2025-10-30 01:27:33,162 - file.handler - ERROR - ProcessLookupError: connection reset by peer
+Traceback (most recent call last):
+  File "/app/worker.pool.py", line 150, in <module>
+    main()
+ProcessLookupError: ProcessLookupError: connection reset by peer
+2025-10-30 01:27:03,162 - service.payment - CRITICAL - ConnectionResetError: operation timed out
+2025-10-30 01:26:33,162 - service.payment - ERROR - Warning: operation timed out
+2025-10-30 01:26:03,162 - file.handler - ERROR - ssl.SSLError: unexpected None value
+Traceback (most recent call last):
+  File "/app/api.v1.users.py", line 396, in <module>
+    handle_request()
+ssl.SSLError: ssl.SSLError: unexpected None value
+2025-10-30 01:25:33,162 - scheduler - WARNING - InternalError: unexpected None value
+2025-10-30 01:25:03,162 - utils.parser - CRITICAL - cryptography.exceptions.InvalidSignature: operation timed out
+2025-10-30 01:24:33,162 - service.payment - ERROR - UnicodeError: failed to open resource
+Traceback (most recent call last):
+  File "/app/file.handler.py", line 341, in <module>
+    main()
+UnicodeError: UnicodeError: failed to open resource
+2025-10-30 01:24:03,162 - utils.parser - WARNING - ModuleNotFoundError: connection reset by peer
+2025-10-30 01:23:33,162 - scheduler - ERROR - UnicodeWarning: serialization failed
+2025-10-30 01:23:03,162 - db.connector - ERROR - concurrent.futures.TimeoutError: permission denied
+Traceback (most recent call last):
+  File "/app/file.handler.py", line 165, in <module>
+    main()
+concurrent.futures.TimeoutError: concurrent.futures.TimeoutError: permission denied
+2025-10-30 01:22:33,162 - scheduler - CRITICAL - IsADirectoryError: permission denied
+2025-10-30 01:22:03,162 - scheduler - ERROR - asyncio.InvalidStateError: operation timed out
+2025-10-30 01:21:33,162 - service.payment - ERROR - OperationalError: operation timed out
+2025-10-30 01:21:03,162 - file.handler - ERROR - SyntaxWarning: connection reset by peer
+2025-10-30 01:20:33,162 - utils.parser - ERROR - MyAppError: type mismatch
+2025-10-30 01:20:03,162 - file.handler - ERROR - StopAsyncIteration: serialization failed
+2025-10-30 01:19:33,162 - api.v1.users - ERROR - cryptography.exceptions.InvalidKey: index out of range
+Traceback (most recent call last):
+  File "/app/file.handler.py", line 127, in <module>
+    handle_request()
+cryptography.exceptions.InvalidKey: cryptography.exceptions.InvalidKey: index out of range
+2025-10-30 01:19:03,162 - main - WARNING - ThirdPartyAPIError: connection reset by peer
+2025-10-30 01:18:33,162 - file.handler - ERROR - RateLimitError: permission denied
+2025-10-30 01:18:03,162 - file.handler - ERROR - RateLimitError: unexpected None value
+2025-10-30 01:17:33,162 - service.payment - DEBUG - RecursionError: connection reset by peer
+2025-10-30 01:17:03,162 - auth - WARNING - SystemError: simulated failure in processing request
+2025-10-30 01:16:33,162 - auth - ERROR - multiprocessing.BufferTooShort: invalid input encountered
+2025-10-30 01:16:03,162 - auth - ERROR - fastapi.exceptions.RequestValidationError: type mismatch
+Traceback (most recent call last):
+  File "/app/main.py", line 257, in <module>
+    handle_request()
+fastapi.exceptions.RequestValidationError: fastapi.exceptions.RequestValidationError: type mismatch
+2025-10-30 01:15:33,162 - auth - ERROR - cryptography.exceptions.InvalidSignature: simulated failure in processing request
+Traceback (most recent call last):
+  File "/app/worker.pool.py", line 284, in <module>
+    process_item()
+cryptography.exceptions.InvalidSignature: cryptography.exceptions.InvalidSignature: simulated failure in processing request
+2025-10-30 01:15:03,162 - auth - ERROR - requests.exceptions.Timeout: unexpected None value
+Traceback (most recent call last):
+  File "/app/db.connector.py", line 278, in <module>
+    run()
+requests.exceptions.Timeout: requests.exceptions.Timeout: unexpected None value
+2025-10-30 01:14:33,162 - scheduler - ERROR - ArithmeticError: type mismatch
+Traceback (most recent call last):
+  File "/app/network.sock.py", line 50, in <module>
+    process_item()
+ArithmeticError: ArithmeticError: type mismatch
+2025-10-30 01:14:03,162 - network.sock - ERROR - GeneratorExit: failed to open resource
+Traceback (most recent call last):
+  File "/app/db.connector.py", line 344, in <module>
+    main()
+GeneratorExit: GeneratorExit: failed to open resource
+2025-10-30 01:13:33,162 - db.connector - ERROR - UnicodeWarning: connection reset by peer
+2025-10-30 01:13:03,162 - auth - WARNING - GeneratorExit: permission denied
+2025-10-30 01:12:33,162 - network.sock - ERROR - yaml.YAMLError: serialization failed
+2025-10-30 01:12:03,162 - db.connector - INFO - StopIteration: failed to open resource
+2025-10-30 01:11:33,162 - scheduler - CRITICAL - CustomError: index out of range
+2025-10-30 01:11:03,162 - auth - CRITICAL - InterfaceError: connection reset by peer
+2025-10-30 01:10:33,162 - main - ERROR - asyncio.TimeoutError: type mismatch
+Traceback (most recent call last):
+  File "/app/scheduler.py", line 310, in <module>
+    run()
+asyncio.TimeoutError: asyncio.TimeoutError: type mismatch
+2025-10-30 01:10:03,162 - network.sock - CRITICAL - InternalError: unexpected None value
+2025-10-30 01:09:33,162 - main - ERROR - UnicodeError: connection reset by peer
+Traceback (most recent call last):
+  File "/app/api.v1.users.py", line 362, in <module>
+    main()
+UnicodeError: UnicodeError: connection reset by peer
+2025-10-30 01:09:03,162 - service.payment - WARNING - Warning: simulated failure in processing request
+2025-10-30 01:08:33,162 - db.connector - ERROR - SystemError: type mismatch
+2025-10-30 01:08:03,162 - main - DEBUG - UnicodeDecodeError: type mismatch
+2025-10-30 01:07:33,162 - auth - ERROR - starlette.exceptions.HTTPException: permission denied
+Traceback (most recent call last):
+  File "/app/service.payment.py", line 202, in <module>
+    handle_request()
+starlette.exceptions.HTTPException: starlette.exceptions.HTTPException: permission denied
+2025-10-30 01:07:03,162 - api.v1.users - ERROR - BytesWarning: invalid input encountered
+2025-10-30 01:06:33,162 - worker.pool - WARNING - ReferenceError: invalid input encountered
+2025-10-30 01:06:03,162 - worker.pool - ERROR - EOFError: operation timed out
+Traceback (most recent call last):
+  File "/app/db.connector.py", line 56, in <module>
+    main()
+EOFError: EOFError: operation timed out
+2025-10-30 01:05:33,162 - worker.pool - ERROR - numpy.AxisError: invalid input encountered
+Traceback (most recent call last):
+  File "/app/api.v1.users.py", line 230, in <module>
+    handle_request()
+numpy.AxisError: numpy.AxisError: invalid input encountered
+2025-10-30 01:05:03,162 - service.payment - ERROR - ssl.SSLError: invalid input encountered
+Traceback (most recent call last):
+  File "/app/file.handler.py", line 293, in <module>
+    main()
+ssl.SSLError: ssl.SSLError: invalid input encountered
+2025-10-30 01:04:33,162 - main - ERROR - pickle.PicklingError: operation timed out
+Traceback (most recent call last):
+  File "/app/network.sock.py", line 208, in <module>
+    main()
+pickle.PicklingError: pickle.PicklingError: operation timed out
+2025-10-30 01:04:03,162 - service.payment - CRITICAL - GeneratorExit: serialization failed
+2025-10-30 01:03:33,162 - service.payment - ERROR - BytesWarning: unexpected None value
+Traceback (most recent call last):
+  File "/app/worker.pool.py", line 147, in <module>
+    handle_request()
+BytesWarning: BytesWarning: unexpected None value
+2025-10-30 01:03:03,162 - api.v1.users - ERROR - requests.exceptions.ConnectionError: index out of range
+2025-10-30 01:02:33,162 - utils.parser - WARNING - SyntaxWarning: index out of range
+2025-10-30 01:02:03,162 - scheduler - WARNING - ServiceUnavailableError: serialization failed
+2025-10-30 01:01:33,162 - main - ERROR - FileNotFoundError: unexpected None value
+Traceback (most recent call last):
+  File "/app/network.sock.py", line 180, in <module>
+    handle_request()
+FileNotFoundError: FileNotFoundError: unexpected None value
+2025-10-30 01:01:03,162 - file.handler - ERROR - requests.exceptions.Timeout: serialization failed
+Traceback (most recent call last):
+  File "/app/file.handler.py", line 318, in <module>
+    run()
+requests.exceptions.Timeout: requests.exceptions.Timeout: serialization failed
+2025-10-30 01:00:33,163 - utils.parser - ERROR - UnicodeDecodeError: type mismatch
+Traceback (most recent call last):
+  File "/app/utils.parser.py", line 304, in <module>
+    run()
+UnicodeDecodeError: UnicodeDecodeError: type mismatch
+2025-10-30 01:00:03,163 - file.handler - ERROR - UnicodeEncodeError: type mismatch
+Traceback (most recent call last):
+  File "/app/main.py", line 112, in <module>
+    run()
+UnicodeEncodeError: UnicodeEncodeError: type mismatch
+2025-10-30 00:59:33,163 - service.payment - ERROR - werkzeug.exceptions.NotFound: failed to open resource
+2025-10-30 00:59:03,163 - worker.pool - WARNING - RuntimeError: operation timed out
+2025-10-30 00:58:33,163 - utils.parser - ERROR - NotSupportedError: failed to open resource
+Traceback (most recent call last):
+  File "/app/api.v1.users.py", line 376, in <module>
+    handle_request()
+NotSupportedError: NotSupportedError: failed to open resource
+2025-10-30 00:58:03,163 - network.sock - ERROR - ValidationError: serialization failed
+2025-10-30 00:57:33,163 - service.payment - CRITICAL - jwt.exceptions.ExpiredSignatureError: connection reset by peer
+2025-10-30 00:57:03,163 - auth - WARNING - SyntaxWarning: connection reset by peer
+2025-10-30 00:56:33,163 - main - ERROR - GeneratorExit: invalid input encountered
+2025-10-30 00:56:03,163 - file.handler - ERROR - StopAsyncIteration: serialization failed
+2025-10-30 00:55:33,163 - network.sock - DEBUG - yaml.YAMLError: operation timed out
+2025-10-30 00:55:03,163 - db.connector - ERROR - OverflowError: failed to open resource
+2025-10-30 00:54:33,163 - service.payment - ERROR - BrokenProcessPool: permission denied
+Traceback (most recent call last):
+  File "/app/utils.parser.py", line 357, in <module>
+    run()
+BrokenProcessPool: BrokenProcessPool: permission denied
+2025-10-30 00:54:03,163 - file.handler - DEBUG - AuthenticationError: invalid input encountered
+2025-10-30 00:53:33,163 - worker.pool - ERROR - GeneratorExit: invalid input encountered
+2025-10-30 00:53:03,163 - api.v1.users - ERROR - configparser.Error: permission denied
+2025-10-30 00:52:33,163 - service.payment - ERROR - CustomError: invalid input encountered
+2025-10-30 00:52:03,163 - utils.parser - ERROR - InternalError: simulated failure in processing request
+2025-10-30 00:51:33,163 - db.connector - ERROR - configparser.Error: invalid input encountered
+2025-10-30 00:51:03,163 - api.v1.users - CRITICAL - GeneratorExit: connection reset by peer
+2025-10-30 00:50:33,163 - api.v1.users - ERROR - yaml.YAMLError: connection reset by peer
+2025-10-30 00:50:03,163 - utils.parser - ERROR - UnicodeWarning: unexpected None value
+Traceback (most recent call last):
+  File "/app/network.sock.py", line 212, in <module>
+    main()
+UnicodeWarning: UnicodeWarning: unexpected None value
+2025-10-30 00:49:33,163 - main - INFO - starlette.exceptions.HTTPException: serialization failed
+2025-10-30 00:49:03,163 - network.sock - ERROR - threading.ThreadError: failed to open resource
+Traceback (most recent call last):
+  File "/app/db.connector.py", line 305, in <module>
+    main()
+threading.ThreadError: threading.ThreadError: failed to open resource
+2025-10-30 00:48:33,163 - service.payment - ERROR - pickle.PicklingError: failed to open resource
+2025-10-30 00:48:03,163 - worker.pool - ERROR - RateLimitError: connection reset by peer
+2025-10-30 00:47:33,163 - file.handler - ERROR - UnicodeEncodeError: serialization failed
+Traceback (most recent call last):
+  File "/app/file.handler.py", line 244, in <module>
+    run()
+UnicodeEncodeError: UnicodeEncodeError: serialization failed
+2025-10-30 00:47:03,163 - worker.pool - CRITICAL - GeneratorExit: unexpected None value
+2025-10-30 00:46:33,163 - file.handler - ERROR - django.core.exceptions.ObjectDoesNotExist: invalid input encountered
+Traceback (most recent call last):
+  File "/app/api.v1.users.py", line 271, in <module>
+    handle_request()
+django.core.exceptions.ObjectDoesNotExist: django.core.exceptions.ObjectDoesNotExist: invalid input encountered
+2025-10-30 00:46:03,163 - network.sock - ERROR - ResourceWarning: operation timed out
+Traceback (most recent call last):
+  File "/app/service.payment.py", line 365, in <module>
+    run()
+ResourceWarning: ResourceWarning: operation timed out
+2025-10-30 00:45:33,163 - service.payment - ERROR - IntegrityError: unexpected None value
+Traceback (most recent call last):
+  File "/app/utils.parser.py", line 327, in <module>
+    main()
+IntegrityError: IntegrityError: unexpected None value
+2025-10-30 00:45:03,163 - file.handler - DEBUG - AuthorizationError: unexpected None value
+2025-10-30 00:44:33,163 - scheduler - WARNING - ServiceUnavailableError: operation timed out
+2025-10-30 00:44:03,163 - utils.parser - ERROR - requests.exceptions.TooManyRedirects: permission denied
+Traceback (most recent call last):
+  File "/app/main.py", line 25, in <module>
+    run()
+requests.exceptions.TooManyRedirects: requests.exceptions.TooManyRedirects: permission denied
+2025-10-30 00:43:33,163 - worker.pool - ERROR - multiprocessing.ProcessError: connection reset by peer
+Traceback (most recent call last):
+  File "/app/utils.parser.py", line 299, in <module>
+    handle_request()
+multiprocessing.ProcessError: multiprocessing.ProcessError: connection reset by peer
+2025-10-30 00:43:03,163 - service.payment - ERROR - FileExistsError: index out of range
+2025-10-30 00:42:33,163 - file.handler - ERROR - StopIteration: permission denied
+2025-10-30 00:42:03,163 - network.sock - ERROR - EOFError: index out of range
+2025-10-30 00:41:33,163 - auth - ERROR - UserWarning: invalid input encountered
+2025-10-30 00:41:03,163 - db.connector - WARNING - SystemExit: failed to open resource
+2025-10-30 00:40:33,163 - main - ERROR - PermissionError: unexpected None value
+2025-10-30 00:40:03,163 - scheduler - WARNING - RecursionError: serialization failed
+2025-10-30 00:39:33,163 - file.handler - ERROR - ConnectionRefusedError: type mismatch
+2025-10-30 00:39:03,163 - worker.pool - ERROR - numpy.linalg.LinAlgError: connection reset by peer
+2025-10-30 00:38:33,163 - db.connector - ERROR - cryptography.exceptions.InvalidSignature: simulated failure in processing request
+2025-10-30 00:38:03,164 - api.v1.users - WARNING - ChildProcessError: failed to open resource
+2025-10-30 00:37:33,164 - api.v1.users - WARNING - EOFError: operation timed out
+2025-10-30 00:37:03,164 - utils.parser - ERROR - numpy.linalg.LinAlgError: operation timed out
+Traceback (most recent call last):
+  File "/app/db.connector.py", line 334, in <module>
+    main()
+numpy.linalg.LinAlgError: numpy.linalg.LinAlgError: operation timed out
+2025-10-30 00:36:33,164 - network.sock - ERROR - InterfaceError: type mismatch
+2025-10-30 00:36:03,164 - utils.parser - ERROR - SyntaxError: invalid input encountered
+2025-10-30 00:35:33,164 - utils.parser - ERROR - PendingDeprecationWarning: invalid input encountered
+2025-10-30 00:35:03,164 - network.sock - ERROR - PermissionError: failed to open resource
+2025-10-30 00:34:33,164 - file.handler - WARNING - csv.Error: connection reset by peer
+2025-10-30 00:34:03,164 - main - ERROR - AuthorizationError: type mismatch
+2025-10-30 00:33:33,164 - auth - ERROR - werkzeug.exceptions.BadRequest: simulated failure in processing request
+Traceback (most recent call last):
+  File "/app/api.v1.users.py", line 235, in <module>
+    handle_request()
+werkzeug.exceptions.BadRequest: werkzeug.exceptions.BadRequest: simulated failure in processing request
+2025-10-30 00:33:03,164 - auth - DEBUG - PermissionError: failed to open resource
+2025-10-30 00:32:33,164 - api.v1.users - INFO - NotSupportedError: unexpected None value
+2025-10-30 00:32:03,164 - worker.pool - ERROR - SyntaxWarning: index out of range
+Traceback (most recent call last):
+  File "/app/api.v1.users.py", line 36, in <module>
+    handle_request()
+SyntaxWarning: SyntaxWarning: index out of range
+2025-10-30 00:31:33,164 - worker.pool - WARNING - multiprocessing.BufferTooShort: operation timed out
+2025-10-30 00:31:03,164 - db.connector - WARNING - SyntaxError: failed to open resource
+2025-10-30 00:30:33,164 - utils.parser - ERROR - multiprocessing.ProcessError: connection reset by peer
+2025-10-30 00:30:03,164 - auth - ERROR - configparser.Error: invalid input encountered
+2025-10-30 00:29:33,164 - network.sock - ERROR - ValidationError: invalid input encountered
+Traceback (most recent call last):
+  File "/app/db.connector.py", line 384, in <module>
+    main()
+ValidationError: ValidationError: invalid input encountered
+2025-10-30 00:29:03,164 - db.connector - ERROR - InternalError: unexpected None value
+Traceback (most recent call last):
+  File "/app/api.v1.users.py", line 338, in <module>
+    run()
+InternalError: InternalError: unexpected None value
+2025-10-30 00:28:33,164 - db.connector - ERROR - TabError: serialization failed
+2025-10-30 00:28:03,164 - utils.parser - ERROR - threading.ThreadError: unexpected None value
+2025-10-30 00:27:33,164 - main - ERROR - concurrent.futures.TimeoutError: invalid input encountered
+2025-10-30 00:27:03,164 - api.v1.users - WARNING - ResourceWarning: type mismatch
+2025-10-30 00:26:33,164 - network.sock - ERROR - InterruptedError: failed to open resource
+Traceback (most recent call last):
+  File "/app/db.connector.py", line 137, in <module>
+    process_item()
+InterruptedError: InterruptedError: failed to open resource
+2025-10-30 00:26:03,164 - auth - WARNING - NotSupportedError: failed to open resource
+2025-10-30 00:25:33,164 - service.payment - ERROR - socket.gaierror: operation timed out
+Traceback (most recent call last):
+  File "/app/auth.py", line 132, in <module>
+    handle_request()
+socket.gaierror: socket.gaierror: operation timed out
+2025-10-30 00:25:03,164 - network.sock - ERROR - ThirdPartyAPIError: serialization failed
+Traceback (most recent call last):
+  File "/app/auth.py", line 194, in <module>
+    process_item()
+ThirdPartyAPIError: ThirdPartyAPIError: serialization failed
+2025-10-30 00:24:33,164 - api.v1.users - ERROR - jwt.exceptions.ExpiredSignatureError: type mismatch
+2025-10-30 00:24:03,164 - api.v1.users - WARNING - ReferenceError: simulated failure in processing request
+2025-10-30 00:23:33,164 - main - ERROR - ZeroDivisionError: failed to open resource
+Traceback (most recent call last):
+  File "/app/auth.py", line 213, in <module>
+    process_item()
+ZeroDivisionError: ZeroDivisionError: failed to open resource
+2025-10-30 00:23:03,164 - service.payment - WARNING - jwt.exceptions.InvalidTokenError: operation timed out
+2025-10-30 00:22:33,164 - db.connector - ERROR - EOFError: index out of range
+Traceback (most recent call last):
+  File "/app/db.connector.py", line 271, in <module>
+    run()
+EOFError: EOFError: index out of range
+2025-10-30 00:22:03,164 - api.v1.users - ERROR - UnicodeEncodeError: serialization failed
+2025-10-30 00:21:33,164 - db.connector - ERROR - requests.exceptions.ConnectionError: failed to open resource
+Traceback (most recent call last):
+  File "/app/db.connector.py", line 232, in <module>
+    main()
+requests.exceptions.ConnectionError: requests.exceptions.ConnectionError: failed to open resource
+2025-10-30 00:21:03,164 - utils.parser - ERROR - BufferError: index out of range
+2025-10-30 00:20:33,164 - api.v1.users - ERROR - InterruptedError: simulated failure in processing request
+Traceback (most recent call last):
+  File "/app/file.handler.py", line 277, in <module>
+    process_item()
+InterruptedError: InterruptedError: simulated failure in processing request
+2025-10-30 00:20:03,164 - api.v1.users - ERROR - numpy.linalg.LinAlgError: invalid input encountered
+2025-10-30 00:19:33,164 - auth - ERROR - PermissionError: index out of range
+2025-10-30 00:19:03,164 - worker.pool - WARNING - SystemError: permission denied
+2025-10-30 00:18:33,164 - utils.parser - ERROR - BufferError: permission denied
+2025-10-30 00:18:03,164 - api.v1.users - ERROR - FloatingPointError: invalid input encountered
+2025-10-30 00:17:33,164 - db.connector - ERROR - SyntaxError: simulated failure in processing request
+2025-10-30 00:17:03,164 - auth - ERROR - MyAppError: type mismatch
+Traceback (most recent call last):
+  File "/app/api.v1.users.py", line 101, in <module>
+    main()
+MyAppError: MyAppError: type mismatch
+2025-10-30 00:16:33,164 - service.payment - WARNING - jwt.exceptions.ExpiredSignatureError: failed to open resource
+2025-10-30 00:16:03,164 - file.handler - ERROR - pickle.PickleError: index out of range
+2025-10-30 00:15:33,164 - main - ERROR - MemoryError: unexpected None value
+Traceback (most recent call last):
+  File "/app/service.payment.py", line 33, in <module>
+    handle_request()
+MemoryError: MemoryError: unexpected None value
+2025-10-30 00:15:03,164 - db.connector - INFO - OperationalError: index out of range
+2025-10-30 00:14:33,164 - file.handler - ERROR - fastapi.exceptions.RequestValidationError: simulated failure in processing request
+Traceback (most recent call last):
+  File "/app/worker.pool.py", line 298, in <module>
+    process_item()
+fastapi.exceptions.RequestValidationError: fastapi.exceptions.RequestValidationError: simulated failure in processing request
+2025-10-30 00:14:03,164 - main - ERROR - FutureWarning: serialization failed
+2025-10-30 00:13:33,164 - scheduler - WARNING - GeneratorExit: unexpected None value
+2025-10-30 00:13:03,164 - auth - CRITICAL - UnboundLocalError: failed to open resource
+2025-10-30 00:12:33,164 - service.payment - ERROR - TabError: type mismatch
+Traceback (most recent call last):
+  File "/app/network.sock.py", line 387, in <module>
+    process_item()
+TabError: TabError: type mismatch
+2025-10-30 00:12:03,164 - db.connector - ERROR - SystemExit: operation timed out
+2025-10-30 00:11:33,164 - auth - DEBUG - ProcessLookupError: index out of range
+2025-10-30 00:11:03,164 - db.connector - ERROR - multiprocessing.BufferTooShort: connection reset by peer
+2025-10-30 00:10:33,164 - file.handler - ERROR - GeneratorExit: serialization failed
+Traceback (most recent call last):
+  File "/app/api.v1.users.py", line 336, in <module>
+    handle_request()
+GeneratorExit: GeneratorExit: serialization failed
+2025-10-30 00:10:03,165 - db.connector - ERROR - RecursionError: operation timed out
+2025-10-30 00:09:33,165 - api.v1.users - ERROR - OverflowError: type mismatch
+2025-10-30 00:09:03,165 - network.sock - WARNING - pickle.PicklingError: type mismatch
+2025-10-30 00:08:33,165 - utils.parser - ERROR - SystemError: failed to open resource
+Traceback (most recent call last):
+  File "/app/main.py", line 65, in <module>
+    run()
+SystemError: SystemError: failed to open resource
+2025-10-30 00:08:03,165 - db.connector - ERROR - werkzeug.exceptions.InternalServerError: type mismatch
+2025-10-30 00:07:33,165 - service.payment - ERROR - asyncio.IncompleteReadError: permission denied
+Traceback (most recent call last):
+  File "/app/worker.pool.py", line 71, in <module>
+    main()
+asyncio.IncompleteReadError: asyncio.IncompleteReadError: permission denied
+2025-10-30 00:07:03,165 - api.v1.users - WARNING - NotSupportedError: serialization failed
+2025-10-30 00:06:33,165 - auth - ERROR - pickle.PicklingError: unexpected None value
+Traceback (most recent call last):
+  File "/app/scheduler.py", line 192, in <module>
+    handle_request()
+pickle.PicklingError: pickle.PicklingError: unexpected None value
+2025-10-30 00:06:03,165 - service.payment - ERROR - InternalError: index out of range
+2025-10-30 00:05:33,165 - api.v1.users - ERROR - UnicodeWarning: permission denied
+2025-10-30 00:05:03,165 - service.payment - ERROR - werkzeug.exceptions.NotFound: invalid input encountered
+2025-10-30 00:04:33,165 - api.v1.users - ERROR - RecursionError: failed to open resource
+Traceback (most recent call last):
+  File "/app/network.sock.py", line 200, in <module>
+    main()
+RecursionError: RecursionError: failed to open resource
+2025-10-30 00:04:03,165 - main - ERROR - SystemError: simulated failure in processing request
+2025-10-30 00:03:33,165 - scheduler - CRITICAL - requests.exceptions.TooManyRedirects: unexpected None value
+2025-10-30 00:03:03,165 - db.connector - CRITICAL - yaml.YAMLError: invalid input encountered
+2025-10-30 00:02:33,165 - auth - CRITICAL - AssertionError: unexpected None value
+2025-10-30 00:02:03,165 - main - ERROR - UnicodeDecodeError: permission denied
+Traceback (most recent call last):
+  File "/app/network.sock.py", line 98, in <module>
+    process_item()
+UnicodeDecodeError: UnicodeDecodeError: permission denied
+2025-10-30 00:01:33,165 - scheduler - CRITICAL - DatabaseError: index out of range
+2025-10-30 00:01:03,165 - utils.parser - INFO - KeyError: serialization failed
+2025-10-30 00:00:33,165 - main - ERROR - ProgrammingError: permission denied
+2025-10-30 00:00:03,165 - service.payment - ERROR - ImportError: index out of range
+Traceback (most recent call last):
+  File "/app/network.sock.py", line 112, in <module>
+    run()
+ImportError: ImportError: index out of range
+2025-10-29 23:59:33,165 - service.payment - WARNING - BytesWarning: type mismatch
+2025-10-29 23:59:03,165 - utils.parser - ERROR - AuthorizationError: type mismatch
+2025-10-29 23:58:33,165 - service.payment - ERROR - numpy.AxisError: unexpected None value
+Traceback (most recent call last):
+  File "/app/main.py", line 122, in <module>
+    main()
+numpy.AxisError: numpy.AxisError: unexpected None value
+2025-10-29 23:58:03,165 - worker.pool - ERROR - MyAppError: connection reset by peer
+Traceback (most recent call last):
+  File "/app/main.py", line 129, in <module>
+    run()
+MyAppError: MyAppError: connection reset by peer
+2025-10-29 23:57:33,165 - db.connector - ERROR - KeyboardInterrupt: index out of range
+2025-10-29 23:57:03,165 - auth - WARNING - BrokenProcessPool: serialization failed
+2025-10-29 23:56:33,165 - network.sock - ERROR - ConnectionResetError: unexpected None value
+Traceback (most recent call last):
+  File "/app/file.handler.py", line 387, in <module>
+    process_item()
+ConnectionResetError: ConnectionResetError: unexpected None value
+2025-10-29 23:56:03,165 - main - ERROR - DeprecationWarning: serialization failed
+2025-10-29 23:55:33,165 - main - CRITICAL - ServiceUnavailableError: connection reset by peer
+2025-10-29 23:55:03,165 - worker.pool - ERROR - IndexError: invalid input encountered
+Traceback (most recent call last):
+  File "/app/main.py", line 122, in <module>
+    main()
+IndexError: IndexError: invalid input encountered
+2025-10-29 23:54:33,165 - service.payment - ERROR - yaml.YAMLError: serialization failed
+Traceback (most recent call last):
+  File "/app/api.v1.users.py", line 184, in <module>
+    run()
+yaml.YAMLError: yaml.YAMLError: serialization failed
+2025-10-29 23:54:03,165 - file.handler - ERROR - TimeoutError: serialization failed
+2025-10-29 23:53:33,165 - api.v1.users - WARNING - RuntimeWarning: invalid input encountered
+2025-10-29 23:53:03,165 - file.handler - WARNING - UnicodeDecodeError: serialization failed
+2025-10-29 23:52:33,165 - db.connector - ERROR - pickle.UnpicklingError: unexpected None value
+2025-10-29 23:52:03,165 - network.sock - WARNING - AuthorizationError: type mismatch
+2025-10-29 23:51:33,165 - api.v1.users - WARNING - PendingDeprecationWarning: failed to open resource
+2025-10-29 23:51:03,165 - main - WARNING - UnicodeWarning: index out of range
+2025-10-29 23:50:33,165 - worker.pool - ERROR - SyntaxError: serialization failed
+Traceback (most recent call last):
+  File "/app/main.py", line 26, in <module>
+    run()
+SyntaxError: SyntaxError: serialization failed
+2025-10-29 23:50:03,165 - main - ERROR - BrokenProcessPool: serialization failed
+Traceback (most recent call last):
+  File "/app/utils.parser.py", line 82, in <module>
+    process_item()
+BrokenProcessPool: BrokenProcessPool: serialization failed
+2025-10-29 23:49:33,165 - db.connector - ERROR - pickle.PickleError: unexpected None value
+2025-10-29 23:49:03,165 - db.connector - WARNING - xml.etree.ElementTree.ParseError: permission denied
+2025-10-29 23:48:33,165 - auth - ERROR - EOFError: invalid input encountered
+Traceback (most recent call last):
+  File "/app/db.connector.py", line 378, in <module>
+    main()
+EOFError: EOFError: invalid input encountered
+2025-10-29 23:48:03,165 - auth - ERROR - jwt.exceptions.ExpiredSignatureError: unexpected None value
+2025-10-29 23:47:33,165 - utils.parser - INFO - UserWarning: connection reset by peer
+2025-10-29 23:47:03,165 - network.sock - ERROR - ValidationError: serialization failed
+2025-10-29 23:46:33,165 - scheduler - ERROR - ReferenceError: simulated failure in processing request
+Traceback (most recent call last):
+  File "/app/file.handler.py", line 143, in <module>
+    main()
+ReferenceError: ReferenceError: simulated failure in processing request
+2025-10-29 23:46:03,165 - db.connector - ERROR - UnicodeWarning: unexpected None value
+2025-10-29 23:45:33,165 - service.payment - CRITICAL - ModuleNotFoundError: type mismatch
+2025-10-29 23:45:03,165 - main - DEBUG - AuthenticationError: simulated failure in processing request
+2025-10-29 23:44:33,165 - network.sock - CRITICAL - ConnectionAbortedError: serialization failed
+2025-10-29 23:44:03,165 - network.sock - ERROR - ZipImportError: type mismatch
+Traceback (most recent call last):
+  File "/app/scheduler.py", line 219, in <module>
+    process_item()
+ZipImportError: ZipImportError: type mismatch
+2025-10-29 23:43:33,165 - worker.pool - ERROR - PackageNotFoundError: simulated failure in processing request
+Traceback (most recent call last):
+  File "/app/service.payment.py", line 261, in <module>
+    run()
+PackageNotFoundError: PackageNotFoundError: simulated failure in processing request
+2025-10-29 23:43:03,166 - auth - ERROR - PermissionError: invalid input encountered
+Traceback (most recent call last):
+  File "/app/main.py", line 255, in <module>
+    run()
+PermissionError: PermissionError: invalid input encountered
+2025-10-29 23:42:33,166 - db.connector - ERROR - ConnectionRefusedError: index out of range
+2025-10-29 23:42:03,166 - utils.parser - WARNING - django.core.exceptions.ObjectDoesNotExist: operation timed out
+2025-10-29 23:41:33,166 - utils.parser - ERROR - ZeroDivisionError: invalid input encountered
+2025-10-29 23:41:03,166 - network.sock - ERROR - BytesWarning: type mismatch
+Traceback (most recent call last):
+  File "/app/auth.py", line 144, in <module>
+    handle_request()
+BytesWarning: BytesWarning: type mismatch
+2025-10-29 23:40:33,166 - utils.parser - ERROR - numpy.linalg.LinAlgError: serialization failed
+Traceback (most recent call last):
+  File "/app/db.connector.py", line 53, in <module>
+    process_item()
+numpy.linalg.LinAlgError: numpy.linalg.LinAlgError: serialization failed
+2025-10-29 23:40:03,166 - service.payment - ERROR - multiprocessing.AuthenticationError: connection reset by peer
+Traceback (most recent call last):
+  File "/app/network.sock.py", line 277, in <module>
+    handle_request()
+multiprocessing.AuthenticationError: multiprocessing.AuthenticationError: connection reset by peer
+2025-10-29 23:39:33,166 - service.payment - ERROR - CustomError: serialization failed
+2025-10-29 23:39:03,166 - utils.parser - ERROR - UnicodeDecodeError: simulated failure in processing request
+2025-10-29 23:38:33,166 - service.payment - WARNING - TimeoutError: invalid input encountered
+2025-10-29 23:38:03,166 - utils.parser - ERROR - ConnectionAbortedError: failed to open resource
+2025-10-29 23:37:33,166 - api.v1.users - ERROR - LookupError: operation timed out
+Traceback (most recent call last):
+  File "/app/api.v1.users.py", line 314, in <module>
+    process_item()
+LookupError: LookupError: operation timed out
+2025-10-29 23:37:03,166 - file.handler - CRITICAL - RuntimeError: invalid input encountered
+2025-10-29 23:36:33,166 - network.sock - ERROR - pickle.PicklingError: index out of range
+2025-10-29 23:36:03,166 - auth - WARNING - jwt.exceptions.ExpiredSignatureError: invalid input encountered
+2025-10-29 23:35:33,166 - network.sock - ERROR - ZipImportError: invalid input encountered
+2025-10-29 23:35:03,166 - db.connector - WARNING - Warning: operation timed out
+2025-10-29 23:34:33,166 - worker.pool - ERROR - AuthorizationError: serialization failed
+2025-10-29 23:34:03,166 - auth - ERROR - UnicodeWarning: unexpected None value
+2025-10-29 23:33:33,166 - network.sock - ERROR - yaml.YAMLError: failed to open resource
+Traceback (most recent call last):
+  File "/app/utils.parser.py", line 147, in <module>
+    process_item()
+yaml.YAMLError: yaml.YAMLError: failed to open resource
+2025-10-29 23:33:03,166 - auth - ERROR - NotSupportedError: index out of range
+Traceback (most recent call last):
+  File "/app/utils.parser.py", line 366, in <module>
+    main()
+NotSupportedError: NotSupportedError: index out of range
+2025-10-29 23:32:33,166 - scheduler - ERROR - requests.exceptions.TooManyRedirects: type mismatch
+Traceback (most recent call last):
+  File "/app/network.sock.py", line 319, in <module>
+    main()
+requests.exceptions.TooManyRedirects: requests.exceptions.TooManyRedirects: type mismatch
+2025-10-29 23:32:03,166 - scheduler - ERROR - ssl.SSLError: permission denied
+2025-10-29 23:31:33,166 - file.handler - WARNING - IOError: invalid input encountered
+2025-10-29 23:31:03,166 - worker.pool - WARNING - UnicodeWarning: unexpected None value
+2025-10-29 23:30:33,166 - service.payment - INFO - AttributeError: unexpected None value
+2025-10-29 23:30:03,166 - scheduler - INFO - BrokenPipeError: simulated failure in processing request
+2025-10-29 23:29:33,166 - scheduler - ERROR - AssertionError: type mismatch
+2025-10-29 23:29:03,166 - worker.pool - ERROR - werkzeug.exceptions.NotFound: connection reset by peer
+Traceback (most recent call last):
+  File "/app/db.connector.py", line 358, in <module>
+    main()
+werkzeug.exceptions.NotFound: werkzeug.exceptions.NotFound: connection reset by peer
+2025-10-29 23:28:33,166 - scheduler - ERROR - http.client.HTTPException: unexpected None value
+2025-10-29 23:28:03,166 - utils.parser - ERROR - UserWarning: type mismatch
+Traceback (most recent call last):
+  File "/app/worker.pool.py", line 393, in <module>
+    main()
+UserWarning: UserWarning: type mismatch
+2025-10-29 23:27:33,166 - worker.pool - ERROR - AssertionError: unexpected None value
+2025-10-29 23:27:03,166 - scheduler - INFO - multiprocessing.ProcessError: failed to open resource
+2025-10-29 23:26:33,166 - worker.pool - ERROR - NameError: simulated failure in processing request
+2025-10-29 23:26:03,166 - api.v1.users - ERROR - TabError: failed to open resource
+Traceback (most recent call last):
+  File "/app/worker.pool.py", line 374, in <module>
+    process_item()
+TabError: TabError: failed to open resource
+2025-10-29 23:25:33,166 - network.sock - INFO - UserWarning: permission denied
+2025-10-29 23:25:03,166 - worker.pool - ERROR - NotSupportedError: connection reset by peer
+2025-10-29 23:24:33,166 - network.sock - ERROR - IndentationError: connection reset by peer
+2025-10-29 23:24:03,166 - file.handler - ERROR - OperationalError: index out of range
+2025-10-29 23:23:33,166 - utils.parser - ERROR - DatabaseError: type mismatch
+2025-10-29 23:23:03,166 - worker.pool - ERROR - InternalError: failed to open resource
+Traceback (most recent call last):
+  File "/app/scheduler.py", line 39, in <module>
+    handle_request()
+InternalError: InternalError: failed to open resource
+2025-10-29 23:22:33,166 - file.handler - ERROR - UnboundLocalError: permission denied
+2025-10-29 23:22:03,166 - worker.pool - CRITICAL - UnicodeWarning: operation timed out
+2025-10-29 23:21:33,166 - auth - ERROR - socket.gaierror: type mismatch
+2025-10-29 23:21:03,166 - scheduler - ERROR - CustomError: type mismatch
+2025-10-29 23:20:33,166 - api.v1.users - WARNING - asyncio.CancelledError: index out of range
+2025-10-29 23:20:03,166 - db.connector - ERROR - OverflowError: connection reset by peer
+2025-10-29 23:19:33,166 - api.v1.users - CRITICAL - xml.etree.ElementTree.ParseError: invalid input encountered
+2025-10-29 23:19:03,166 - scheduler - ERROR - django.core.exceptions.ObjectDoesNotExist: operation timed out
+2025-10-29 23:18:33,167 - file.handler - ERROR - ProgrammingError: permission denied
+2025-10-29 23:18:03,167 - utils.parser - ERROR - ReferenceError: permission denied
+2025-10-29 23:17:33,167 - service.payment - ERROR - BytesWarning: connection reset by peer
+Traceback (most recent call last):
+  File "/app/auth.py", line 87, in <module>
+    run()
+BytesWarning: BytesWarning: connection reset by peer
+2025-10-29 23:17:03,167 - scheduler - ERROR - werkzeug.exceptions.BadRequest: unexpected None value
+Traceback (most recent call last):
+  File "/app/api.v1.users.py", line 51, in <module>
+    handle_request()
+werkzeug.exceptions.BadRequest: werkzeug.exceptions.BadRequest: unexpected None value
+2025-10-29 23:16:33,167 - file.handler - ERROR - asyncio.TimeoutError: type mismatch
+2025-10-29 23:16:03,167 - auth - ERROR - asyncio.IncompleteReadError: unexpected None value
+2025-10-29 23:15:33,167 - api.v1.users - ERROR - ImportError: unexpected None value
+2025-10-29 23:15:03,167 - network.sock - ERROR - ValidationError: operation timed out
+Traceback (most recent call last):
+  File "/app/service.payment.py", line 112, in <module>
+    process_item()
+ValidationError: ValidationError: operation timed out
+2025-10-29 23:14:33,167 - auth - INFO - socket.gaierror: simulated failure in processing request
+2025-10-29 23:14:03,167 - auth - ERROR - EOFError: failed to open resource
+2025-10-29 23:13:33,167 - file.handler - ERROR - OSError: operation timed out
+2025-10-29 23:13:03,167 - worker.pool - ERROR - StopAsyncIteration: index out of range
+2025-10-29 23:12:33,167 - utils.parser - WARNING - csv.Error: operation timed out
+2025-10-29 23:12:03,167 - api.v1.users - ERROR - RateLimitError: type mismatch
+2025-10-29 23:11:33,167 - api.v1.users - CRITICAL - UnicodeWarning: simulated failure in processing request
+2025-10-29 23:11:03,167 - scheduler - ERROR - ChildProcessError: failed to open resource
+2025-10-29 23:10:33,167 - main - ERROR - NotADirectoryError: type mismatch
+2025-10-29 23:10:03,167 - auth - ERROR - FloatingPointError: connection reset by peer
+2025-10-29 23:09:33,167 - main - DEBUG - FileNotFoundError: simulated failure in processing request
+2025-10-29 23:09:03,167 - auth - ERROR - cryptography.exceptions.InvalidKey: permission denied
+Traceback (most recent call last):
+  File "/app/service.payment.py", line 139, in <module>
+    handle_request()
+cryptography.exceptions.InvalidKey: cryptography.exceptions.InvalidKey: permission denied
+2025-10-29 23:08:33,167 - api.v1.users - ERROR - TabError: index out of range
+2025-10-29 23:08:03,167 - db.connector - ERROR - numpy.AxisError: serialization failed
+2025-10-29 23:07:33,167 - api.v1.users - ERROR - OSError: connection reset by peer
+2025-10-29 23:07:03,167 - db.connector - ERROR - FileNotFoundError: permission denied
+Traceback (most recent call last):
+  File "/app/scheduler.py", line 144, in <module>
+    run()
+FileNotFoundError: FileNotFoundError: permission denied
+2025-10-29 23:06:33,167 - file.handler - WARNING - ProgrammingError: unexpected None value
+2025-10-29 23:06:03,167 - auth - ERROR - asyncio.IncompleteReadError: permission denied
+Traceback (most recent call last):
+  File "/app/auth.py", line 16, in <module>
+    main()
+asyncio.IncompleteReadError: asyncio.IncompleteReadError: permission denied
+2025-10-29 23:05:33,167 - db.connector - WARNING - ServiceUnavailableError: unexpected None value
+2025-10-29 23:05:03,167 - db.connector - WARNING - SystemError: invalid input encountered
+2025-10-29 23:04:33,167 - worker.pool - ERROR - fastapi.exceptions.RequestValidationError: index out of range
+Traceback (most recent call last):
+  File "/app/auth.py", line 61, in <module>
+    run()
+fastapi.exceptions.RequestValidationError: fastapi.exceptions.RequestValidationError: index out of range
+2025-10-29 23:04:03,167 - auth - INFO - SyntaxWarning: type mismatch
+2025-10-29 23:03:33,167 - network.sock - WARNING - PackageNotFoundError: simulated failure in processing request
+2025-10-29 23:03:03,167 - auth - INFO - ConnectionRefusedError: type mismatch
+2025-10-29 23:02:33,167 - file.handler - INFO - numpy.linalg.LinAlgError: invalid input encountered
+2025-10-29 23:02:03,167 - file.handler - WARNING - asyncio.CancelledError: invalid input encountered
+2025-10-29 23:01:33,167 - network.sock - ERROR - fastapi.exceptions.RequestValidationError: index out of range
+2025-10-29 23:01:03,167 - utils.parser - WARNING - ConnectionAbortedError: invalid input encountered
+2025-10-29 23:00:33,167 - api.v1.users - ERROR - RecursionError: unexpected None value
+Traceback (most recent call last):
+  File "/app/main.py", line 257, in <module>
+    handle_request()
+RecursionError: RecursionError: unexpected None value
+2025-10-29 23:00:03,167 - api.v1.users - ERROR - PendingDeprecationWarning: serialization failed
+Traceback (most recent call last):
+  File "/app/api.v1.users.py", line 257, in <module>
+    handle_request()
+PendingDeprecationWarning: PendingDeprecationWarning: serialization failed
+2025-10-29 22:59:33,167 - db.connector - INFO - requests.exceptions.SSLError: simulated failure in processing request
+2025-10-29 22:59:03,167 - db.connector - ERROR - json.JSONDecodeError: simulated failure in processing request
+2025-10-29 22:58:33,167 - service.payment - WARNING - multiprocessing.ProcessError: type mismatch
+2025-10-29 22:58:03,167 - service.payment - ERROR - PackageNotFoundError: operation timed out
+2025-10-29 22:57:33,167 - scheduler - ERROR - ResourceWarning: unexpected None value
+2025-10-29 22:57:03,167 - service.payment - INFO - MemoryError: simulated failure in processing request
+2025-10-29 22:56:33,167 - api.v1.users - ERROR - MyAppError: permission denied
+2025-10-29 22:56:03,167 - db.connector - WARNING - pickle.UnpicklingError: failed to open resource
+2025-10-29 22:55:33,167 - file.handler - DEBUG - AssertionError: connection reset by peer
+2025-10-29 22:55:03,167 - scheduler - ERROR - UnicodeWarning: operation timed out
+2025-10-29 22:54:33,167 - db.connector - ERROR - http.client.HTTPException: invalid input encountered
+2025-10-29 22:54:03,167 - utils.parser - ERROR - ThirdPartyAPIError: simulated failure in processing request
+Traceback (most recent call last):
+  File "/app/network.sock.py", line 28, in <module>
+    main()
+ThirdPartyAPIError: ThirdPartyAPIError: simulated failure in processing request
+2025-10-29 22:53:33,167 - db.connector - WARNING - NotSupportedError: connection reset by peer
+2025-10-29 22:53:03,167 - service.payment - ERROR - fastapi.exceptions.RequestValidationError: type mismatch
+Traceback (most recent call last):
+  File "/app/auth.py", line 124, in <module>
+    handle_request()
+fastapi.exceptions.RequestValidationError: fastapi.exceptions.RequestValidationError: type mismatch
+2025-10-29 22:52:33,168 - file.handler - ERROR - CustomError: type mismatch
+2025-10-29 22:52:03,168 - db.connector - ERROR - BrokenProcessPool: simulated failure in processing request
+Traceback (most recent call last):
+  File "/app/worker.pool.py", line 290, in <module>
+    process_item()
+BrokenProcessPool: BrokenProcessPool: simulated failure in processing request
+2025-10-29 22:51:33,168 - db.connector - ERROR - ConnectionAbortedError: permission denied
+Traceback (most recent call last):
+  File "/app/network.sock.py", line 64, in <module>
+    process_item()
+ConnectionAbortedError: ConnectionAbortedError: permission denied
+2025-10-29 22:51:03,168 - main - ERROR - IsADirectoryError: operation timed out
+Traceback (most recent call last):
+  File "/app/scheduler.py", line 376, in <module>
+    process_item()
+IsADirectoryError: IsADirectoryError: operation timed out
+2025-10-29 22:50:33,168 - db.connector - WARNING - StopAsyncIteration: serialization failed
+2025-10-29 22:50:03,168 - db.connector - WARNING - starlette.exceptions.HTTPException: permission denied
+2025-10-29 22:49:33,168 - main - DEBUG - BrokenPipeError: permission denied
+2025-10-29 22:49:03,168 - auth - ERROR - AssertionError: connection reset by peer
+2025-10-29 22:48:33,168 - main - ERROR - asyncio.TimeoutError: serialization failed
+Traceback (most recent call last):
+  File "/app/api.v1.users.py", line 63, in <module>
+    handle_request()
+asyncio.TimeoutError: asyncio.TimeoutError: serialization failed
+2025-10-29 22:48:03,168 - main - ERROR - pickle.UnpicklingError: connection reset by peer
+2025-10-29 22:47:33,168 - network.sock - DEBUG - EOFError: index out of range
+2025-10-29 22:47:03,168 - network.sock - DEBUG - ProgrammingError: permission denied
+2025-10-29 22:46:33,168 - api.v1.users - ERROR - InternalError: connection reset by peer
+2025-10-29 22:46:03,168 - service.payment - ERROR - BrokenPipeError: failed to open resource
+2025-10-29 22:45:33,168 - worker.pool - ERROR - ChildProcessError: unexpected None value
+2025-10-29 22:45:03,168 - file.handler - WARNING - DeprecationWarning: connection reset by peer
+2025-10-29 22:44:33,168 - utils.parser - ERROR - cryptography.exceptions.InvalidKey: connection reset by peer
+Traceback (most recent call last):
+  File "/app/network.sock.py", line 16, in <module>
+    main()
+cryptography.exceptions.InvalidKey: cryptography.exceptions.InvalidKey: connection reset by peer
+2025-10-29 22:44:03,168 - auth - ERROR - MemoryError: simulated failure in processing request
+Traceback (most recent call last):
+  File "/app/api.v1.users.py", line 156, in <module>
+    process_item()
+MemoryError: MemoryError: simulated failure in processing request
+2025-10-29 22:43:33,168 - api.v1.users - WARNING - ProgrammingError: failed to open resource
+2025-10-29 22:43:03,168 - service.payment - ERROR - starlette.exceptions.HTTPException: invalid input encountered
+2025-10-29 22:42:33,168 - service.payment - INFO - UnicodeError: failed to open resource
+2025-10-29 22:42:03,168 - service.payment - WARNING - IntegrityError: simulated failure in processing request
+2025-10-29 22:41:33,168 - network.sock - ERROR - json.JSONDecodeError: connection reset by peer
+Traceback (most recent call last):
+  File "/app/worker.pool.py", line 113, in <module>
+    handle_request()
+json.JSONDecodeError: json.JSONDecodeError: connection reset by peer
+2025-10-29 22:41:03,168 - scheduler - CRITICAL - FutureWarning: serialization failed
+2025-10-29 22:40:33,168 - service.payment - WARNING - socket.timeout: failed to open resource
+2025-10-29 22:40:03,168 - worker.pool - ERROR - SystemError: unexpected None value
+2025-10-29 22:39:33,168 - service.payment - ERROR - StopIteration: operation timed out
+Traceback (most recent call last):
+  File "/app/worker.pool.py", line 76, in <module>
+    run()
+StopIteration: StopIteration: operation timed out
+2025-10-29 22:39:03,168 - main - WARNING - IndentationError: type mismatch
+2025-10-29 22:38:33,168 - utils.parser - WARNING - EOFError: simulated failure in processing request
+2025-10-29 22:38:03,168 - api.v1.users - CRITICAL - MemoryError: serialization failed
+2025-10-29 22:37:33,168 - worker.pool - ERROR - PendingDeprecationWarning: invalid input encountered
+2025-10-29 22:37:03,168 - file.handler - ERROR - ssl.SSLError: connection reset by peer
+Traceback (most recent call last):
+  File "/app/service.payment.py", line 91, in <module>
+    handle_request()
+ssl.SSLError: ssl.SSLError: connection reset by peer
+2025-10-29 22:36:33,168 - service.payment - ERROR - ModuleNotFoundError: type mismatch
+Traceback (most recent call last):
+  File "/app/scheduler.py", line 349, in <module>
+    process_item()
+ModuleNotFoundError: ModuleNotFoundError: type mismatch
+2025-10-29 22:36:03,168 - file.handler - ERROR - concurrent.futures.TimeoutError: serialization failed
+2025-10-29 22:35:33,168 - service.payment - WARNING - TabError: invalid input encountered
+2025-10-29 22:35:03,168 - file.handler - ERROR - GeneratorExit: simulated failure in processing request
+2025-10-29 22:34:33,168 - file.handler - ERROR - FileExistsError: operation timed out
+Traceback (most recent call last):
+  File "/app/worker.pool.py", line 22, in <module>
+    process_item()
+FileExistsError: FileExistsError: operation timed out
+2025-10-29 22:34:03,168 - service.payment - WARNING - http.client.HTTPException: permission denied
+2025-10-29 22:33:33,168 - auth - ERROR - socket.herror: type mismatch
+2025-10-29 22:33:03,168 - db.connector - ERROR - IndentationError: invalid input encountered
+Traceback (most recent call last):
+  File "/app/scheduler.py", line 360, in <module>
+    handle_request()
+IndentationError: IndentationError: invalid input encountered
+2025-10-29 22:32:33,168 - db.connector - ERROR - requests.exceptions.ConnectionError: invalid input encountered
+2025-10-29 22:32:03,168 - api.v1.users - ERROR - yaml.YAMLError: simulated failure in processing request
+Traceback (most recent call last):
+  File "/app/auth.py", line 101, in <module>
+    process_item()
+yaml.YAMLError: yaml.YAMLError: simulated failure in processing request
+2025-10-29 22:31:33,168 - service.payment - ERROR - multiprocessing.AuthenticationError: index out of range
+2025-10-29 22:31:03,168 - utils.parser - ERROR - requests.exceptions.Timeout: type mismatch
+Traceback (most recent call last):
+  File "/app/db.connector.py", line 283, in <module>
+    main()
+requests.exceptions.Timeout: requests.exceptions.Timeout: type mismatch
+2025-10-29 22:30:33,168 - main - ERROR - StopAsyncIteration: invalid input encountered
+Traceback (most recent call last):
+  File "/app/service.payment.py", line 64, in <module>
+    process_item()
+StopAsyncIteration: StopAsyncIteration: invalid input encountered
+2025-10-29 22:30:03,168 - worker.pool - ERROR - OperationalError: permission denied
+Traceback (most recent call last):
+  File "/app/auth.py", line 252, in <module>
+    run()
+OperationalError: OperationalError: permission denied
+2025-10-29 22:29:33,168 - service.payment - ERROR - UnicodeEncodeError: connection reset by peer
+Traceback (most recent call last):
+  File "/app/api.v1.users.py", line 162, in <module>
+    process_item()
+UnicodeEncodeError: UnicodeEncodeError: connection reset by peer
+2025-10-29 22:29:03,168 - auth - ERROR - ProcessLookupError: invalid input encountered
+Traceback (most recent call last):
+  File "/app/main.py", line 315, in <module>
+    handle_request()
+ProcessLookupError: ProcessLookupError: invalid input encountered
+2025-10-29 22:28:33,168 - service.payment - ERROR - GeneratorExit: index out of range
+Traceback (most recent call last):
+  File "/app/file.handler.py", line 118, in <module>
+    handle_request()
+GeneratorExit: GeneratorExit: index out of range
+2025-10-29 22:28:03,168 - service.payment - ERROR - ssl.SSLError: failed to open resource
+2025-10-29 22:27:33,168 - worker.pool - ERROR - asyncio.CancelledError: serialization failed
+2025-10-29 22:27:03,168 - service.payment - ERROR - ReferenceError: index out of range
+2025-10-29 22:26:33,168 - worker.pool - ERROR - AuthorizationError: type mismatch
+Traceback (most recent call last):
+  File "/app/scheduler.py", line 61, in <module>
+    process_item()
+AuthorizationError: AuthorizationError: type mismatch
+2025-10-29 22:26:03,168 - main - ERROR - socket.herror: type mismatch
+2025-10-29 22:25:33,168 - file.handler - ERROR - django.core.exceptions.ObjectDoesNotExist: serialization failed
+Traceback (most recent call last):
+  File "/app/main.py", line 196, in <module>
+    process_item()
+django.core.exceptions.ObjectDoesNotExist: django.core.exceptions.ObjectDoesNotExist: serialization failed
+2025-10-29 22:25:03,168 - network.sock - ERROR - json.JSONDecodeError: failed to open resource
+2025-10-29 22:24:33,169 - network.sock - ERROR - SyntaxWarning: unexpected None value
+2025-10-29 22:24:03,169 - file.handler - INFO - werkzeug.exceptions.NotFound: permission denied
+2025-10-29 22:23:33,169 - file.handler - WARNING - AuthorizationError: connection reset by peer
+2025-10-29 22:23:03,169 - db.connector - ERROR - LookupError: index out of range
+2025-10-29 22:22:33,169 - api.v1.users - INFO - socket.timeout: index out of range
+2025-10-29 22:22:03,169 - db.connector - WARNING - ValueError: connection reset by peer
+2025-10-29 22:21:33,169 - auth - WARNING - UnicodeWarning: serialization failed
+2025-10-29 22:21:03,169 - scheduler - CRITICAL - OverflowError: connection reset by peer
+2025-10-29 22:20:33,169 - service.payment - ERROR - UnsupportedOperation: type mismatch
+Traceback (most recent call last):
+  File "/app/main.py", line 385, in <module>
+    process_item()
+UnsupportedOperation: UnsupportedOperation: type mismatch
+2025-10-29 22:20:03,169 - api.v1.users - ERROR - ModuleNotFoundError: operation timed out
+Traceback (most recent call last):
+  File "/app/auth.py", line 349, in <module>
+    run()
+ModuleNotFoundError: ModuleNotFoundError: operation timed out
+2025-10-29 22:19:33,169 - main - ERROR - InterruptedError: permission denied
+Traceback (most recent call last):
+  File "/app/main.py", line 299, in <module>
+    run()
+InterruptedError: InterruptedError: permission denied
+2025-10-29 22:19:03,169 - utils.parser - CRITICAL - StopIteration: failed to open resource
+2025-10-29 22:18:33,169 - utils.parser - ERROR - ZeroDivisionError: type mismatch
+Traceback (most recent call last):
+  File "/app/scheduler.py", line 275, in <module>
+    process_item()
+ZeroDivisionError: ZeroDivisionError: type mismatch
+2025-10-29 22:18:03,169 - network.sock - ERROR - fastapi.exceptions.RequestValidationError: simulated failure in processing request
+Traceback (most recent call last):
+  File "/app/file.handler.py", line 62, in <module>
+    process_item()
+fastapi.exceptions.RequestValidationError: fastapi.exceptions.RequestValidationError: simulated failure in processing request
+2025-10-29 22:17:33,169 - worker.pool - ERROR - ConnectionResetError: operation timed out
+2025-10-29 22:17:03,169 - file.handler - ERROR - SystemError: connection reset by peer
+Traceback (most recent call last):
+  File "/app/scheduler.py", line 274, in <module>
+    handle_request()
+SystemError: SystemError: connection reset by peer
+2025-10-29 22:16:33,169 - file.handler - WARNING - Warning: permission denied
+2025-10-29 22:16:03,169 - utils.parser - INFO - IndentationError: connection reset by peer
+2025-10-29 22:15:33,169 - api.v1.users - ERROR - multiprocessing.AuthenticationError: invalid input encountered
+2025-10-29 22:15:03,169 - worker.pool - ERROR - ssl.SSLError: unexpected None value
+Traceback (most recent call last):
+  File "/app/db.connector.py", line 348, in <module>
+    run()
+ssl.SSLError: ssl.SSLError: unexpected None value
+2025-10-29 22:14:33,169 - network.sock - WARNING - FileExistsError: permission denied
+2025-10-29 22:14:03,169 - utils.parser - ERROR - ConnectionError: operation timed out
+Traceback (most recent call last):
+  File "/app/auth.py", line 75, in <module>
+    run()
+ConnectionError: ConnectionError: operation timed out
+2025-10-29 22:13:33,169 - api.v1.users - ERROR - StopIteration: serialization failed
+Traceback (most recent call last):
+  File "/app/api.v1.users.py", line 142, in <module>
+    run()
+StopIteration: StopIteration: serialization failed
+2025-10-29 22:13:03,169 - service.payment - DEBUG - ValueError: index out of range
+2025-10-29 22:12:33,169 - db.connector - ERROR - MyAppError: permission denied
+Traceback (most recent call last):
+  File "/app/network.sock.py", line 317, in <module>
+    run()
+MyAppError: MyAppError: permission denied
+2025-10-29 22:12:03,169 - main - WARNING - asyncio.CancelledError: serialization failed
+2025-10-29 22:11:33,169 - service.payment - ERROR - configparser.Error: permission denied
+2025-10-29 22:11:03,169 - db.connector - ERROR - ResourceWarning: unexpected None value
+Traceback (most recent call last):
+  File "/app/scheduler.py", line 277, in <module>
+    handle_request()
+ResourceWarning: ResourceWarning: unexpected None value
+2025-10-29 22:10:33,169 - api.v1.users - ERROR - asyncio.TimeoutError: permission denied
+2025-10-29 22:10:03,169 - main - ERROR - IsADirectoryError: invalid input encountered
+2025-10-29 22:09:33,169 - api.v1.users - CRITICAL - SyntaxError: operation timed out
+2025-10-29 22:09:03,169 - service.payment - ERROR - StopAsyncIteration: connection reset by peer
+2025-10-29 22:08:33,169 - utils.parser - WARNING - BytesWarning: type mismatch
+2025-10-29 22:08:03,169 - main - WARNING - ZipImportError: operation timed out
+2025-10-29 22:07:33,169 - api.v1.users - ERROR - multiprocessing.BufferTooShort: invalid input encountered
+Traceback (most recent call last):
+  File "/app/service.payment.py", line 219, in <module>
+    process_item()
+multiprocessing.BufferTooShort: multiprocessing.BufferTooShort: invalid input encountered
+2025-10-29 22:07:03,169 - scheduler - ERROR - IndentationError: serialization failed
+2025-10-29 22:06:33,169 - service.payment - ERROR - asyncio.InvalidStateError: type mismatch
+2025-10-29 22:06:03,169 - db.connector - ERROR - ArithmeticError: index out of range
+2025-10-29 22:05:33,169 - network.sock - ERROR - DatabaseError: operation timed out
+2025-10-29 22:05:03,169 - network.sock - ERROR - AuthenticationError: unexpected None value
+Traceback (most recent call last):
+  File "/app/service.payment.py", line 257, in <module>
+    process_item()
+AuthenticationError: AuthenticationError: unexpected None value
+2025-10-29 22:04:33,169 - worker.pool - ERROR - UnicodeDecodeError: unexpected None value
+2025-10-29 22:04:03,169 - db.connector - WARNING - http.client.HTTPException: unexpected None value
+2025-10-29 22:03:33,169 - db.connector - ERROR - UnicodeTranslateError: type mismatch
+2025-10-29 22:03:03,169 - main - ERROR - MemoryError: unexpected None value
+Traceback (most recent call last):
+  File "/app/auth.py", line 56, in <module>
+    run()
+MemoryError: MemoryError: unexpected None value
+2025-10-29 22:02:33,169 - utils.parser - CRITICAL - requests.exceptions.ConnectionError: invalid input encountered
+2025-10-29 22:02:03,169 - db.connector - ERROR - FutureWarning: invalid input encountered
+2025-10-29 22:01:33,169 - network.sock - CRITICAL - UnicodeTranslateError: serialization failed
+2025-10-29 22:01:03,169 - service.payment - ERROR - BufferError: unexpected None value
+2025-10-29 22:00:33,169 - utils.parser - ERROR - IntegrityError: failed to open resource
+Traceback (most recent call last):
+  File "/app/main.py", line 271, in <module>
+    run()
+IntegrityError: IntegrityError: failed to open resource
+2025-10-29 22:00:03,169 - main - ERROR - IndexError: type mismatch
+Traceback (most recent call last):
+  File "/app/auth.py", line 90, in <module>
+    main()
+IndexError: IndexError: type mismatch
+2025-10-29 21:59:33,169 - worker.pool - WARNING - DeprecationWarning: operation timed out
+2025-10-29 21:59:03,169 - network.sock - ERROR - TypeError: invalid input encountered
+2025-10-29 21:58:33,169 - service.payment - ERROR - UserWarning: type mismatch
+2025-10-29 21:58:03,169 - worker.pool - ERROR - socket.herror: permission denied
+2025-10-29 21:57:33,169 - main - ERROR - ConnectionResetError: operation timed out
+2025-10-29 21:57:03,169 - service.payment - ERROR - ProgrammingError: type mismatch
+2025-10-29 21:56:33,169 - service.payment - DEBUG - ArithmeticError: permission denied
+2025-10-29 21:56:03,169 - network.sock - ERROR - GeneratorExit: type mismatch
+2025-10-29 21:55:33,169 - utils.parser - ERROR - AttributeError: permission denied
+Traceback (most recent call last):
+  File "/app/db.connector.py", line 205, in <module>
+    run()
+AttributeError: AttributeError: permission denied
+2025-10-29 21:55:03,169 - scheduler - WARNING - cryptography.exceptions.InvalidSignature: type mismatch
+2025-10-29 21:54:33,170 - service.payment - ERROR - ZeroDivisionError: failed to open resource
+Traceback (most recent call last):
+  File "/app/network.sock.py", line 354, in <module>
+    process_item()
+ZeroDivisionError: ZeroDivisionError: failed to open resource
+2025-10-29 21:54:03,170 - db.connector - ERROR - asyncio.TimeoutError: permission denied
+Traceback (most recent call last):
+  File "/app/scheduler.py", line 303, in <module>
+    process_item()
+asyncio.TimeoutError: asyncio.TimeoutError: permission denied
+2025-10-29 21:53:33,170 - api.v1.users - CRITICAL - socket.gaierror: permission denied
+2025-10-29 21:53:03,170 - scheduler - ERROR - KeyboardInterrupt: index out of range
+Traceback (most recent call last):
+  File "/app/scheduler.py", line 137, in <module>
+    process_item()
+KeyboardInterrupt: KeyboardInterrupt: index out of range
+2025-10-29 21:52:33,170 - api.v1.users - WARNING - IsADirectoryError: invalid input encountered
+2025-10-29 21:52:03,170 - utils.parser - ERROR - StopIteration: permission denied
+Traceback (most recent call last):
+  File "/app/file.handler.py", line 262, in <module>
+    process_item()
+StopIteration: StopIteration: permission denied
+2025-10-29 21:51:33,170 - utils.parser - ERROR - InterfaceError: operation timed out
+Traceback (most recent call last):
+  File "/app/main.py", line 75, in <module>
+    main()
+InterfaceError: InterfaceError: operation timed out
+2025-10-29 21:51:03,170 - service.payment - WARNING - ValidationError: connection reset by peer
+2025-10-29 21:50:33,170 - auth - ERROR - UnicodeEncodeError: unexpected None value
+2025-10-29 21:50:03,170 - db.connector - ERROR - werkzeug.exceptions.BadRequest: type mismatch
+2025-10-29 21:49:33,170 - auth - ERROR - BytesWarning: serialization failed
+Traceback (most recent call last):
+  File "/app/file.handler.py", line 323, in <module>
+    process_item()
+BytesWarning: BytesWarning: serialization failed
+2025-10-29 21:49:03,170 - api.v1.users - ERROR - SystemExit: index out of range
+2025-10-29 21:48:33,170 - main - ERROR - ssl.SSLError: permission denied
+2025-10-29 21:48:03,170 - network.sock - WARNING - ImportWarning: type mismatch
+2025-10-29 21:47:33,170 - network.sock - ERROR - asyncio.CancelledError: serialization failed
+Traceback (most recent call last):
+  File "/app/main.py", line 361, in <module>
+    run()
+asyncio.CancelledError: asyncio.CancelledError: serialization failed
+2025-10-29 21:47:03,170 - db.connector - WARNING - SystemExit: connection reset by peer
+2025-10-29 21:46:33,170 - network.sock - INFO - socket.timeout: unexpected None value
+2025-10-29 21:46:03,170 - api.v1.users - ERROR - TabError: unexpected None value
+2025-10-29 21:45:33,170 - api.v1.users - DEBUG - json.JSONDecodeError: permission denied
+2025-10-29 21:45:03,170 - worker.pool - ERROR - AssertionError: operation timed out
+Traceback (most recent call last):
+  File "/app/api.v1.users.py", line 40, in <module>
+    run()
+AssertionError: AssertionError: operation timed out
+2025-10-29 21:44:33,170 - worker.pool - ERROR - PackageNotFoundError: permission denied
+2025-10-29 21:44:03,170 - worker.pool - ERROR - FloatingPointError: type mismatch
+Traceback (most recent call last):
+  File "/app/db.connector.py", line 189, in <module>
+    run()
+FloatingPointError: FloatingPointError: type mismatch
+2025-10-29 21:43:33,170 - main - ERROR - ConnectionResetError: index out of range
+Traceback (most recent call last):
+  File "/app/service.payment.py", line 259, in <module>
+    handle_request()
+ConnectionResetError: ConnectionResetError: index out of range
+2025-10-29 21:43:03,170 - db.connector - ERROR - IntegrityError: permission denied
+2025-10-29 21:42:33,170 - api.v1.users - INFO - csv.Error: operation timed out
+2025-10-29 21:42:03,170 - main - ERROR - ReferenceError: invalid input encountered
+Traceback (most recent call last):
+  File "/app/scheduler.py", line 170, in <module>
+    process_item()
+ReferenceError: ReferenceError: invalid input encountered
+2025-10-29 21:41:33,170 - worker.pool - WARNING - UnicodeDecodeError: index out of range
+2025-10-29 21:41:03,170 - utils.parser - WARNING - SyntaxWarning: serialization failed
+2025-10-29 21:40:33,170 - service.payment - DEBUG - cryptography.exceptions.InvalidSignature: unexpected None value
+2025-10-29 21:40:03,170 - api.v1.users - INFO - BlockingIOError: failed to open resource
+2025-10-29 21:39:33,170 - worker.pool - CRITICAL - LookupError: failed to open resource
+2025-10-29 21:39:03,170 - api.v1.users - ERROR - PackageNotFoundError: invalid input encountered
+2025-10-29 21:38:33,170 - utils.parser - ERROR - UnboundLocalError: operation timed out
+2025-10-29 21:38:03,170 - db.connector - ERROR - EOFError: invalid input encountered
+2025-10-29 21:37:33,170 - network.sock - ERROR - EOFError: index out of range
+2025-10-29 21:37:03,170 - api.v1.users - ERROR - ConnectionRefusedError: simulated failure in processing request
+Traceback (most recent call last):
+  File "/app/file.handler.py", line 176, in <module>
+    handle_request()
+ConnectionRefusedError: ConnectionRefusedError: simulated failure in processing request
+2025-10-29 21:36:33,170 - utils.parser - DEBUG - numpy.AxisError: connection reset by peer
+2025-10-29 21:36:03,170 - utils.parser - ERROR - asyncio.TimeoutError: serialization failed
+2025-10-29 21:35:33,170 - main - ERROR - django.core.exceptions.ValidationError: type mismatch
+2025-10-29 21:35:03,170 - scheduler - WARNING - requests.exceptions.TooManyRedirects: index out of range
+2025-10-29 21:34:33,170 - file.handler - ERROR - EOFError: index out of range
+Traceback (most recent call last):
+  File "/app/service.payment.py", line 398, in <module>
+    run()
+EOFError: EOFError: index out of range
+2025-10-29 21:34:03,170 - file.handler - ERROR - TabError: permission denied
+2025-10-29 21:33:33,170 - utils.parser - ERROR - requests.exceptions.Timeout: index out of range
+2025-10-29 21:33:03,170 - auth - ERROR - socket.gaierror: operation timed out
+2025-10-29 21:32:33,170 - network.sock - ERROR - ConnectionError: operation timed out
+2025-10-29 21:32:03,170 - scheduler - ERROR - jwt.exceptions.InvalidTokenError: failed to open resource
+2025-10-29 21:31:33,170 - main - WARNING - numpy.AxisError: index out of range
+2025-10-29 21:31:03,170 - service.payment - WARNING - cryptography.exceptions.InvalidSignature: failed to open resource
+2025-10-29 21:30:33,170 - db.connector - ERROR - DataError: invalid input encountered
+2025-10-29 21:30:03,170 - main - ERROR - RateLimitError: failed to open resource
+Traceback (most recent call last):
+  File "/app/api.v1.users.py", line 35, in <module>
+    main()
+RateLimitError: RateLimitError: failed to open resource
+2025-10-29 21:29:33,170 - api.v1.users - DEBUG - OperationalError: index out of range
+2025-10-29 21:29:03,170 - api.v1.users - WARNING - TabError: failed to open resource
+2025-10-29 21:28:33,170 - db.connector - ERROR - ServiceUnavailableError: failed to open resource
+Traceback (most recent call last):
+  File "/app/worker.pool.py", line 265, in <module>
+    process_item()
+ServiceUnavailableError: ServiceUnavailableError: failed to open resource
+2025-10-29 21:28:03,170 - utils.parser - ERROR - KeyError: type mismatch
+Traceback (most recent call last):
+  File "/app/api.v1.users.py", line 38, in <module>
+    process_item()
+KeyError: KeyError: type mismatch
+2025-10-29 21:27:33,170 - network.sock - ERROR - MyAppError: unexpected None value
+Traceback (most recent call last):
+  File "/app/worker.pool.py", line 205, in <module>
+    main()
+MyAppError: MyAppError: unexpected None value
+2025-10-29 21:27:03,170 - db.connector - DEBUG - EOFError: operation timed out
+2025-10-29 21:26:33,170 - utils.parser - ERROR - KeyError: failed to open resource
+2025-10-29 21:26:03,170 - db.connector - ERROR - asyncio.IncompleteReadError: permission denied
+Traceback (most recent call last):
+  File "/app/worker.pool.py", line 175, in <module>
+    run()
+asyncio.IncompleteReadError: asyncio.IncompleteReadError: permission denied
+2025-10-29 21:25:33,170 - auth - WARNING - NotADirectoryError: index out of range
+2025-10-29 21:25:03,170 - utils.parser - ERROR - socket.timeout: type mismatch
+2025-10-29 21:24:33,170 - scheduler - DEBUG - SystemExit: operation timed out
+2025-10-29 21:24:03,170 - file.handler - ERROR - DatabaseError: serialization failed
+Traceback (most recent call last):
+  File "/app/scheduler.py", line 14, in <module>
+    main()
+DatabaseError: DatabaseError: serialization failed
+2025-10-29 21:23:33,171 - main - WARNING - CustomError: serialization failed
+2025-10-29 21:23:03,171 - api.v1.users - ERROR - ImportError: failed to open resource
+Traceback (most recent call last):
+  File "/app/db.connector.py", line 361, in <module>
+    process_item()
+ImportError: ImportError: failed to open resource
+2025-10-29 21:22:33,171 - auth - ERROR - EOFError: connection reset by peer
+2025-10-29 21:22:03,171 - api.v1.users - ERROR - pickle.PickleError: connection reset by peer
+2025-10-29 21:21:33,171 - file.handler - WARNING - requests.exceptions.SSLError: failed to open resource
+2025-10-29 21:21:03,171 - auth - ERROR - PendingDeprecationWarning: unexpected None value
+Traceback (most recent call last):
+  File "/app/auth.py", line 258, in <module>
+    handle_request()
+PendingDeprecationWarning: PendingDeprecationWarning: unexpected None value
+2025-10-29 21:20:33,171 - service.payment - ERROR - RateLimitError: failed to open resource
+2025-10-29 21:20:03,171 - service.payment - ERROR - werkzeug.exceptions.InternalServerError: index out of range
+2025-10-29 21:19:33,171 - main - CRITICAL - ConnectionError: invalid input encountered
+2025-10-29 21:19:03,171 - service.payment - ERROR - ProgrammingError: index out of range
+2025-10-29 21:18:33,171 - utils.parser - ERROR - BytesWarning: unexpected None value
+2025-10-29 21:18:03,171 - main - INFO - KeyboardInterrupt: type mismatch
+2025-10-29 21:17:33,171 - db.connector - ERROR - UnicodeError: failed to open resource
+2025-10-29 21:17:03,171 - utils.parser - WARNING - EOFError: serialization failed
+2025-10-29 21:16:33,171 - worker.pool - ERROR - pickle.UnpicklingError: invalid input encountered
+Traceback (most recent call last):
+  File "/app/db.connector.py", line 32, in <module>
+    run()
+pickle.UnpicklingError: pickle.UnpicklingError: invalid input encountered
+2025-10-29 21:16:03,171 - api.v1.users - INFO - BrokenPipeError: invalid input encountered
+2025-10-29 21:15:33,171 - utils.parser - ERROR - KeyError: serialization failed
+2025-10-29 21:15:03,171 - network.sock - ERROR - FloatingPointError: simulated failure in processing request
+Traceback (most recent call last):
+  File "/app/main.py", line 377, in <module>
+    main()
+FloatingPointError: FloatingPointError: simulated failure in processing request
+2025-10-29 21:14:33,171 - auth - CRITICAL - asyncio.IncompleteReadError: permission denied
+2025-10-29 21:14:03,171 - db.connector - ERROR - RecursionError: type mismatch
+2025-10-29 21:13:33,171 - network.sock - WARNING - BufferError: serialization failed
+2025-10-29 21:13:03,171 - worker.pool - ERROR - ReferenceError: index out of range
+Traceback (most recent call last):
+  File "/app/scheduler.py", line 275, in <module>
+    main()
+ReferenceError: ReferenceError: index out of range
+2025-10-29 21:12:33,171 - db.connector - WARNING - ResourceWarning: failed to open resource
+2025-10-29 21:12:03,171 - scheduler - ERROR - EOFError: serialization failed
+2025-10-29 21:11:33,171 - api.v1.users - ERROR - cryptography.exceptions.InvalidKey: invalid input encountered
+2025-10-29 21:11:03,171 - main - ERROR - werkzeug.exceptions.BadRequest: operation timed out
+2025-10-29 21:10:33,171 - api.v1.users - WARNING - UnicodeTranslateError: connection reset by peer
+2025-10-29 21:10:03,171 - file.handler - ERROR - requests.exceptions.TooManyRedirects: type mismatch
+2025-10-29 21:09:33,171 - service.payment - DEBUG - pickle.PicklingError: type mismatch
+2025-10-29 21:09:03,171 - network.sock - WARNING - requests.exceptions.Timeout: type mismatch
+2025-10-29 21:08:33,171 - main - ERROR - threading.ThreadError: operation timed out
+2025-10-29 21:08:03,171 - worker.pool - ERROR - starlette.exceptions.HTTPException: permission denied
+2025-10-29 21:07:33,171 - auth - WARNING - OperationalError: serialization failed
+2025-10-29 21:07:03,171 - auth - ERROR - NotSupportedError: simulated failure in processing request
+Traceback (most recent call last):
+  File "/app/scheduler.py", line 119, in <module>
+    process_item()
+NotSupportedError: NotSupportedError: simulated failure in processing request
+2025-10-29 21:06:33,171 - auth - WARNING - DatabaseError: connection reset by peer
+2025-10-29 21:06:03,171 - service.payment - ERROR - EOFError: invalid input encountered
+Traceback (most recent call last):
+  File "/app/file.handler.py", line 89, in <module>
+    run()
+EOFError: EOFError: invalid input encountered
+2025-10-29 21:05:33,171 - worker.pool - ERROR - EOFError: failed to open resource
+Traceback (most recent call last):
+  File "/app/worker.pool.py", line 57, in <module>
+    handle_request()
+EOFError: EOFError: failed to open resource
+2025-10-29 21:05:03,171 - main - CRITICAL - SystemError: type mismatch
+2025-10-29 21:04:33,171 - utils.parser - ERROR - PackageNotFoundError: serialization failed
+2025-10-29 21:04:03,171 - auth - WARNING - BytesWarning: invalid input encountered
+2025-10-29 21:03:33,171 - auth - CRITICAL - xml.etree.ElementTree.ParseError: type mismatch
+2025-10-29 21:03:03,171 - network.sock - ERROR - IsADirectoryError: failed to open resource
+2025-10-29 21:02:33,171 - main - CRITICAL - BytesWarning: simulated failure in processing request
+2025-10-29 21:02:03,171 - worker.pool - ERROR - pickle.PickleError: connection reset by peer
+2025-10-29 21:01:33,171 - file.handler - ERROR - BrokenProcessPool: unexpected None value
+Traceback (most recent call last):
+  File "/app/network.sock.py", line 238, in <module>
+    main()
+BrokenProcessPool: BrokenProcessPool: unexpected None value
+2025-10-29 21:01:03,171 - scheduler - ERROR - UnicodeEncodeError: unexpected None value
+Traceback (most recent call last):
+  File "/app/db.connector.py", line 253, in <module>
+    main()
+UnicodeEncodeError: UnicodeEncodeError: unexpected None value
+2025-10-29 21:00:33,171 - service.payment - ERROR - GeneratorExit: operation timed out
+2025-10-29 21:00:03,171 - api.v1.users - WARNING - AuthenticationError: connection reset by peer
+2025-10-29 20:59:33,171 - scheduler - ERROR - socket.timeout: connection reset by peer
+2025-10-29 20:59:03,171 - service.payment - ERROR - ReferenceError: index out of range
+2025-10-29 20:58:33,171 - file.handler - ERROR - ImportError: invalid input encountered
+2025-10-29 20:58:03,171 - network.sock - ERROR - socket.gaierror: type mismatch
+Traceback (most recent call last):
+  File "/app/auth.py", line 166, in <module>
+    run()
+socket.gaierror: socket.gaierror: type mismatch
+2025-10-29 20:57:33,171 - file.handler - ERROR - requests.exceptions.TooManyRedirects: serialization failed
+Traceback (most recent call last):
+  File "/app/auth.py", line 129, in <module>
+    run()
+requests.exceptions.TooManyRedirects: requests.exceptions.TooManyRedirects: serialization failed
+2025-10-29 20:57:03,171 - file.handler - ERROR - GeneratorExit: invalid input encountered
+2025-10-29 20:56:33,171 - scheduler - CRITICAL - TimeoutError: index out of range
+2025-10-29 20:56:03,171 - auth - ERROR - PermissionError: index out of range
+2025-10-29 20:55:33,171 - auth - ERROR - threading.ThreadError: failed to open resource
+2025-10-29 20:55:03,171 - worker.pool - ERROR - ProcessLookupError: simulated failure in processing request
+Traceback (most recent call last):
+  File "/app/service.payment.py", line 32, in <module>
+    process_item()
+ProcessLookupError: ProcessLookupError: simulated failure in processing request
+2025-10-29 20:54:33,171 - api.v1.users - ERROR - BrokenPipeError: serialization failed
+Traceback (most recent call last):
+  File "/app/utils.parser.py", line 345, in <module>
+    main()
+BrokenPipeError: BrokenPipeError: serialization failed
+2025-10-29 20:54:03,171 - db.connector - ERROR - numpy.AxisError: type mismatch
+2025-10-29 20:53:33,171 - auth - ERROR - ResourceWarning: failed to open resource
+2025-10-29 20:53:03,171 - service.payment - DEBUG - ZipImportError: type mismatch
+2025-10-29 20:52:33,171 - utils.parser - INFO - ImportError: unexpected None value
+2025-10-29 20:52:03,171 - scheduler - ERROR - werkzeug.exceptions.BadRequest: connection reset by peer
+2025-10-29 20:51:33,171 - auth - ERROR - django.core.exceptions.ObjectDoesNotExist: type mismatch
+2025-10-29 20:51:03,171 - api.v1.users - ERROR - DeprecationWarning: type mismatch
+2025-10-29 20:50:33,171 - scheduler - DEBUG - DatabaseError: simulated failure in processing request
+2025-10-29 20:50:03,171 - worker.pool - INFO - AttributeError: connection reset by peer
+2025-10-29 20:49:33,171 - worker.pool - ERROR - configparser.Error: operation timed out
+2025-10-29 20:49:03,171 - db.connector - WARNING - multiprocessing.AuthenticationError: operation timed out
+2025-10-29 20:48:33,171 - scheduler - ERROR - PermissionError: index out of range
+2025-10-29 20:48:03,172 - file.handler - ERROR - ChildProcessError: failed to open resource
+2025-10-29 20:47:33,172 - main - ERROR - BrokenPipeError: unexpected None value
+Traceback (most recent call last):
+  File "/app/service.payment.py", line 79, in <module>
+    handle_request()
+BrokenPipeError: BrokenPipeError: unexpected None value
+2025-10-29 20:47:03,172 - api.v1.users - ERROR - IOError: type mismatch
+Traceback (most recent call last):
+  File "/app/service.payment.py", line 378, in <module>
+    main()
+IOError: IOError: type mismatch
+2025-10-29 20:46:33,172 - api.v1.users - ERROR - TimeoutError: simulated failure in processing request
+2025-10-29 20:46:03,172 - network.sock - DEBUG - NotSupportedError: permission denied
+2025-10-29 20:45:33,172 - worker.pool - ERROR - socket.gaierror: invalid input encountered
+Traceback (most recent call last):
+  File "/app/auth.py", line 400, in <module>
+    process_item()
+socket.gaierror: socket.gaierror: invalid input encountered
+2025-10-29 20:45:03,172 - main - ERROR - multiprocessing.BufferTooShort: serialization failed
+Traceback (most recent call last):
+  File "/app/auth.py", line 193, in <module>
+    main()
+multiprocessing.BufferTooShort: multiprocessing.BufferTooShort: serialization failed
+2025-10-29 20:44:33,172 - utils.parser - ERROR - MyAppError: type mismatch
+Traceback (most recent call last):
+  File "/app/network.sock.py", line 261, in <module>
+    handle_request()
+MyAppError: MyAppError: type mismatch
+2025-10-29 20:44:03,172 - api.v1.users - ERROR - multiprocessing.ProcessError: simulated failure in processing request
+2025-10-29 20:43:33,172 - auth - CRITICAL - cryptography.exceptions.InvalidSignature: failed to open resource
+2025-10-29 20:43:03,172 - scheduler - WARNING - NotImplementedError: unexpected None value
+2025-10-29 20:42:33,172 - utils.parser - INFO - RateLimitError: type mismatch
+2025-10-29 20:42:03,172 - utils.parser - INFO - PermissionError: operation timed out
+2025-10-29 20:41:33,172 - auth - ERROR - BytesWarning: type mismatch
+Traceback (most recent call last):
+  File "/app/main.py", line 314, in <module>
+    main()
+BytesWarning: BytesWarning: type mismatch
+2025-10-29 20:41:03,172 - service.payment - ERROR - fastapi.exceptions.RequestValidationError: simulated failure in processing request
+2025-10-29 20:40:33,172 - scheduler - ERROR - UnicodeDecodeError: simulated failure in processing request
+2025-10-29 20:40:03,172 - service.payment - WARNING - AssertionError: failed to open resource
+2025-10-29 20:39:33,172 - worker.pool - ERROR - NotSupportedError: index out of range
+2025-10-29 20:39:03,172 - network.sock - ERROR - MemoryError: connection reset by peer
+2025-10-29 20:38:33,172 - utils.parser - WARNING - starlette.exceptions.HTTPException: invalid input encountered
+2025-10-29 20:38:03,172 - service.payment - ERROR - BrokenPipeError: operation timed out
+2025-10-29 20:37:33,172 - utils.parser - ERROR - fastapi.exceptions.RequestValidationError: serialization failed
+2025-10-29 20:37:03,172 - scheduler - INFO - ModuleNotFoundError: index out of range
+2025-10-29 20:36:33,172 - file.handler - ERROR - ConnectionError: invalid input encountered
+Traceback (most recent call last):
+  File "/app/utils.parser.py", line 334, in <module>
+    process_item()
+ConnectionError: ConnectionError: invalid input encountered
+2025-10-29 20:36:03,172 - db.connector - ERROR - ResourceWarning: connection reset by peer
+2025-10-29 20:35:33,172 - api.v1.users - ERROR - BytesWarning: simulated failure in processing request
+2025-10-29 20:35:03,172 - file.handler - ERROR - UnsupportedOperation: unexpected None value
+2025-10-29 20:34:33,172 - api.v1.users - WARNING - MemoryError: operation timed out
+2025-10-29 20:34:03,172 - worker.pool - ERROR - http.client.HTTPException: index out of range
+2025-10-29 20:33:33,172 - db.connector - INFO - BrokenPipeError: simulated failure in processing request
+2025-10-29 20:33:03,172 - main - WARNING - TypeError: permission denied
+2025-10-29 20:32:33,172 - utils.parser - INFO - IndentationError: serialization failed
+2025-10-29 20:32:03,172 - utils.parser - ERROR - CustomError: permission denied
+2025-10-29 20:31:33,172 - db.connector - ERROR - IndentationError: failed to open resource
+2025-10-29 20:31:03,172 - worker.pool - ERROR - asyncio.IncompleteReadError: simulated failure in processing request
+Traceback (most recent call last):
+  File "/app/auth.py", line 344, in <module>
+    process_item()
+asyncio.IncompleteReadError: asyncio.IncompleteReadError: simulated failure in processing request
+2025-10-29 20:30:33,172 - auth - ERROR - KeyError: serialization failed
+2025-10-29 20:30:03,172 - worker.pool - ERROR - ImportError: simulated failure in processing request
+Traceback (most recent call last):
+  File "/app/api.v1.users.py", line 92, in <module>
+    process_item()
+ImportError: ImportError: simulated failure in processing request
+2025-10-29 20:29:33,172 - main - ERROR - asyncio.TimeoutError: permission denied
+2025-10-29 20:29:03,172 - file.handler - CRITICAL - ModuleNotFoundError: index out of range
+2025-10-29 20:28:33,172 - file.handler - ERROR - BytesWarning: invalid input encountered
+2025-10-29 20:28:03,172 - service.payment - ERROR - MyAppError: unexpected None value
+Traceback (most recent call last):
+  File "/app/worker.pool.py", line 178, in <module>
+    handle_request()
+MyAppError: MyAppError: unexpected None value
+2025-10-29 20:27:33,172 - service.payment - ERROR - asyncio.IncompleteReadError: serialization failed
+Traceback (most recent call last):
+  File "/app/main.py", line 383, in <module>
+    main()
+asyncio.IncompleteReadError: asyncio.IncompleteReadError: serialization failed
+2025-10-29 20:27:03,172 - utils.parser - WARNING - IntegrityError: operation timed out
+2025-10-29 20:26:33,172 - main - WARNING - OverflowError: connection reset by peer
+2025-10-29 20:26:03,172 - main - DEBUG - DeprecationWarning: unexpected None value
+2025-10-29 20:25:33,172 - main - ERROR - ThirdPartyAPIError: permission denied
+2025-10-29 20:25:03,172 - main - ERROR - DataError: failed to open resource
+Traceback (most recent call last):
+  File "/app/auth.py", line 248, in <module>
+    main()
+DataError: DataError: failed to open resource
+2025-10-29 20:24:33,172 - scheduler - WARNING - cryptography.exceptions.InvalidKey: operation timed out
+2025-10-29 20:24:03,172 - auth - ERROR - threading.ThreadError: simulated failure in processing request
+2025-10-29 20:23:33,172 - worker.pool - ERROR - RuntimeError: index out of range
+Traceback (most recent call last):
+  File "/app/service.payment.py", line 175, in <module>
+    main()
+RuntimeError: RuntimeError: index out of range
+2025-10-29 20:23:03,172 - db.connector - ERROR - configparser.Error: operation timed out
+2025-10-29 20:22:33,172 - main - DEBUG - ConnectionResetError: failed to open resource
+2025-10-29 20:22:03,172 - file.handler - WARNING - ValidationError: permission denied
+2025-10-29 20:21:33,172 - auth - ERROR - AuthenticationError: unexpected None value
+2025-10-29 20:21:03,172 - service.payment - INFO - werkzeug.exceptions.NotFound: operation timed out
+2025-10-29 20:20:33,172 - auth - WARNING - InternalError: serialization failed
+2025-10-29 20:20:03,172 - file.handler - ERROR - ValueError: failed to open resource
+2025-10-29 20:19:33,172 - file.handler - WARNING - DeprecationWarning: invalid input encountered
+2025-10-29 20:19:03,172 - api.v1.users - ERROR - AttributeError: type mismatch
+2025-10-29 20:18:33,172 - service.payment - WARNING - UnicodeError: unexpected None value
+2025-10-29 20:18:03,172 - main - ERROR - django.core.exceptions.ObjectDoesNotExist: type mismatch
+2025-10-29 20:17:33,172 - worker.pool - ERROR - ThirdPartyAPIError: failed to open resource
+Traceback (most recent call last):
+  File "/app/worker.pool.py", line 120, in <module>
+    process_item()
+ThirdPartyAPIError: ThirdPartyAPIError: failed to open resource
+2025-10-29 20:17:03,172 - api.v1.users - ERROR - IndexError: failed to open resource
+2025-10-29 20:16:33,172 - utils.parser - ERROR - AuthenticationError: connection reset by peer
+Traceback (most recent call last):
+  File "/app/file.handler.py", line 257, in <module>
+    process_item()
+AuthenticationError: AuthenticationError: connection reset by peer
+2025-10-29 20:16:03,172 - file.handler - ERROR - ZipImportError: connection reset by peer
+2025-10-29 20:15:33,172 - api.v1.users - ERROR - IndexError: permission denied
+Traceback (most recent call last):
+  File "/app/service.payment.py", line 69, in <module>
+    main()
+IndexError: IndexError: permission denied
+2025-10-29 20:15:03,172 - worker.pool - CRITICAL - ImportError: type mismatch
+2025-10-29 20:14:33,172 - utils.parser - INFO - OSError: connection reset by peer
+2025-10-29 20:14:03,172 - worker.pool - ERROR - django.core.exceptions.ValidationError: failed to open resource
+Traceback (most recent call last):
+  File "/app/scheduler.py", line 156, in <module>
+    process_item()
+django.core.exceptions.ValidationError: django.core.exceptions.ValidationError: failed to open resource
+2025-10-29 20:13:33,173 - service.payment - ERROR - requests.exceptions.SSLError: invalid input encountered
+Traceback (most recent call last):
+  File "/app/api.v1.users.py", line 150, in <module>
+    main()
+requests.exceptions.SSLError: requests.exceptions.SSLError: invalid input encountered
+2025-10-29 20:13:03,173 - auth - DEBUG - OSError: failed to open resource
+2025-10-29 20:12:33,173 - service.payment - ERROR - pickle.PickleError: index out of range
+Traceback (most recent call last):
+  File "/app/worker.pool.py", line 303, in <module>
+    run()
+pickle.PickleError: pickle.PickleError: index out of range
+2025-10-29 20:12:03,173 - api.v1.users - ERROR - csv.Error: connection reset by peer
+2025-10-29 20:11:33,173 - api.v1.users - ERROR - AssertionError: invalid input encountered
+Traceback (most recent call last):
+  File "/app/db.connector.py", line 228, in <module>
+    handle_request()
+AssertionError: AssertionError: invalid input encountered
+2025-10-29 20:11:03,173 - api.v1.users - WARNING - http.client.HTTPException: serialization failed
+2025-10-29 20:10:33,173 - file.handler - ERROR - socket.timeout: connection reset by peer
+Traceback (most recent call last):
+  File "/app/utils.parser.py", line 300, in <module>
+    run()
+socket.timeout: socket.timeout: connection reset by peer
+2025-10-29 20:10:03,173 - db.connector - WARNING - werkzeug.exceptions.InternalServerError: invalid input encountered
+2025-10-29 20:09:33,173 - utils.parser - ERROR - werkzeug.exceptions.InternalServerError: permission denied
+Traceback (most recent call last):
+  File "/app/scheduler.py", line 83, in <module>
+    process_item()
+werkzeug.exceptions.InternalServerError: werkzeug.exceptions.InternalServerError: permission denied
+2025-10-29 20:09:03,173 - file.handler - ERROR - yaml.YAMLError: type mismatch
+2025-10-29 20:08:33,173 - auth - ERROR - PermissionError: type mismatch
+2025-10-29 20:08:03,173 - api.v1.users - ERROR - UserWarning: serialization failed
+2025-10-29 20:07:33,173 - service.payment - ERROR - FileNotFoundError: type mismatch
+2025-10-29 20:07:03,173 - db.connector - WARNING - werkzeug.exceptions.NotFound: operation timed out
+2025-10-29 20:06:33,173 - main - ERROR - GeneratorExit: connection reset by peer
+Traceback (most recent call last):
+  File "/app/utils.parser.py", line 206, in <module>
+    main()
+GeneratorExit: GeneratorExit: connection reset by peer
+2025-10-29 20:06:03,173 - file.handler - ERROR - requests.exceptions.Timeout: operation timed out
+2025-10-29 20:05:33,173 - file.handler - ERROR - SystemExit: unexpected None value
+2025-10-29 20:05:03,173 - db.connector - WARNING - AuthorizationError: invalid input encountered
+2025-10-29 20:04:33,173 - main - ERROR - pickle.PicklingError: connection reset by peer
+Traceback (most recent call last):
+  File "/app/utils.parser.py", line 100, in <module>
+    process_item()
+pickle.PicklingError: pickle.PicklingError: connection reset by peer
+2025-10-29 20:04:03,173 - network.sock - ERROR - FileNotFoundError: serialization failed
+2025-10-29 20:03:33,173 - network.sock - ERROR - RecursionError: invalid input encountered
+Traceback (most recent call last):
+  File "/app/api.v1.users.py", line 307, in <module>
+    main()
+RecursionError: RecursionError: invalid input encountered
+2025-10-29 20:03:03,173 - api.v1.users - ERROR - starlette.exceptions.HTTPException: connection reset by peer
+Traceback (most recent call last):
+  File "/app/main.py", line 305, in <module>
+    handle_request()
+starlette.exceptions.HTTPException: starlette.exceptions.HTTPException: connection reset by peer
+2025-10-29 20:02:33,173 - scheduler - ERROR - pickle.PickleError: index out of range
+2025-10-29 20:02:03,173 - worker.pool - CRITICAL - requests.exceptions.ConnectionError: type mismatch
+2025-10-29 20:01:33,173 - db.connector - ERROR - UnicodeWarning: unexpected None value
+2025-10-29 20:01:03,173 - auth - ERROR - MemoryError: simulated failure in processing request
+2025-10-29 20:00:33,173 - file.handler - ERROR - OperationalError: simulated failure in processing request
+Traceback (most recent call last):
+  File "/app/main.py", line 211, in <module>
+    process_item()
+OperationalError: OperationalError: simulated failure in processing request
+2025-10-29 20:00:03,173 - network.sock - ERROR - requests.exceptions.ConnectionError: connection reset by peer
+Traceback (most recent call last):
+  File "/app/api.v1.users.py", line 253, in <module>
+    run()
+requests.exceptions.ConnectionError: requests.exceptions.ConnectionError: connection reset by peer
+2025-10-29 19:59:33,173 - scheduler - ERROR - SyntaxWarning: operation timed out
+Traceback (most recent call last):
+  File "/app/api.v1.users.py", line 78, in <module>
+    main()
+SyntaxWarning: SyntaxWarning: operation timed out
+2025-10-29 19:59:03,173 - db.connector - ERROR - ProcessLookupError: permission denied
+2025-10-29 19:58:33,173 - api.v1.users - ERROR - cryptography.exceptions.InvalidKey: permission denied
+2025-10-29 19:58:03,173 - main - CRITICAL - asyncio.CancelledError: permission denied
+2025-10-29 19:57:33,173 - service.payment - ERROR - starlette.exceptions.HTTPException: operation timed out
+Traceback (most recent call last):
+  File "/app/api.v1.users.py", line 227, in <module>
+    main()
+starlette.exceptions.HTTPException: starlette.exceptions.HTTPException: operation timed out
+2025-10-29 19:57:03,173 - main - ERROR - SystemExit: connection reset by peer
+Traceback (most recent call last):
+  File "/app/service.payment.py", line 305, in <module>
+    process_item()
+SystemExit: SystemExit: connection reset by peer
+2025-10-29 19:56:33,173 - auth - DEBUG - AuthenticationError: type mismatch
+2025-10-29 19:56:03,173 - db.connector - ERROR - LookupError: unexpected None value
+2025-10-29 19:55:33,173 - service.payment - DEBUG - InterfaceError: permission denied
+2025-10-29 19:55:03,173 - service.payment - ERROR - ImportError: failed to open resource
+2025-10-29 19:54:33,173 - db.connector - ERROR - django.core.exceptions.ValidationError: serialization failed
+Traceback (most recent call last):
+  File "/app/file.handler.py", line 283, in <module>
+    main()
+django.core.exceptions.ValidationError: django.core.exceptions.ValidationError: serialization failed
+2025-10-29 19:54:03,173 - utils.parser - ERROR - MyAppError: serialization failed
+2025-10-29 19:53:33,173 - network.sock - ERROR - ProgrammingError: index out of range
+Traceback (most recent call last):
+  File "/app/main.py", line 393, in <module>
+    process_item()
+ProgrammingError: ProgrammingError: index out of range
+2025-10-29 19:53:03,173 - main - ERROR - CustomError: serialization failed
+Traceback (most recent call last):
+  File "/app/auth.py", line 346, in <module>
+    process_item()
+CustomError: CustomError: serialization failed
+2025-10-29 19:52:33,173 - main - ERROR - AuthorizationError: invalid input encountered
+Traceback (most recent call last):
+  File "/app/db.connector.py", line 152, in <module>
+    process_item()
+AuthorizationError: AuthorizationError: invalid input encountered
+2025-10-29 19:52:03,173 - api.v1.users - ERROR - DatabaseError: index out of range
+Traceback (most recent call last):
+  File "/app/db.connector.py", line 319, in <module>
+    run()
+DatabaseError: DatabaseError: index out of range
+2025-10-29 19:51:33,173 - main - WARNING - http.client.HTTPException: type mismatch
+2025-10-29 19:51:03,173 - api.v1.users - ERROR - SystemExit: permission denied
+Traceback (most recent call last):
+  File "/app/service.payment.py", line 26, in <module>
+    process_item()
+SystemExit: SystemExit: permission denied
+2025-10-29 19:50:33,173 - db.connector - DEBUG - EOFError: permission denied
+2025-10-29 19:50:03,173 - network.sock - WARNING - SystemExit: permission denied
+2025-10-29 19:49:33,173 - api.v1.users - ERROR - Warning: simulated failure in processing request
+2025-10-29 19:49:03,173 - db.connector - ERROR - werkzeug.exceptions.NotFound: operation timed out
+2025-10-29 19:48:33,173 - utils.parser - WARNING - multiprocessing.BufferTooShort: operation timed out
+2025-10-29 19:48:03,173 - network.sock - ERROR - TimeoutError: connection reset by peer
+2025-10-29 19:47:33,173 - auth - ERROR - http.client.HTTPException: operation timed out
+2025-10-29 19:47:03,173 - service.payment - ERROR - StopIteration: invalid input encountered
+2025-10-29 19:46:33,173 - file.handler - DEBUG - requests.exceptions.Timeout: serialization failed
+2025-10-29 19:46:03,173 - worker.pool - ERROR - numpy.linalg.LinAlgError: invalid input encountered
+Traceback (most recent call last):
+  File "/app/main.py", line 210, in <module>
+    handle_request()
+numpy.linalg.LinAlgError: numpy.linalg.LinAlgError: invalid input encountered
+2025-10-29 19:45:33,173 - scheduler - WARNING - socket.herror: connection reset by peer
+2025-10-29 19:45:03,173 - file.handler - ERROR - asyncio.CancelledError: type mismatch
+2025-10-29 19:44:33,173 - auth - WARNING - TypeError: operation timed out
+2025-10-29 19:44:03,173 - db.connector - ERROR - http.client.HTTPException: type mismatch
+Traceback (most recent call last):
+  File "/app/worker.pool.py", line 138, in <module>
+    run()
+http.client.HTTPException: http.client.HTTPException: type mismatch
+2025-10-29 19:43:33,173 - auth - ERROR - ModuleNotFoundError: simulated failure in processing request
+2025-10-29 19:43:03,173 - scheduler - DEBUG - NotADirectoryError: invalid input encountered
+2025-10-29 19:42:33,174 - db.connector - INFO - ChildProcessError: operation timed out
+2025-10-29 19:42:03,174 - main - WARNING - ssl.SSLError: invalid input encountered
+2025-10-29 19:41:33,174 - api.v1.users - ERROR - werkzeug.exceptions.InternalServerError: invalid input encountered
+2025-10-29 19:41:03,174 - worker.pool - WARNING - pickle.UnpicklingError: index out of range
+2025-10-29 19:40:33,174 - api.v1.users - WARNING - DatabaseError: simulated failure in processing request
+2025-10-29 19:40:03,174 - network.sock - ERROR - RecursionError: index out of range
+2025-10-29 19:39:33,174 - worker.pool - ERROR - RuntimeError: permission denied
+2025-10-29 19:39:03,174 - scheduler - ERROR - asyncio.TimeoutError: permission denied
+Traceback (most recent call last):
+  File "/app/service.payment.py", line 230, in <module>
+    run()
+asyncio.TimeoutError: asyncio.TimeoutError: permission denied
+2025-10-29 19:38:33,174 - main - ERROR - requests.exceptions.TooManyRedirects: index out of range
+Traceback (most recent call last):
+  File "/app/db.connector.py", line 46, in <module>
+    process_item()
+requests.exceptions.TooManyRedirects: requests.exceptions.TooManyRedirects: index out of range
+2025-10-29 19:38:03,174 - utils.parser - ERROR - ThirdPartyAPIError: unexpected None value
+2025-10-29 19:37:33,174 - auth - CRITICAL - UnicodeError: index out of range
+2025-10-29 19:37:03,174 - api.v1.users - WARNING - UnicodeEncodeError: serialization failed
+2025-10-29 19:36:33,174 - auth - ERROR - RateLimitError: permission denied
+2025-10-29 19:36:03,174 - db.connector - ERROR - SyntaxError: operation timed out
+2025-10-29 19:35:33,174 - utils.parser - ERROR - PendingDeprecationWarning: type mismatch
+2025-10-29 19:35:03,174 - network.sock - ERROR - ModuleNotFoundError: type mismatch
+2025-10-29 19:34:33,174 - file.handler - ERROR - werkzeug.exceptions.BadRequest: index out of range
+2025-10-29 19:34:03,174 - api.v1.users - ERROR - ResourceWarning: failed to open resource
+Traceback (most recent call last):
+  File "/app/network.sock.py", line 64, in <module>
+    process_item()
+ResourceWarning: ResourceWarning: failed to open resource
+2025-10-29 19:33:33,174 - utils.parser - ERROR - requests.exceptions.SSLError: failed to open resource
+Traceback (most recent call last):
+  File "/app/scheduler.py", line 22, in <module>
+    run()
+requests.exceptions.SSLError: requests.exceptions.SSLError: failed to open resource
+2025-10-29 19:33:03,174 - utils.parser - ERROR - django.core.exceptions.ObjectDoesNotExist: permission denied
+2025-10-29 19:32:33,174 - utils.parser - DEBUG - ValueError: simulated failure in processing request
+2025-10-29 19:32:03,174 - file.handler - ERROR - StopIteration: operation timed out
+Traceback (most recent call last):
+  File "/app/service.payment.py", line 244, in <module>
+    run()
+StopIteration: StopIteration: operation timed out
+2025-10-29 19:31:33,174 - main - ERROR - ReferenceError: simulated failure in processing request
+2025-10-29 19:31:03,174 - utils.parser - ERROR - MyAppError: serialization failed
+Traceback (most recent call last):
+  File "/app/api.v1.users.py", line 17, in <module>
+    run()
+MyAppError: MyAppError: serialization failed
+2025-10-29 19:30:33,174 - auth - CRITICAL - PackageNotFoundError: permission denied
+2025-10-29 19:30:03,174 - main - ERROR - NotImplementedError: invalid input encountered
+Traceback (most recent call last):
+  File "/app/main.py", line 325, in <module>
+    run()
+NotImplementedError: NotImplementedError: invalid input encountered
+2025-10-29 19:29:33,174 - db.connector - WARNING - PermissionError: type mismatch
+2025-10-29 19:29:03,174 - network.sock - ERROR - InterruptedError: type mismatch
+2025-10-29 19:28:33,174 - scheduler - WARNING - ConnectionResetError: type mismatch
+2025-10-29 19:28:03,174 - db.connector - ERROR - ProcessLookupError: operation timed out
+Traceback (most recent call last):
+  File "/app/file.handler.py", line 293, in <module>
+    run()
+ProcessLookupError: ProcessLookupError: operation timed out
+2025-10-29 19:27:33,174 - utils.parser - ERROR - StopIteration: unexpected None value
+Traceback (most recent call last):
+  File "/app/main.py", line 202, in <module>
+    run()
+StopIteration: StopIteration: unexpected None value
+2025-10-29 19:27:03,174 - auth - INFO - LookupError: simulated failure in processing request
+2025-10-29 19:26:33,174 - auth - ERROR - ImportError: serialization failed
+2025-10-29 19:26:03,174 - network.sock - ERROR - CustomError: unexpected None value
+Traceback (most recent call last):
+  File "/app/worker.pool.py", line 277, in <module>
+    handle_request()
+CustomError: CustomError: unexpected None value
+2025-10-29 19:25:33,174 - network.sock - ERROR - ConnectionResetError: serialization failed
+2025-10-29 19:25:03,174 - main - ERROR - ThirdPartyAPIError: serialization failed
+2025-10-29 19:24:33,174 - worker.pool - ERROR - IndentationError: connection reset by peer
+Traceback (most recent call last):
+  File "/app/db.connector.py", line 281, in <module>
+    main()
+IndentationError: IndentationError: connection reset by peer
+2025-10-29 19:24:03,174 - main - ERROR - BrokenProcessPool: permission denied
+2025-10-29 19:23:33,174 - scheduler - ERROR - socket.herror: invalid input encountered
+2025-10-29 19:23:03,174 - utils.parser - ERROR - IOError: simulated failure in processing request
+Traceback (most recent call last):
+  File "/app/file.handler.py", line 155, in <module>
+    run()
+IOError: IOError: simulated failure in processing request
+2025-10-29 19:22:33,174 - network.sock - ERROR - fastapi.exceptions.RequestValidationError: simulated failure in processing request
+Traceback (most recent call last):
+  File "/app/auth.py", line 285, in <module>
+    run()
+fastapi.exceptions.RequestValidationError: fastapi.exceptions.RequestValidationError: simulated failure in processing request
+2025-10-29 19:22:03,174 - api.v1.users - WARNING - AuthorizationError: connection reset by peer
+2025-10-29 19:21:33,174 - db.connector - ERROR - SystemExit: permission denied
+2025-10-29 19:21:03,174 - file.handler - ERROR - pickle.PicklingError: failed to open resource
+2025-10-29 19:20:33,174 - file.handler - ERROR - SystemExit: operation timed out
+2025-10-29 19:20:03,174 - network.sock - INFO - ReferenceError: permission denied
+2025-10-29 19:19:33,174 - main - ERROR - requests.exceptions.ConnectionError: unexpected None value
+Traceback (most recent call last):
+  File "/app/main.py", line 242, in <module>
+    run()
+requests.exceptions.ConnectionError: requests.exceptions.ConnectionError: unexpected None value
+2025-10-29 19:19:03,174 - network.sock - ERROR - werkzeug.exceptions.BadRequest: failed to open resource
+2025-10-29 19:18:33,174 - worker.pool - ERROR - BlockingIOError: simulated failure in processing request
+2025-10-29 19:18:03,174 - auth - ERROR - PermissionError: permission denied
+2025-10-29 19:17:33,174 - api.v1.users - WARNING - BrokenProcessPool: index out of range
+2025-10-29 19:17:03,174 - main - ERROR - ConnectionRefusedError: serialization failed
+2025-10-29 19:16:33,174 - scheduler - ERROR - RateLimitError: failed to open resource
+2025-10-29 19:16:03,174 - utils.parser - ERROR - PermissionError: failed to open resource
+Traceback (most recent call last):
+  File "/app/network.sock.py", line 306, in <module>
+    run()
+PermissionError: PermissionError: failed to open resource
+2025-10-29 19:15:33,174 - main - CRITICAL - IndentationError: operation timed out
+2025-10-29 19:15:03,174 - auth - ERROR - MyAppError: connection reset by peer
+Traceback (most recent call last):
+  File "/app/service.payment.py", line 211, in <module>
+    handle_request()
+MyAppError: MyAppError: connection reset by peer
+2025-10-29 19:14:33,174 - db.connector - ERROR - KeyboardInterrupt: invalid input encountered
+2025-10-29 19:14:03,174 - auth - ERROR - ssl.SSLError: failed to open resource
+Traceback (most recent call last):
+  File "/app/worker.pool.py", line 132, in <module>
+    main()
+ssl.SSLError: ssl.SSLError: failed to open resource
+2025-10-29 19:13:33,175 - auth - ERROR - django.core.exceptions.ObjectDoesNotExist: unexpected None value
+2025-10-29 19:13:03,175 - main - WARNING - UnboundLocalError: permission denied
+2025-10-29 19:12:33,175 - utils.parser - WARNING - UnicodeWarning: unexpected None value
+2025-10-29 19:12:03,175 - file.handler - ERROR - SyntaxError: invalid input encountered
+Traceback (most recent call last):
+  File "/app/file.handler.py", line 281, in <module>
+    main()
+SyntaxError: SyntaxError: invalid input encountered
+2025-10-29 19:11:33,175 - worker.pool - ERROR - numpy.AxisError: serialization failed
+2025-10-29 19:11:03,175 - scheduler - WARNING - LookupError: serialization failed
+2025-10-29 19:10:33,175 - file.handler - WARNING - BufferError: connection reset by peer
+2025-10-29 19:10:03,175 - file.handler - INFO - PermissionError: operation timed out
+2025-10-29 19:09:33,175 - file.handler - ERROR - StopIteration: type mismatch
+Traceback (most recent call last):
+  File "/app/service.payment.py", line 370, in <module>
+    main()
+StopIteration: StopIteration: type mismatch
+2025-10-29 19:09:03,175 - service.payment - WARNING - asyncio.InvalidStateError: unexpected None value
+2025-10-29 19:08:33,175 - file.handler - ERROR - FileExistsError: permission denied
+2025-10-29 19:08:03,175 - main - INFO - asyncio.IncompleteReadError: failed to open resource
+2025-10-29 19:07:33,175 - file.handler - ERROR - numpy.linalg.LinAlgError: connection reset by peer
+2025-10-29 19:07:03,175 - worker.pool - ERROR - ImportWarning: type mismatch
+2025-10-29 19:06:33,175 - service.payment - ERROR - NotADirectoryError: permission denied
+2025-10-29 19:06:03,175 - service.payment - INFO - starlette.exceptions.HTTPException: serialization failed
+2025-10-29 19:05:33,175 - file.handler - WARNING - NotImplementedError: failed to open resource
+2025-10-29 19:05:03,175 - utils.parser - ERROR - UnicodeEncodeError: unexpected None value
+Traceback (most recent call last):
+  File "/app/db.connector.py", line 65, in <module>
+    run()
+UnicodeEncodeError: UnicodeEncodeError: unexpected None value
+2025-10-29 19:04:33,175 - worker.pool - ERROR - TimeoutError: permission denied
+Traceback (most recent call last):
+  File "/app/scheduler.py", line 276, in <module>
+    main()
+TimeoutError: TimeoutError: permission denied
+2025-10-29 19:04:03,175 - worker.pool - ERROR - ChildProcessError: permission denied
+Traceback (most recent call last):
+  File "/app/utils.parser.py", line 387, in <module>
+    main()
+ChildProcessError: ChildProcessError: permission denied
+2025-10-29 19:03:33,175 - worker.pool - ERROR - NameError: failed to open resource
+2025-10-29 19:03:03,175 - service.payment - ERROR - cryptography.exceptions.InvalidSignature: serialization failed
+Traceback (most recent call last):
+  File "/app/file.handler.py", line 258, in <module>
+    handle_request()
+cryptography.exceptions.InvalidSignature: cryptography.exceptions.InvalidSignature: serialization failed
+2025-10-29 19:02:33,175 - utils.parser - ERROR - ChildProcessError: index out of range
+Traceback (most recent call last):
+  File "/app/worker.pool.py", line 126, in <module>
+    handle_request()
+ChildProcessError: ChildProcessError: index out of range
+2025-10-29 19:02:03,175 - file.handler - DEBUG - AssertionError: unexpected None value
+2025-10-29 19:01:33,175 - file.handler - ERROR - ConnectionAbortedError: serialization failed
+2025-10-29 19:01:03,175 - service.payment - ERROR - ConnectionResetError: unexpected None value
+Traceback (most recent call last):
+  File "/app/db.connector.py", line 31, in <module>
+    process_item()
+ConnectionResetError: ConnectionResetError: unexpected None value
+2025-10-29 19:00:33,175 - main - ERROR - OverflowError: type mismatch
+Traceback (most recent call last):
+  File "/app/service.payment.py", line 372, in <module>
+    main()
+OverflowError: OverflowError: type mismatch
+2025-10-29 19:00:03,175 - file.handler - DEBUG - TimeoutError: type mismatch
+2025-10-29 18:59:33,175 - utils.parser - ERROR - ConnectionError: connection reset by peer
+Traceback (most recent call last):
+  File "/app/auth.py", line 217, in <module>
+    handle_request()
+ConnectionError: ConnectionError: connection reset by peer
+2025-10-29 18:59:03,175 - api.v1.users - CRITICAL - pickle.PickleError: unexpected None value
+2025-10-29 18:58:33,175 - auth - DEBUG - yaml.YAMLError: index out of range
+2025-10-29 18:58:03,175 - utils.parser - INFO - TimeoutError: serialization failed
+2025-10-29 18:57:33,175 - utils.parser - ERROR - PermissionError: permission denied
+2025-10-29 18:57:03,175 - api.v1.users - ERROR - FileExistsError: index out of range
+Traceback (most recent call last):
+  File "/app/main.py", line 122, in <module>
+    handle_request()
+FileExistsError: FileExistsError: index out of range
+2025-10-29 18:56:33,175 - file.handler - ERROR - BufferError: serialization failed
+2025-10-29 18:56:03,175 - main - ERROR - InterfaceError: failed to open resource
+Traceback (most recent call last):
+  File "/app/service.payment.py", line 238, in <module>
+    main()
+InterfaceError: InterfaceError: failed to open resource
+2025-10-29 18:55:33,175 - service.payment - ERROR - RateLimitError: type mismatch
+2025-10-29 18:55:03,175 - service.payment - CRITICAL - SyntaxWarning: operation timed out
+2025-10-29 18:54:33,175 - api.v1.users - WARNING - PermissionError: type mismatch
+2025-10-29 18:54:03,175 - network.sock - ERROR - OperationalError: type mismatch
+Traceback (most recent call last):
+  File "/app/utils.parser.py", line 297, in <module>
+    main()
+OperationalError: OperationalError: type mismatch
+2025-10-29 18:53:33,175 - scheduler - WARNING - requests.exceptions.TooManyRedirects: operation timed out
+2025-10-29 18:53:03,175 - utils.parser - ERROR - jwt.exceptions.InvalidTokenError: operation timed out
+Traceback (most recent call last):
+  File "/app/main.py", line 316, in <module>
+    main()
+jwt.exceptions.InvalidTokenError: jwt.exceptions.InvalidTokenError: operation timed out
+2025-10-29 18:52:33,175 - api.v1.users - ERROR - CustomError: connection reset by peer
+2025-10-29 18:52:03,175 - db.connector - CRITICAL - UnicodeWarning: invalid input encountered
+2025-10-29 18:51:33,175 - auth - ERROR - numpy.AxisError: operation timed out
+Traceback (most recent call last):
+  File "/app/utils.parser.py", line 373, in <module>
+    run()
+numpy.AxisError: numpy.AxisError: operation timed out
+2025-10-29 18:51:03,175 - scheduler - ERROR - BytesWarning: index out of range
+2025-10-29 18:50:33,175 - auth - WARNING - NotSupportedError: serialization failed
+2025-10-29 18:50:03,175 - worker.pool - ERROR - werkzeug.exceptions.NotFound: failed to open resource
+Traceback (most recent call last):
+  File "/app/auth.py", line 88, in <module>
+    process_item()
+werkzeug.exceptions.NotFound: werkzeug.exceptions.NotFound: failed to open resource
+2025-10-29 18:49:33,175 - worker.pool - DEBUG - MyAppError: invalid input encountered
+2025-10-29 18:49:03,175 - worker.pool - ERROR - RateLimitError: failed to open resource
+Traceback (most recent call last):
+  File "/app/worker.pool.py", line 262, in <module>
+    main()
+RateLimitError: RateLimitError: failed to open resource
+2025-10-29 18:48:33,175 - main - WARNING - AuthenticationError: serialization failed
+2025-10-29 18:48:03,175 - network.sock - INFO - CustomError: invalid input encountered
+2025-10-29 18:47:33,175 - file.handler - ERROR - ValueError: index out of range
+Traceback (most recent call last):
+  File "/app/auth.py", line 84, in <module>
+    process_item()
+ValueError: ValueError: index out of range
+2025-10-29 18:47:03,175 - utils.parser - INFO - BrokenPipeError: type mismatch
+2025-10-29 18:46:33,175 - api.v1.users - ERROR - SyntaxWarning: operation timed out
+2025-10-29 18:46:03,175 - file.handler - ERROR - DataError: connection reset by peer

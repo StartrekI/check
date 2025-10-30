@@ -1,0 +1,737 @@
+2025-10-27 16:12:36,976 - generator - INFO - --- CATEGORY: Syntax ---
+2025-10-27 16:12:37,976 - syntax - ERROR - SyntaxError occurred
+Traceback (most recent call last):
+  File "syntax.py", line 386, in run
+    # simulated code line
+SyntaxError: invalid syntax
+2025-10-27 16:12:38,976 - syntax - ERROR - IndentationError occurred
+Traceback (most recent call last):
+  File "syntax.py", line 314, in run
+    # simulated code line
+IndentationError: unexpected indent
+2025-10-27 16:12:39,976 - syntax - ERROR - TabError occurred
+Traceback (most recent call last):
+  File "syntax.py", line 305, in run
+    # simulated code line
+TabError: inconsistent use of tabs and spaces in indentation
+2025-10-27 16:12:40,976 - generator - INFO - --- CATEGORY: Runtime ---
+2025-10-27 16:12:41,976 - runtime - ERROR - TypeError occurred
+Traceback (most recent call last):
+  File "runtime.py", line 370, in run
+    # simulated code line
+TypeError: unsupported operand type(s) for +: 'int' and 'str'
+2025-10-27 16:12:42,976 - runtime - ERROR - ValueError occurred
+Traceback (most recent call last):
+  File "runtime.py", line 133, in run
+    # simulated code line
+ValueError: invalid literal for int() with base 10: 'abc'
+2025-10-27 16:12:43,976 - runtime - ERROR - NameError occurred
+Traceback (most recent call last):
+  File "runtime.py", line 132, in run
+    # simulated code line
+NameError: name 'threshold' is not defined
+2025-10-27 16:12:44,976 - runtime - ERROR - UnboundLocalError occurred
+Traceback (most recent call last):
+  File "runtime.py", line 44, in run
+    # simulated code line
+UnboundLocalError: local variable 'x' referenced before assignment
+2025-10-27 16:12:45,976 - runtime - ERROR - AttributeError occurred
+Traceback (most recent call last):
+  File "runtime.py", line 280, in run
+    # simulated code line
+AttributeError: 'User' object has no attribute 'save_async'
+2025-10-27 16:12:46,976 - runtime - ERROR - KeyError occurred
+Traceback (most recent call last):
+  File "runtime.py", line 166, in run
+    # simulated code line
+KeyError: 'username'
+2025-10-27 16:12:47,976 - runtime - ERROR - IndexError occurred
+Traceback (most recent call last):
+  File "runtime.py", line 140, in run
+    # simulated code line
+IndexError: list index out of range
+2025-10-27 16:12:48,976 - runtime - ERROR - StopIteration occurred
+Traceback (most recent call last):
+  File "runtime.py", line 342, in run
+    # simulated code line
+StopIteration: 
+2025-10-27 16:12:49,976 - runtime - ERROR - StopAsyncIteration occurred
+Traceback (most recent call last):
+  File "runtime.py", line 116, in run
+    # simulated code line
+StopAsyncIteration: 
+2025-10-27 16:12:50,976 - runtime - ERROR - AssertionError occurred
+Traceback (most recent call last):
+  File "runtime.py", line 351, in run
+    # simulated code line
+AssertionError: assertion failed: expected positive value
+2025-10-27 16:12:51,976 - runtime - ERROR - MemoryError occurred
+Traceback (most recent call last):
+  File "runtime.py", line 381, in run
+    # simulated code line
+MemoryError: Unable to allocate 200 MiB
+2025-10-27 16:12:52,976 - runtime - ERROR - BufferError occurred
+Traceback (most recent call last):
+  File "runtime.py", line 90, in run
+    # simulated code line
+BufferError: buffer overflow
+2025-10-27 16:12:53,976 - runtime - ERROR - RecursionError occurred
+Traceback (most recent call last):
+  File "runtime.py", line 313, in run
+    # simulated code line
+RecursionError: maximum recursion depth exceeded
+2025-10-27 16:12:54,976 - runtime - ERROR - NotImplementedError occurred
+Traceback (most recent call last):
+  File "runtime.py", line 383, in run
+    # simulated code line
+NotImplementedError: abstract method
+2025-10-27 16:12:55,976 - runtime - ERROR - RuntimeError occurred
+Traceback (most recent call last):
+  File "runtime.py", line 163, in run
+    # simulated code line
+RuntimeError: generator raised StopIteration
+2025-10-27 16:12:56,976 - runtime - ERROR - ReferenceError occurred
+Traceback (most recent call last):
+  File "runtime.py", line 249, in run
+    # simulated code line
+ReferenceError: weak reference no longer exists
+2025-10-27 16:12:57,976 - runtime - ERROR - SystemError occurred
+Traceback (most recent call last):
+  File "runtime.py", line 390, in run
+    # simulated code line
+SystemError: internal interpreter error
+2025-10-27 16:12:58,976 - runtime - ERROR - LookupError occurred
+Traceback (most recent call last):
+  File "runtime.py", line 148, in run
+    # simulated code line
+LookupError: lookup failed
+2025-10-27 16:12:59,976 - runtime - ERROR - GeneratorExit occurred
+Traceback (most recent call last):
+  File "runtime.py", line 324, in run
+    # simulated code line
+GeneratorExit: 
+2025-10-27 16:13:00,976 - generator - INFO - --- CATEGORY: Import ---
+2025-10-27 16:13:01,976 - import - ERROR - ImportError occurred
+Traceback (most recent call last):
+  File "import.py", line 165, in run
+    # simulated code line
+ImportError: cannot import name 'xyz' from 'package'
+2025-10-27 16:13:02,976 - import - ERROR - ModuleNotFoundError occurred
+Traceback (most recent call last):
+  File "import.py", line 40, in run
+    # simulated code line
+ModuleNotFoundError: No module named 'nonexistent_lib'
+2025-10-27 16:13:03,976 - import - ERROR - PackageNotFoundError occurred
+Traceback (most recent call last):
+  File "import.py", line 356, in run
+    # simulated code line
+PackageNotFoundError: Requested package not found
+2025-10-27 16:13:04,976 - import - ERROR - ZipImportError occurred
+Traceback (most recent call last):
+  File "import.py", line 84, in run
+    # simulated code line
+ZipImportError: bad local file header
+2025-10-27 16:13:05,976 - generator - INFO - --- CATEGORY: IO_OS ---
+2025-10-27 16:13:06,976 - io_os - ERROR - OSError occurred
+Traceback (most recent call last):
+  File "io_os.py", line 128, in run
+    # simulated code line
+OSError: [Errno 5] Input/output error
+2025-10-27 16:13:07,976 - io_os - ERROR - FileNotFoundError occurred
+Traceback (most recent call last):
+  File "io_os.py", line 136, in run
+    # simulated code line
+FileNotFoundError: [Errno 2] No such file or directory: 'settings.yaml'
+2025-10-27 16:13:08,976 - io_os - ERROR - PermissionError occurred
+Traceback (most recent call last):
+  File "io_os.py", line 206, in run
+    # simulated code line
+PermissionError: [Errno 13] Permission denied: '/var/cache/app/cache.db'
+2025-10-27 16:13:09,976 - io_os - ERROR - FileExistsError occurred
+Traceback (most recent call last):
+  File "io_os.py", line 96, in run
+    # simulated code line
+FileExistsError: [Errno 17] File exists: '/tmp/data'
+2025-10-27 16:13:10,976 - io_os - ERROR - IsADirectoryError occurred
+Traceback (most recent call last):
+  File "io_os.py", line 362, in run
+    # simulated code line
+IsADirectoryError: [Errno 21] Is a directory: '/tmp'
+2025-10-27 16:13:11,976 - io_os - ERROR - NotADirectoryError occurred
+Traceback (most recent call last):
+  File "io_os.py", line 254, in run
+    # simulated code line
+NotADirectoryError: [Errno 20] Not a directory
+2025-10-27 16:13:12,976 - io_os - ERROR - BlockingIOError occurred
+Traceback (most recent call last):
+  File "io_os.py", line 303, in run
+    # simulated code line
+BlockingIOError: resource temporarily unavailable
+2025-10-27 16:13:13,976 - io_os - ERROR - ChildProcessError occurred
+Traceback (most recent call last):
+  File "io_os.py", line 107, in run
+    # simulated code line
+ChildProcessError: child process failed
+2025-10-27 16:13:14,976 - io_os - ERROR - BrokenPipeError occurred
+Traceback (most recent call last):
+  File "io_os.py", line 167, in run
+    # simulated code line
+BrokenPipeError: [Errno 32] Broken pipe
+2025-10-27 16:13:15,976 - io_os - ERROR - InterruptedError occurred
+Traceback (most recent call last):
+  File "io_os.py", line 52, in run
+    # simulated code line
+InterruptedError: [Errno 4] Interrupted system call
+2025-10-27 16:13:16,976 - io_os - ERROR - ProcessLookupError occurred
+Traceback (most recent call last):
+  File "io_os.py", line 373, in run
+    # simulated code line
+ProcessLookupError: [Errno 3] No such process
+2025-10-27 16:13:17,976 - io_os - ERROR - TimeoutError occurred
+Traceback (most recent call last):
+  File "io_os.py", line 277, in run
+    # simulated code line
+TimeoutError: operation timed out
+2025-10-27 16:13:18,976 - io_os - ERROR - UnsupportedOperation occurred
+Traceback (most recent call last):
+  File "io_os.py", line 234, in run
+    # simulated code line
+UnsupportedOperation: file not open for requested operation
+2025-10-27 16:13:19,976 - io_os - ERROR - EOFError occurred
+Traceback (most recent call last):
+  File "io_os.py", line 397, in run
+    # simulated code line
+EOFError: EOF when reading a line
+2025-10-27 16:13:20,976 - io_os - ERROR - IOError occurred
+Traceback (most recent call last):
+  File "io_os.py", line 5, in run
+    # simulated code line
+IOError: I/O operation on closed file
+2025-10-27 16:13:21,976 - generator - INFO - --- CATEGORY: Network ---
+2025-10-27 16:13:22,976 - network - ERROR - ConnectionError occurred
+Traceback (most recent call last):
+  File "network.py", line 379, in run
+    # simulated code line
+ConnectionError: Connection failed
+2025-10-27 16:13:23,976 - network - ERROR - ConnectionAbortedError occurred
+Traceback (most recent call last):
+  File "network.py", line 70, in run
+    # simulated code line
+ConnectionAbortedError: Connection aborted
+2025-10-27 16:13:24,976 - network - ERROR - ConnectionRefusedError occurred
+Traceback (most recent call last):
+  File "network.py", line 132, in run
+    # simulated code line
+ConnectionRefusedError: Connection refused by peer
+2025-10-27 16:13:25,976 - network - ERROR - ConnectionResetError occurred
+Traceback (most recent call last):
+  File "network.py", line 268, in run
+    # simulated code line
+ConnectionResetError: Connection reset by peer
+2025-10-27 16:13:26,976 - network - ERROR - asyncio.TimeoutError occurred
+Traceback (most recent call last):
+  File "network.py", line 227, in run
+    # simulated code line
+asyncio.TimeoutError: The operation exceeded the configured timeout
+2025-10-27 16:13:27,976 - network - ERROR - asyncio.CancelledError occurred
+Traceback (most recent call last):
+  File "network.py", line 93, in run
+    # simulated code line
+asyncio.CancelledError: Task was cancelled
+2025-10-27 16:13:28,976 - network - ERROR - ssl.SSLError occurred
+Traceback (most recent call last):
+  File "network.py", line 91, in run
+    # simulated code line
+ssl.SSLError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed
+2025-10-27 16:13:29,976 - network - ERROR - socket.gaierror occurred
+Traceback (most recent call last):
+  File "network.py", line 326, in run
+    # simulated code line
+socket.gaierror: Name or service not known
+2025-10-27 16:13:30,976 - network - ERROR - socket.herror occurred
+Traceback (most recent call last):
+  File "network.py", line 359, in run
+    # simulated code line
+socket.herror: Host error
+2025-10-27 16:13:31,976 - network - ERROR - socket.timeout occurred
+Traceback (most recent call last):
+  File "network.py", line 34, in run
+    # simulated code line
+socket.timeout: timed out
+2025-10-27 16:13:32,976 - network - ERROR - asyncio.InvalidStateError occurred
+Traceback (most recent call last):
+  File "network.py", line 235, in run
+    # simulated code line
+asyncio.InvalidStateError: Invalid state for future
+2025-10-27 16:13:33,976 - network - ERROR - asyncio.IncompleteReadError occurred
+Traceback (most recent call last):
+  File "network.py", line 313, in run
+    # simulated code line
+asyncio.IncompleteReadError: Incomplete read
+2025-10-27 16:13:34,976 - generator - INFO - --- CATEGORY: Concurrency ---
+2025-10-27 16:13:35,976 - concurrency - ERROR - threading.ThreadError occurred
+Traceback (most recent call last):
+  File "concurrency.py", line 287, in run
+    # simulated code line
+threading.ThreadError: thread operation failed
+2025-10-27 16:13:36,976 - concurrency - ERROR - concurrent.futures.TimeoutError occurred
+Traceback (most recent call last):
+  File "concurrency.py", line 281, in run
+    # simulated code line
+concurrent.futures.TimeoutError: Future timed out
+2025-10-27 16:13:37,976 - concurrency - ERROR - BrokenProcessPool occurred
+Traceback (most recent call last):
+  File "concurrency.py", line 272, in run
+    # simulated code line
+BrokenProcessPool: process pool terminated abruptly
+2025-10-27 16:13:38,976 - concurrency - ERROR - multiprocessing.ProcessError occurred
+Traceback (most recent call last):
+  File "concurrency.py", line 105, in run
+    # simulated code line
+multiprocessing.ProcessError: process error
+2025-10-27 16:13:39,976 - concurrency - ERROR - multiprocessing.AuthenticationError occurred
+Traceback (most recent call last):
+  File "concurrency.py", line 52, in run
+    # simulated code line
+multiprocessing.AuthenticationError: auth failed for process pool
+2025-10-27 16:13:40,976 - concurrency - ERROR - multiprocessing.BufferTooShort occurred
+Traceback (most recent call last):
+  File "concurrency.py", line 327, in run
+    # simulated code line
+multiprocessing.BufferTooShort: shared buffer too short
+2025-10-27 16:13:41,976 - generator - INFO - --- CATEGORY: System ---
+2025-10-27 16:13:42,976 - system - ERROR - SystemExit occurred
+Traceback (most recent call last):
+  File "system.py", line 8, in run
+    # simulated code line
+SystemExit: 1
+2025-10-27 16:13:43,976 - system - ERROR - KeyboardInterrupt occurred
+Traceback (most recent call last):
+  File "system.py", line 205, in run
+    # simulated code line
+KeyboardInterrupt: 
+2025-10-27 16:13:44,976 - system - ERROR - GeneratorExit occurred
+Traceback (most recent call last):
+  File "system.py", line 244, in run
+    # simulated code line
+GeneratorExit: 
+2025-10-27 16:13:45,976 - system - ERROR - EOFError occurred
+Traceback (most recent call last):
+  File "system.py", line 72, in run
+    # simulated code line
+EOFError: EOF on input
+2025-10-27 16:13:46,976 - generator - INFO - --- CATEGORY: Math ---
+2025-10-27 16:13:47,976 - math - ERROR - ArithmeticError occurred
+Traceback (most recent call last):
+  File "math.py", line 336, in run
+    # simulated code line
+ArithmeticError: numeric error
+2025-10-27 16:13:48,976 - math - ERROR - FloatingPointError occurred
+Traceback (most recent call last):
+  File "math.py", line 211, in run
+    # simulated code line
+FloatingPointError: floating point error
+2025-10-27 16:13:49,976 - math - ERROR - OverflowError occurred
+Traceback (most recent call last):
+  File "math.py", line 195, in run
+    # simulated code line
+OverflowError: result too large
+2025-10-27 16:13:50,976 - math - ERROR - ZeroDivisionError occurred
+Traceback (most recent call last):
+  File "math.py", line 174, in run
+    # simulated code line
+ZeroDivisionError: division by zero
+2025-10-27 16:13:51,976 - math - ERROR - numpy.linalg.LinAlgError occurred
+Traceback (most recent call last):
+  File "math.py", line 294, in run
+    # simulated code line
+numpy.linalg.LinAlgError: Singular matrix
+2025-10-27 16:13:52,976 - math - ERROR - numpy.AxisError occurred
+Traceback (most recent call last):
+  File "math.py", line 340, in run
+    # simulated code line
+numpy.AxisError: axis out of range
+2025-10-27 16:13:53,976 - generator - INFO - --- CATEGORY: Database ---
+2025-10-27 16:13:54,976 - database - ERROR - DatabaseError occurred
+Traceback (most recent call last):
+  File "database.py", line 129, in run
+    # simulated code line
+DatabaseError: database error occurred
+2025-10-27 16:13:55,976 - database - ERROR - InterfaceError occurred
+Traceback (most recent call last):
+  File "database.py", line 14, in run
+    # simulated code line
+InterfaceError: driver interface failure
+2025-10-27 16:13:56,976 - database - ERROR - OperationalError occurred
+Traceback (most recent call last):
+  File "database.py", line 366, in run
+    # simulated code line
+OperationalError: could not connect to server: Connection refused
+2025-10-27 16:13:57,976 - database - ERROR - IntegrityError occurred
+Traceback (most recent call last):
+  File "database.py", line 126, in run
+    # simulated code line
+IntegrityError: duplicate key value violates unique constraint
+2025-10-27 16:13:58,976 - database - ERROR - DataError occurred
+Traceback (most recent call last):
+  File "database.py", line 376, in run
+    # simulated code line
+DataError: numeric value out of range
+2025-10-27 16:13:59,976 - database - ERROR - ProgrammingError occurred
+Traceback (most recent call last):
+  File "database.py", line 262, in run
+    # simulated code line
+ProgrammingError: syntax error at or near "FROM"
+2025-10-27 16:14:00,976 - database - ERROR - InternalError occurred
+Traceback (most recent call last):
+  File "database.py", line 73, in run
+    # simulated code line
+InternalError: internal database error
+2025-10-27 16:14:01,976 - database - ERROR - NotSupportedError occurred
+Traceback (most recent call last):
+  File "database.py", line 183, in run
+    # simulated code line
+NotSupportedError: feature not supported
+2025-10-27 16:14:02,976 - database - ERROR - django.core.exceptions.ObjectDoesNotExist occurred
+Traceback (most recent call last):
+  File "database.py", line 274, in run
+    # simulated code line
+django.core.exceptions.ObjectDoesNotExist: matching query does not exist
+2025-10-27 16:14:03,976 - database - ERROR - django.core.exceptions.ValidationError occurred
+Traceback (most recent call last):
+  File "database.py", line 115, in run
+    # simulated code line
+django.core.exceptions.ValidationError: invalid data for field
+2025-10-27 16:14:04,976 - generator - INFO - --- CATEGORY: Serialization ---
+2025-10-27 16:14:05,976 - serialization - ERROR - json.JSONDecodeError occurred
+Traceback (most recent call last):
+  File "serialization.py", line 73, in run
+    # simulated code line
+json.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+2025-10-27 16:14:06,976 - serialization - ERROR - pickle.UnpicklingError occurred
+Traceback (most recent call last):
+  File "serialization.py", line 353, in run
+    # simulated code line
+pickle.UnpicklingError: could not find MARK
+2025-10-27 16:14:07,976 - serialization - ERROR - pickle.PicklingError occurred
+Traceback (most recent call last):
+  File "serialization.py", line 145, in run
+    # simulated code line
+pickle.PicklingError: can't pickle local object
+2025-10-27 16:14:08,976 - serialization - ERROR - yaml.YAMLError occurred
+Traceback (most recent call last):
+  File "serialization.py", line 29, in run
+    # simulated code line
+yaml.YAMLError: while parsing a block mapping
+2025-10-27 16:14:09,976 - serialization - ERROR - xml.etree.ElementTree.ParseError occurred
+Traceback (most recent call last):
+  File "serialization.py", line 258, in run
+    # simulated code line
+xml.etree.ElementTree.ParseError: mismatched tag
+2025-10-27 16:14:10,976 - serialization - ERROR - csv.Error occurred
+Traceback (most recent call last):
+  File "serialization.py", line 75, in run
+    # simulated code line
+csv.Error: newline inside string
+2025-10-27 16:14:11,976 - serialization - ERROR - configparser.Error occurred
+Traceback (most recent call last):
+  File "serialization.py", line 36, in run
+    # simulated code line
+configparser.Error: failed to parse section header
+2025-10-27 16:14:12,976 - generator - INFO - --- CATEGORY: Warnings ---
+2025-10-27 16:14:13,976 - warnings - ERROR - DeprecationWarning occurred
+Traceback (most recent call last):
+  File "warnings.py", line 105, in run
+    # simulated code line
+DeprecationWarning: 'old_function' is deprecated
+2025-10-27 16:14:14,976 - warnings - ERROR - ResourceWarning occurred
+Traceback (most recent call last):
+  File "warnings.py", line 12, in run
+    # simulated code line
+ResourceWarning: unclosed socket
+2025-10-27 16:14:15,976 - warnings - ERROR - RuntimeWarning occurred
+Traceback (most recent call last):
+  File "warnings.py", line 54, in run
+    # simulated code line
+RuntimeWarning: overflow encountered in exp
+2025-10-27 16:14:16,976 - warnings - ERROR - FutureWarning occurred
+Traceback (most recent call last):
+  File "warnings.py", line 201, in run
+    # simulated code line
+FutureWarning: behavior will change in future
+2025-10-27 16:14:17,976 - warnings - ERROR - ImportWarning occurred
+Traceback (most recent call last):
+  File "warnings.py", line 3, in run
+    # simulated code line
+ImportWarning: module not found on sys.path
+2025-10-27 16:14:18,976 - warnings - ERROR - SyntaxWarning occurred
+Traceback (most recent call last):
+  File "warnings.py", line 365, in run
+    # simulated code line
+SyntaxWarning: suspicious syntax usage
+2025-10-27 16:14:19,976 - warnings - ERROR - UserWarning occurred
+Traceback (most recent call last):
+  File "warnings.py", line 91, in run
+    # simulated code line
+UserWarning: custom warning
+2025-10-27 16:14:20,976 - warnings - ERROR - UnicodeWarning occurred
+Traceback (most recent call last):
+  File "warnings.py", line 69, in run
+    # simulated code line
+UnicodeWarning: unicode handling issue
+2025-10-27 16:14:21,976 - warnings - ERROR - BytesWarning occurred
+Traceback (most recent call last):
+  File "warnings.py", line 323, in run
+    # simulated code line
+BytesWarning: bytes/str mix detected
+2025-10-27 16:14:22,976 - generator - INFO - --- CATEGORY: Unicode ---
+2025-10-27 16:14:23,976 - unicode - ERROR - UnicodeDecodeError occurred
+Traceback (most recent call last):
+  File "unicode.py", line 133, in run
+    # simulated code line
+UnicodeDecodeError: 'utf-8' codec can't decode byte 0x80 in position 10
+2025-10-27 16:14:24,976 - unicode - ERROR - UnicodeEncodeError occurred
+Traceback (most recent call last):
+  File "unicode.py", line 130, in run
+    # simulated code line
+UnicodeEncodeError: 'latin-1' codec can't encode character '\u20ac' in position 5
+2025-10-27 16:14:25,976 - unicode - ERROR - UnicodeTranslateError occurred
+Traceback (most recent call last):
+  File "unicode.py", line 112, in run
+    # simulated code line
+UnicodeTranslateError: can't translate character
+2025-10-27 16:14:26,976 - unicode - ERROR - UnicodeError occurred
+Traceback (most recent call last):
+  File "unicode.py", line 143, in run
+    # simulated code line
+UnicodeError: generic unicode error
+2025-10-27 16:14:27,976 - unicode - ERROR - UnicodeWarning occurred
+Traceback (most recent call last):
+  File "unicode.py", line 68, in run
+    # simulated code line
+UnicodeWarning: unicode warning
+2025-10-27 16:14:28,976 - generator - INFO - --- CATEGORY: Security ---
+2025-10-27 16:14:29,976 - security - ERROR - ssl.SSLError occurred
+Traceback (most recent call last):
+  File "security.py", line 32, in run
+    # simulated code line
+ssl.SSLError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed
+2025-10-27 16:14:30,976 - security - ERROR - cryptography.exceptions.InvalidSignature occurred
+Traceback (most recent call last):
+  File "security.py", line 267, in run
+    # simulated code line
+cryptography.exceptions.InvalidSignature: signature does not match
+2025-10-27 16:14:31,976 - security - ERROR - cryptography.exceptions.InvalidKey occurred
+Traceback (most recent call last):
+  File "security.py", line 98, in run
+    # simulated code line
+cryptography.exceptions.InvalidKey: invalid key
+2025-10-27 16:14:32,976 - security - ERROR - jwt.exceptions.ExpiredSignatureError occurred
+Traceback (most recent call last):
+  File "security.py", line 203, in run
+    # simulated code line
+jwt.exceptions.ExpiredSignatureError: Signature has expired
+2025-10-27 16:14:33,976 - security - ERROR - jwt.exceptions.InvalidTokenError occurred
+Traceback (most recent call last):
+  File "security.py", line 59, in run
+    # simulated code line
+jwt.exceptions.InvalidTokenError: Invalid token
+2025-10-27 16:14:34,976 - security - ERROR - PermissionError occurred
+Traceback (most recent call last):
+  File "security.py", line 35, in run
+    # simulated code line
+PermissionError: [Errno 13] Permission denied
+2025-10-27 16:14:35,976 - generator - INFO - --- CATEGORY: HTTP_API ---
+2025-10-27 16:14:36,976 - http_api - ERROR - requests.exceptions.Timeout occurred
+Traceback (most recent call last):
+  File "http_api.py", line 136, in run
+    # simulated code line
+requests.exceptions.Timeout: The request timed out
+2025-10-27 16:14:37,976 - http_api - ERROR - requests.exceptions.ConnectionError occurred
+Traceback (most recent call last):
+  File "http_api.py", line 100, in run
+    # simulated code line
+requests.exceptions.ConnectionError: Failed to establish new connection
+2025-10-27 16:14:38,976 - http_api - ERROR - requests.exceptions.SSLError occurred
+Traceback (most recent call last):
+  File "http_api.py", line 258, in run
+    # simulated code line
+requests.exceptions.SSLError: SSL handshake failed
+2025-10-27 16:14:39,976 - http_api - ERROR - requests.exceptions.TooManyRedirects occurred
+Traceback (most recent call last):
+  File "http_api.py", line 39, in run
+    # simulated code line
+requests.exceptions.TooManyRedirects: Exceeded max redirects
+2025-10-27 16:14:40,976 - http_api - ERROR - http.client.HTTPException occurred
+Traceback (most recent call last):
+  File "http_api.py", line 337, in run
+    # simulated code line
+http.client.HTTPException: Unexpected EOF
+2025-10-27 16:14:41,976 - http_api - ERROR - starlette.exceptions.HTTPException occurred
+Traceback (most recent call last):
+  File "http_api.py", line 138, in run
+    # simulated code line
+starlette.exceptions.HTTPException: 404 Not Found
+2025-10-27 16:14:42,976 - http_api - ERROR - fastapi.exceptions.RequestValidationError occurred
+Traceback (most recent call last):
+  File "http_api.py", line 69, in run
+    # simulated code line
+fastapi.exceptions.RequestValidationError: value is not a valid email
+2025-10-27 16:14:43,976 - http_api - ERROR - werkzeug.exceptions.BadRequest occurred
+Traceback (most recent call last):
+  File "http_api.py", line 231, in run
+    # simulated code line
+werkzeug.exceptions.BadRequest: 400 Bad Request
+2025-10-27 16:14:44,976 - http_api - ERROR - werkzeug.exceptions.NotFound occurred
+Traceback (most recent call last):
+  File "http_api.py", line 20, in run
+    # simulated code line
+werkzeug.exceptions.NotFound: 404 Not Found
+2025-10-27 16:14:45,976 - http_api - ERROR - werkzeug.exceptions.InternalServerError occurred
+Traceback (most recent call last):
+  File "http_api.py", line 146, in run
+    # simulated code line
+werkzeug.exceptions.InternalServerError: 500 Internal Server Error
+2025-10-27 16:14:46,976 - generator - INFO - --- CATEGORY: Custom ---
+2025-10-27 16:14:47,976 - custom - ERROR - MyAppError occurred
+Traceback (most recent call last):
+  File "custom.py", line 225, in run
+    # simulated code line
+MyAppError: application-specific fatal error
+2025-10-27 16:14:48,976 - custom - ERROR - CustomError occurred
+Traceback (most recent call last):
+  File "custom.py", line 169, in run
+    # simulated code line
+CustomError: something custom went wrong
+2025-10-27 16:14:49,976 - custom - ERROR - ValidationError occurred
+Traceback (most recent call last):
+  File "custom.py", line 389, in run
+    # simulated code line
+ValidationError: field 'email' failed validation
+2025-10-27 16:14:50,976 - custom - ERROR - AuthenticationError occurred
+Traceback (most recent call last):
+  File "custom.py", line 8, in run
+    # simulated code line
+AuthenticationError: invalid credentials
+2025-10-27 16:14:51,976 - custom - ERROR - AuthorizationError occurred
+Traceback (most recent call last):
+  File "custom.py", line 155, in run
+    # simulated code line
+AuthorizationError: user not allowed
+2025-10-27 16:14:52,976 - custom - ERROR - RateLimitError occurred
+Traceback (most recent call last):
+  File "custom.py", line 131, in run
+    # simulated code line
+RateLimitError: 429 Too Many Requests
+2025-10-27 16:14:53,976 - custom - ERROR - ServiceUnavailableError occurred
+Traceback (most recent call last):
+  File "custom.py", line 358, in run
+    # simulated code line
+ServiceUnavailableError: Service temporarily unavailable
+2025-10-27 16:14:54,976 - custom - ERROR - ThirdPartyAPIError occurred
+Traceback (most recent call last):
+  File "custom.py", line 337, in run
+    # simulated code line
+ThirdPartyAPIError: Provider returned 502 Bad Gateway
+2025-10-27 16:14:55,976 - custom - ERROR - pandas.errors.EmptyDataError occurred
+Traceback (most recent call last):
+  File "custom.py", line 39, in run
+    # simulated code line
+pandas.errors.EmptyDataError: No columns to parse from file
+2025-10-27 16:14:56,976 - custom - ERROR - pandas.errors.ParserError occurred
+Traceback (most recent call last):
+  File "custom.py", line 322, in run
+    # simulated code line
+pandas.errors.ParserError: Error tokenizing data
+2025-10-27 16:14:57,976 - custom - ERROR - tensorflow.errors.InvalidArgumentError occurred
+Traceback (most recent call last):
+  File "custom.py", line 264, in run
+    # simulated code line
+tensorflow.errors.InvalidArgumentError: Graph execution error
+2025-10-27 16:14:58,976 - custom - ERROR - torch.cuda.CudaError occurred
+Traceback (most recent call last):
+  File "custom.py", line 15, in run
+    # simulated code line
+torch.cuda.CudaError: CUDA out of memory
+2025-10-27 16:14:59,976 - cache - DEBUG - Low disk space warning
+2025-10-27 16:15:00,976 - db - WARNING - Connection pool healthy
+2025-10-27 16:15:01,976 - db - ERROR - Temporary network glitch detected
+2025-10-27 16:15:02,976 - scheduler - DEBUG - Temporary network glitch detected
+2025-10-27 16:15:03,976 - api - DEBUG - Temporary network glitch detected
+2025-10-27 16:15:04,976 - db - ERROR - Low disk space warning
+2025-10-27 16:15:05,976 - db - DEBUG - User login successful
+2025-10-27 16:15:06,976 - scheduler - INFO - Temporary network glitch detected
+2025-10-27 16:15:07,976 - worker - INFO - Cache miss for key 'user:123'
+2025-10-27 16:15:08,976 - cache - WARNING - Temporary network glitch detected
+2025-10-27 16:15:09,976 - auth - ERROR - User login successful
+2025-10-27 16:15:10,976 - auth - DEBUG - User login successful
+2025-10-27 16:15:11,976 - worker - DEBUG - Connection pool healthy
+2025-10-27 16:15:12,976 - worker - DEBUG - Low disk space warning
+2025-10-27 16:15:13,976 - worker - INFO - Low disk space warning
+2025-10-27 16:15:14,976 - cache - WARNING - Cache miss for key 'user:123'
+2025-10-27 16:15:15,976 - worker - INFO - Low disk space warning
+2025-10-27 16:15:16,976 - storage - WARNING - Retrying failed request
+2025-10-27 16:15:17,976 - api - INFO - Connection pool healthy
+2025-10-27 16:15:18,976 - worker - INFO - Temporary network glitch detected
+2025-10-27 16:15:19,976 - api - DEBUG - Temporary network glitch detected
+2025-10-27 16:15:20,976 - auth - DEBUG - Low disk space warning
+2025-10-27 16:15:21,976 - auth - INFO - Cache miss for key 'user:123'
+2025-10-27 16:15:22,976 - db - DEBUG - Background job completed
+2025-10-27 16:15:23,976 - worker - INFO - Low disk space warning
+2025-10-27 16:15:24,976 - storage - WARNING - Connection pool healthy
+2025-10-27 16:15:25,976 - db - ERROR - Connection pool healthy
+2025-10-27 16:15:26,976 - db - WARNING - Low disk space warning
+2025-10-27 16:15:27,976 - worker - ERROR - Connection pool healthy
+2025-10-27 16:15:28,976 - worker - DEBUG - Retrying failed request
+2025-10-27 16:15:29,976 - db - ERROR - Background job started
+2025-10-27 16:15:30,976 - storage - DEBUG - Retrying failed request
+2025-10-27 16:15:31,976 - cache - DEBUG - User login successful
+2025-10-27 16:15:32,976 - auth - ERROR - User login successful
+2025-10-27 16:15:33,976 - storage - ERROR - Background job started
+2025-10-27 16:15:34,976 - db - WARNING - Retrying failed request
+2025-10-27 16:15:35,976 - api - DEBUG - Background job started
+2025-10-27 16:15:36,976 - storage - INFO - Temporary network glitch detected
+2025-10-27 16:15:37,976 - api - WARNING - Low disk space warning
+2025-10-27 16:15:38,976 - auth - WARNING - Temporary network glitch detected
+2025-10-27 16:15:39,976 - worker - DEBUG - Cache miss for key 'user:123'
+2025-10-27 16:15:40,976 - db - DEBUG - Background job completed
+2025-10-27 16:15:41,976 - cache - DEBUG - Cache miss for key 'user:123'
+2025-10-27 16:15:42,976 - storage - DEBUG - Retrying failed request
+2025-10-27 16:15:43,976 - worker - WARNING - Cache miss for key 'user:123'
+2025-10-27 16:15:44,976 - db - DEBUG - Cache miss for key 'user:123'
+2025-10-27 16:15:45,976 - db - INFO - Temporary network glitch detected
+2025-10-27 16:15:46,976 - cache - DEBUG - Background job started
+2025-10-27 16:15:47,976 - db - DEBUG - User login successful
+2025-10-27 16:15:48,976 - storage - ERROR - Connection pool healthy
+2025-10-27 16:15:49,976 - storage - ERROR - Connection pool healthy
+2025-10-27 16:15:50,976 - db - ERROR - Connection pool healthy
+2025-10-27 16:15:51,976 - storage - WARNING - Low disk space warning
+2025-10-27 16:15:52,976 - api - DEBUG - Cache miss for key 'user:123'
+2025-10-27 16:15:53,976 - auth - WARNING - Background job started
+2025-10-27 16:15:54,976 - auth - ERROR - Background job completed
+2025-10-27 16:15:55,976 - db - INFO - Background job completed
+2025-10-27 16:15:56,976 - scheduler - ERROR - Low disk space warning
+2025-10-27 16:15:57,976 - storage - DEBUG - Cache miss for key 'user:123'
+2025-10-27 16:15:58,976 - storage - WARNING - Connection pool healthy
+2025-10-27 16:15:59,976 - db - ERROR - Low disk space warning
+2025-10-27 16:16:00,976 - scheduler - WARNING - User login successful
+2025-10-27 16:16:01,976 - storage - DEBUG - User login successful
+2025-10-27 16:16:02,976 - api - WARNING - Low disk space warning
+2025-10-27 16:16:03,976 - api - INFO - Retrying failed request
+2025-10-27 16:16:04,976 - auth - INFO - Cache miss for key 'user:123'
+2025-10-27 16:16:05,976 - scheduler - ERROR - Cache miss for key 'user:123'
+2025-10-27 16:16:06,976 - storage - WARNING - Temporary network glitch detected
+2025-10-27 16:16:07,976 - cache - DEBUG - Retrying failed request
+2025-10-27 16:16:08,976 - auth - ERROR - Background job completed
+2025-10-27 16:16:09,976 - db - ERROR - Connection pool healthy
+2025-10-27 16:16:10,976 - auth - DEBUG - Retrying failed request
+2025-10-27 16:16:11,976 - db - WARNING - Low disk space warning
+2025-10-27 16:16:12,976 - cache - ERROR - Retrying failed request
+2025-10-27 16:16:13,976 - cache - INFO - Cache miss for key 'user:123'
+2025-10-27 16:16:14,976 - scheduler - WARNING - Connection pool healthy
+2025-10-27 16:16:15,976 - storage - DEBUG - User login successful
+2025-10-27 16:16:16,976 - storage - INFO - Connection pool healthy
+2025-10-27 16:16:17,976 - storage - WARNING - Retrying failed request
+2025-10-27 16:16:18,976 - worker - DEBUG - Background job completed
+
+# End of synthetic full_python_errors log
