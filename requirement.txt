@@ -1,0 +1,6 @@
+streamlit==1.39.0
+pandas==2.2.3
+python-dateutil==2.9.0.post0
+matplotlib==3.8.1
+# Optional for richer table interactivity:
+st-aggrid==0.4.4
