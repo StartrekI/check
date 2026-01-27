@@ -1,21 +1,18 @@
-page 1
-
 <!DOCTYPE html>
-
-<html lang="en">
-<head>
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>Prompt Engineering Presentation</title>
-<link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&amp;family=Inter:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
-<link href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css" rel="stylesheet"/>
+<html lang="en" data-theme="light" style=""><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Zero-Shot Prompting</title>
+<link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&amp;family=Inter:wght@300;400;500;600&amp;display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css" rel="stylesheet">
 <style>
         body { 
             margin: 0; 
             padding: 0; 
             font-family: 'Inter', sans-serif; 
             background-color: #0f172a; 
+            overflow: hidden;
         }
         .slide-container { 
             width: 1280px; 
@@ -26,107 +23,136 @@ page 1
             color: white; 
             display: flex;
             flex-direction: column;
+            padding: 60px 80px;
+            box-sizing: border-box;
         }
-        .bg-grid-pattern {
-            background-image: radial-gradient(rgba(255, 255, 255, 0.1) 1px, transparent 1px);
-            background-size: 40px 40px;
-        }
-        /* Custom non-gradient glow effects using solid colors with blur */
+        
+        /* Decorative Background Elements */
         .glow-blob {
             position: absolute;
             border-radius: 50%;
             filter: blur(80px);
             z-index: 0;
+            opacity: 0.15;
         }
-        .poll-card { 
-            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1); 
-            border: 1px solid rgba(255,255,255,0.1); 
-            background-color: #1e293b;
+        
+        .card-bg {
+            background-color: rgba(30, 41, 59, 0.5); /* Slate-800 with opacity */
+            border: 1px solid rgba(148, 163, 184, 0.1);
+            backdrop-filter: blur(12px);
         }
-        .poll-card:hover { 
-            transform: translateY(-8px); 
-            border-color: #60a5fa; 
-            box-shadow: 0 10px 30px -10px rgba(59, 130, 246, 0.5);
-        }
+
         .title-text {
             font-family: 'Poppins', sans-serif;
         }
-        .glass-panel {
-            background: rgba(30, 41, 59, 0.7);
-            backdrop-filter: blur(10px);
-            border: 1px solid rgba(255, 255, 255, 0.1);
+
+        .code-font {
+            font-family: 'Courier New', Courier, monospace;
         }
     </style>
 </head>
-<body>
+<body style="">
 <div class="slide-container">
-<!-- Background Elements -->
-<div class="absolute inset-0 bg-grid-pattern opacity-20 z-0"></div>
-<div class="glow-blob w-96 h-96 bg-blue-900 opacity-40 top-[-100px] left-[-100px]"></div>
-<div class="glow-blob w-[500px] h-[500px] bg-indigo-900 opacity-30 bottom-[-150px] right-[-100px]"></div>
-<div class="glow-blob w-64 h-64 bg-purple-900 opacity-20 top-[40%] right-[10%]"></div>
-<!-- Main Content -->
-<div class="z-10 flex flex-1 flex-col items-center justify-center p-12 text-center w-full">
-<!-- Logo/Icon Area -->
-<div class="mb-8 animate-fade-in-down">
-<div class="w-24 h-24 bg-blue-600 rounded-2xl flex items-center justify-center text-4xl shadow-xl transform rotate-3 hover:rotate-0 transition-transform duration-500">
-<i class="fas fa-sparkles text-white"></i>
+<!-- Background Accents -->
+<div class="glow-blob w-[600px] h-[600px] bg-purple-600 top-[-200px] right-[-200px]"></div>
+<div class="glow-blob w-[500px] h-[500px] bg-blue-600 bottom-[-100px] left-[-100px]"></div>
+<!-- Header -->
+<div class="z-10 w-full mb-10 flex items-center justify-between">
+<div>
+<div class="flex items-center gap-3 mb-2">
+<div class="w-10 h-1 bg-purple-500 rounded-full"></div>
+<p class="text-purple-400 font-semibold uppercase tracking-widest text-sm">Prompting Techniques</p>
+</div>
+<h1 class="title-text text-5xl font-bold text-white leading-tight">Zero‑Shot Prompting</h1>
+</div>
+<!-- Slide Number -->
+<div class="w-12 h-12 rounded-full border border-gray-700 flex items-center justify-center text-gray-500 font-mono text-sm">
+                05
+            </div>
+</div>
+<!-- Main Content Layout -->
+<div class="z-10 flex flex-1 gap-12">
+<!-- Left Column: Concepts -->
+<div class="flex-1 flex flex-col justify-center space-y-8">
+<!-- Definition -->
+<div class="relative">
+<i class="fas fa-bolt text-4xl text-purple-500 opacity-20 absolute -top-6 -left-4"></i>
+<p class="text-2xl text-gray-200 font-light leading-relaxed pl-2 border-l-4 border-purple-500">
+                        Zero‑Shot Prompting asks the AI model to perform a task <strong class="text-white font-semibold">without any prior examples</strong> or training data in the prompt.
+                    </p>
+</div>
+<!-- Key Characteristics -->
+<div class="space-y-6">
+<div class="flex items-start space-x-4">
+<div class="w-10 h-10 rounded-lg bg-blue-900/50 flex items-center justify-center flex-shrink-0 border border-blue-500/30">
+<i class="fas fa-brain text-blue-400"></i>
+</div>
+<div>
+<h3 class="text-lg font-semibold text-white">Pure Knowledge</h3>
+<p class="text-gray-400 leading-relaxed">It relies entirely on the model's pre-trained data to understand and execute the request.</p>
 </div>
 </div>
-<!-- Titles -->
-<div class="mb-12 max-w-4xl">
-<h1 class="title-text text-6xl font-extrabold mb-4 leading-tight tracking-tight text-white">
-                    Prompt Engineering
-                    <br/>
-<span class="text-blue-400">From Basics to Mastery</span>
-</h1>
-<div class="h-1 w-32 bg-blue-500 mx-auto mb-6 rounded-full"></div>
-<p class="text-xl text-gray-300 font-light tracking-wide">
-                    Crafting Effective Prompts for Accurate &amp; Creative AI Outputs
-                </p>
+<div class="flex items-start space-x-4">
+<div class="w-10 h-10 rounded-lg bg-pink-900/50 flex items-center justify-center flex-shrink-0 border border-pink-500/30">
+<i class="fas fa-magic text-pink-400"></i>
 </div>
-<!-- Interactive Poll Component -->
-<div class="glass-panel w-full max-w-3xl rounded-3xl p-8 relative overflow-hidden">
-<!-- Decorative accent line -->
-<div class="absolute top-0 left-0 w-full h-1 bg-blue-500 opacity-50"></div>
-<div class="flex flex-col items-center mb-6">
-<div class="flex items-center space-x-3 mb-2">
-<span class="w-2 h-2 rounded-full bg-red-500 animate-pulse"></span>
-<p class="text-blue-300 font-bold uppercase tracking-widest text-xs">Live Interaction</p>
-</div>
-<h2 class="title-text text-2xl font-semibold text-white">Have you used ChatGPT or any AI tool before?</h2>
-</div>
-<div class="flex justify-center gap-6 w-full">
-<!-- Option: YES -->
-<button class="poll-card group flex-1 max-w-xs rounded-2xl p-6 flex flex-row items-center justify-center space-x-4 cursor-pointer focus:outline-none focus:ring-2 focus:ring-blue-500">
-<div class="w-12 h-12 rounded-full bg-emerald-900/50 flex items-center justify-center text-emerald-400 group-hover:bg-emerald-500 group-hover:text-white transition-colors">
-<i class="fas fa-check text-xl"></i>
-</div>
-<div class="text-left">
-<p class="text-xl font-bold text-white group-hover:text-emerald-300">Yes</p>
-<p class="text-xs text-gray-400">I've tried it</p>
-</div>
-</button>
-<!-- Option: NO -->
-<button class="poll-card group flex-1 max-w-xs rounded-2xl p-6 flex flex-row items-center justify-center space-x-4 cursor-pointer focus:outline-none focus:ring-2 focus:ring-blue-500">
-<div class="w-12 h-12 rounded-full bg-rose-900/50 flex items-center justify-center text-rose-400 group-hover:bg-rose-500 group-hover:text-white transition-colors">
-<i class="fas fa-times text-xl"></i>
-</div>
-<div class="text-left">
-<p class="text-xl font-bold text-white group-hover:text-rose-300">No</p>
-<p class="text-xs text-gray-400">New to this</p>
-</div>
-</button>
-</div>
-</div>
-<!-- Footer Info -->
-<div class="mt-8 flex items-center text-gray-500 text-sm font-medium">
-<i class="fas fa-wifi mr-2 text-blue-500"></i>
-<p>Join the poll at <strong>slido.com #PROMPT2026</strong></p>
+<div>
+<h3 class="text-lg font-semibold text-white">Direct Instruction</h3>
+<p class="text-gray-400 leading-relaxed">Best used when the intent is clear and the task is standard (e.g., "Translate this").</p>
 </div>
 </div>
 </div>
-</body>
-</html>
+</div>
+<!-- Right Column: Example & Use Cases -->
+<div class="flex-1 flex flex-col gap-6">
+<!-- Example Card -->
+<div class="card-bg rounded-2xl p-6 shadow-xl relative overflow-hidden" style="transform: translate(-6.8735px, -37.8043px);">
+<div class="absolute top-0 right-0 p-4 opacity-10">
+<i class="fas fa-terminal text-6xl text-white" style="position: relative; transform: translate(-29.7852px, -20.6205px);"></i>
+</div>
+<h3 class="text-sm font-bold text-gray-400 uppercase tracking-wider mb-4 border-b border-gray-700 pb-2">The Prompt Structure</h3>
+<div class="space-y-4">
+<div class="bg-gray-900/60 rounded-lg p-4 border border-gray-700">
+<span class="text-xs text-purple-400 font-bold uppercase block mb-1">Input (User)</span>
+<p class="text-white font-mono text-lg">"Summarize this article in 3 bullet points."</p>
+</div>
+<div class="flex justify-center">
+<i class="fas fa-arrow-down text-gray-600"></i>
+</div>
+<div class="bg-emerald-900/20 rounded-lg p-4 border border-emerald-900/30">
+<span class="text-xs text-emerald-400 font-bold uppercase block mb-1">Output (AI)</span>
+<p class="text-emerald-100 font-mono text-sm leading-relaxed">
+                            • Point 1: Main concept intro<br>
+                            • Point 2: key argument analysis<br>
+                            • Point 3: Final conclusion
+                        </p>
+</div>
+</div>
+</div>
+<!-- Best Use Cases -->
+<div class="bg-indigo-600 rounded-2xl p-6 text-white shadow-lg relative overflow-hidden mt-auto" style="transform: translate(-11.4558px, -38.9498px);">
+<!-- Decor -->
+<div class="absolute -right-6 -bottom-6 text-8xl text-indigo-800 opacity-40 rotate-12">
+<i class="fas fa-check-double"></i>
+</div>
+<div class="relative z-10">
+<h3 class="text-xl font-bold mb-3 flex items-center gap-2">
+<i class="fas fa-lightbulb text-yellow-300"></i> Use When:
+                    </h3>
+<div class="grid grid-cols-2 gap-4">
+<div class="bg-indigo-800/50 rounded-lg p-3 border border-indigo-400/30">
+<p class="text-sm font-semibold">Simplicity</p>
+<p class="text-indigo-200 text-xs mt-1">Task is common &amp; well-defined</p>
+</div>
+<div class="bg-indigo-800/50 rounded-lg p-3 border border-indigo-400/30">
+<p class="text-sm font-semibold">Creativity</p>
+<p class="text-indigo-200 text-xs mt-1">Open-ended generation needed</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
 
-
+</body></html>
